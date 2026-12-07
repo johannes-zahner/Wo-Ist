@@ -634,7 +634,7 @@
     const vx = Math.max(0, Math.min(MAP.w - width, centerX - width / 2));
     const vy = Math.max(0, Math.min(MAP.h - height, centerY - height / 2));
     revealView = { x: vx, y: vy, w: width, h: height };
-    svgMap.setAttribute('preserveAspectRatio', 'none');
+    svgMap.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     const lines = routeData.map((route) => routePath(route.points).map((d) => `<path d="${d}" fill="none" stroke="${route.player.color}" opacity=".9"/>`).join('')).join('');
     const guessesMarkup = routeData.map((route) => { const [gx, gy] = project(route.guess.lat, route.guess.lon); return `<g transform="translate(${gx} ${gy})" class="reveal-marker guess-marker"><circle fill="${route.player.color}" stroke="white"/><text fill="white" font-weight="900" text-anchor="middle" dominant-baseline="central">${route.player.symbol}</text></g>`; }).join('');
     svgMap.innerHTML = `<rect x="0" y="0" width="${MAP.w}" height="${MAP.h}" fill="#8fd1ec"/>${mapShapes()}<g class="distance-lines">${lines}</g>${guessesMarkup}<g transform="translate(${x} ${y})" class="reveal-marker solution-marker"><circle fill="#0f2c63" stroke="white"/><text fill="white" font-weight="900" text-anchor="middle" dominant-baseline="central">★</text></g>`;
@@ -646,17 +646,31 @@
     const svgMap = $('#revealMap svg');
     if (!svgMap || !revealView) return;
     svgMap.setAttribute('viewBox', `${revealView.x} ${revealView.y} ${revealView.w} ${revealView.h}`);
-    const pixelsPerUnit = ($('#revealMap').getBoundingClientRect().width || 600) / revealView.w;
+    const viewport = revealViewport();
+    const pixelsPerUnit = viewport.width / revealView.w;
     svgMap.querySelectorAll('.guess-marker circle').forEach((circle) => { circle.setAttribute('r', 4.5 / pixelsPerUnit); circle.setAttribute('stroke-width', 1 / pixelsPerUnit); });
     svgMap.querySelectorAll('.solution-marker circle').forEach((circle) => { circle.setAttribute('r', 5.5 / pixelsPerUnit); circle.setAttribute('stroke-width', 1 / pixelsPerUnit); });
     svgMap.querySelectorAll('.reveal-marker text').forEach((label) => label.setAttribute('font-size', 6 / pixelsPerUnit));
     svgMap.querySelectorAll('.distance-lines path').forEach((path) => { path.setAttribute('stroke-width', 1 / pixelsPerUnit); path.setAttribute('stroke-dasharray', `${3 / pixelsPerUnit} ${2 / pixelsPerUnit}`); });
   }
 
-  function revealPoint(event) {
+  function revealViewport() {
     const rect = $('#revealMap svg').getBoundingClientRect();
-    if (!rect.width || !rect.height) return null;
-    return { x: revealView.x + (event.clientX - rect.left) / rect.width * revealView.w, y: revealView.y + (event.clientY - rect.top) / rect.height * revealView.h };
+    const aspect = revealView.w / revealView.h;
+    const rectAspect = rect.width / rect.height;
+    if (rectAspect > aspect) {
+      const width = rect.height * aspect;
+      return { left: rect.left + (rect.width - width) / 2, top: rect.top, width, height: rect.height };
+    }
+    const height = rect.width / aspect;
+    return { left: rect.left, top: rect.top + (rect.height - height) / 2, width: rect.width, height };
+  }
+
+  function revealPoint(event) {
+    const rect = revealViewport();
+    const x = event.clientX - rect.left, y = event.clientY - rect.top;
+    if (!rect.width || !rect.height || x < 0 || y < 0 || x > rect.width || y > rect.height) return null;
+    return { x: revealView.x + x / rect.width * revealView.w, y: revealView.y + y / rect.height * revealView.h };
   }
 
   function revealZoom(factor, point = { x: revealView.x + revealView.w / 2, y: revealView.y + revealView.h / 2 }) {
@@ -683,7 +697,7 @@
     });
     frame.addEventListener('pointermove', (event) => {
       if (!revealPointer) return;
-      const rect = $('#revealMap svg').getBoundingClientRect();
+      const rect = revealViewport();
       const dx = (event.clientX - revealPointer.x) / rect.width * revealView.w;
       const dy = (event.clientY - revealPointer.y) / rect.height * revealView.h;
       revealView.x = Math.max(0, Math.min(MAP.w - revealView.w, revealPointer.viewX - dx));
