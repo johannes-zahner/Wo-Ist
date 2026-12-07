@@ -552,6 +552,7 @@
     $('#briefing').hidden = true;
     const place = activePlace();
     const ordered = guesses.map((guess, index) => guess ? ({ player: players[index], index, guess, distance: distanceKm(guess, place) }) : ({ player: players[index], index, guess: null, distance: Infinity, skipped: true })).sort((a, b) => a.distance - b.distance || a.index - b.index);
+    const roundStartingKm = players.map((player) => player.totalKm);
     let validRank = 0;
     ordered.forEach((result, index) => {
       if (result.skipped) { result.rank = null; result.points = 0; return; }
@@ -570,14 +571,15 @@
     const topScore = Math.max(...players.map((player) => player.points));
     const reachedKmLimit = players.some((player) => player.totalKm >= targetKm);
     gameEnded = gameMode === 'points' ? topScore >= targetPoints : reachedKmLimit;
+    const firstKmLoserIndex = gameMode === 'distance' ? guesses.findIndex((guess, index) => guess && roundStartingKm[index] < targetKm && roundStartingKm[index] + distanceKm(guess, place) >= targetKm) : -1;
     const winners = gameMode === 'points'
       ? (gameEnded ? players.filter((player) => player.points === topScore) : [])
-      : (gameEnded ? (() => { const survivors = players.filter((player) => player.totalKm < targetKm); const pool = survivors.length ? survivors : players; const best = Math.min(...pool.map((player) => player.totalKm)); return pool.filter((player) => Math.abs(player.totalKm - best) < 0.001); })() : []);
-    const losers = gameMode === 'distance' && gameEnded ? players.filter((player) => player.totalKm >= targetKm) : [];
+      : (gameEnded ? (() => { const pool = players.filter((player) => player.index !== firstKmLoserIndex); const best = Math.min(...pool.map((player) => player.totalKm)); return pool.filter((player) => Math.abs(player.totalKm - best) < 0.001); })() : []);
+    const losers = gameMode === 'distance' && gameEnded && firstKmLoserIndex >= 0 ? [players[firstKmLoserIndex]] : [];
     const rows = ordered.map((r) => `<div class="result-row" style="--player:${r.player.color}"><span class="rank-badge">${r.skipped ? '–' : r.rank + 1}</span><span class="result-symbol">${r.player.symbol}</span><span class="result-name">${escapeHtml(r.player.name)}</span><span class="result-distance">${r.skipped ? 'Kein Tipp' : formatDistance(r.distance)}</span><strong class="result-points">${gameMode === 'points' ? (r.points ? `+${r.points}` : '±0') : `Σ ${Math.round(r.player.totalKm).toLocaleString('de-DE')} km`}</strong></div>`).join('');
     const gameMessage = gameEnded
       ? gameMode === 'points' ? (winners.length > 1 ? `Gemeinsamer Sieg: ${winners.map((p) => escapeHtml(p.name)).join(' & ')}` : `${escapeHtml(winners[0].name)} gewinnt das Spiel!`)
-        : `${losers.map((p) => escapeHtml(p.name)).join(' & ')} haben die Verlustgrenze erreicht. ${winners.map((p) => escapeHtml(p.name)).join(' & ')} gewinnen mit der kleinsten Gesamtdistanz!`
+        : `${losers.map((p) => escapeHtml(p.name)).join(' & ')} hat zuerst die Verlustgrenze erreicht. ${winners.map((p) => escapeHtml(p.name)).join(' & ')} ${winners.length > 1 ? 'gewinnen' : 'gewinnt'} mit der kleinsten Gesamtdistanz!`
       : roundLeaders.length > 1 ? `Geteilte Führung: ${roundLeaders.map((result) => escapeHtml(result.player.name)).join(' & ')} waren gleich nah!` : winner ? `${escapeHtml(winner.player.name)} war am nächsten dran!` : 'Diese Runde hat niemand getippt.';
     const winnerSummary = gameEnded ? winnerHistoryMarkup(winners) : '';
     $('#results').innerHTML = `<h2>${gameMessage} <span aria-hidden="true">✦</span></h2><p class="muted">${escapeHtml(place.name)} liegt bei ${escapeHtml(place.location)}. Die Linien zeigen die Großkreis-Entfernung.</p><div class="reveal-map" id="revealMap"><div class="reveal-controls" aria-label="Kartensteuerung"><button type="button" id="revealZoomIn" aria-label="Vergrößern">＋</button><button type="button" id="revealZoomOut" aria-label="Verkleinern">−</button><button type="button" id="revealZoomReset" aria-label="Karte zurücksetzen">Welt</button></div></div><div class="result-list">${rows}</div>${winnerSummary}${gameEnded ? '<p class="auto-countdown">Spiel beendet.</p>' : '<p class="auto-countdown" id="nextCountdown">Die nächste Runde startet automatisch in 12 Sek.</p>'}<div class="result-actions">${gameEnded ? '<button class="primary" id="newGameFromResult" type="button">Neues Spiel</button>' : '<button class="primary" id="nextRound" type="button">Jetzt weiter <span aria-hidden="true">→</span></button>'}</div>`;
