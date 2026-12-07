@@ -65,7 +65,7 @@
       ['Ha Long Bay','Tausende Kalksteininseln ragen aus dem Meer.',20.9101,107.1839,'Halong Bay in Vietnam.jpg','Vietnam']
     ]}
   ].map((topic) => ({...topic, places: topic.places.map(([name, hint, lat, lon, imageFile, location]) => ({
-    name, hint, lat, lon, location,
+    name, hint, lat, lon, location, imageFile,
     image: `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(imageFile)}?width=900`
   }))}));
   let roundPlaces = [];
@@ -89,6 +89,7 @@
   let revealView = null;
   let revealPointer = null;
   let timerLimit = 0;
+  let mapStyle = 'pastel';
   let secondsLeft = 0;
   let turnTimer = null;
   let autoAdvanceTimer = null;
@@ -134,13 +135,13 @@
       index: i, name: input.value.trim() || `Spieler ${i + 1}`,
       color: COLORS[i], symbol: SYMBOLS[i], points: 0, totalKm: 0
     }));
-    gameMode = $('#gameMode').value;
+    gameMode = Number($('#gameMode').value) === 1 ? 'distance' : 'points';
     targetPoints = Math.max(6, Math.min(60, Math.round(Number($('#targetPoints').value) || 15)));
     $('#targetPoints').value = targetPoints;
     targetKm = Math.max(500, Math.min(100000, Math.round(Number($('#targetKm').value) || 5000)));
     $('#targetKm').value = targetKm;
     roundHistory = [];
-    timerLimit = Math.max(0, Number($('#timerLimit').value) || 0);
+    timerLimit = [0, 30, 45, 60, 90][Number($('#timerSlider').value)] || 0;
     gameEnded = false;
     round = 1;
     current = 0;
@@ -166,7 +167,10 @@
     const place = activePlace();
     $('#roundLabel').textContent = `RUNDE ${round}`;
     $('#topMeta').textContent = `Runde ${round}`;
-    $('#briefing').innerHTML = `<div class="briefing-head"><div class="eyebrow">Runde ${round} · Seht euch das Wahrzeichen an</div><h2>Wer hat die Karte gesehen?</h2></div><div class="landmark-card"><img class="landmark-photo" src="${place.image}" alt="Referenzbild: ${escapeHtml(place.name)}" loading="eager"><div class="landmark-info"><h2>${escapeHtml(place.name)}</h2><p>${escapeHtml(place.hint)}</p></div></div><p class="muted">Wenn alle das Wahrzeichen gesehen haben, tippt einmal auf OK.</p><div class="ready-grid"><button class="ready-button primary" id="briefingOK" type="button">OK, jetzt raten <span aria-hidden="true">→</span></button></div>`;
+    $('#gameScreen').classList.remove('active-round');
+    $('#gameTitle').textContent = `Gesucht: ${place.name}`;
+    $('#briefing').innerHTML = `<div class="briefing-head"><div class="eyebrow">Runde ${round} · Gesucht wird</div></div><article class="landmark-hero"><div class="landmark-photo-wrap"><img class="landmark-photo" src="${place.image}" data-image-query="${escapeHtml(place.imageFile)}" alt="${escapeHtml(place.name)}" loading="eager"><div class="landmark-placeholder" hidden>Bild wird geladen …</div></div><div class="landmark-hero-info"><h2>${escapeHtml(place.name)}</h2><p>${escapeHtml(place.hint)}</p></div></article><div class="ready-grid"><button class="ready-button primary" id="briefingOK" type="button">OK <span aria-hidden="true">→</span></button></div>`;
+    installLandmarkFallback($('#briefing .landmark-photo'));
     $('#briefing').hidden = false;
     $('#briefingOK').addEventListener('click', startGuessing);
     $('#briefingOK').focus();
@@ -208,12 +212,75 @@
   }
 
   function updateModeSettings() {
-    const pointsMode = $('#gameMode').value === 'points';
+    const pointsMode = Number($('#gameMode').value) === 0;
     $('#pointsSetting').hidden = !pointsMode;
     $('#distanceSetting').hidden = pointsMode;
+    $('#pointsModeLabel').classList.toggle('selected', pointsMode);
+    $('#distanceModeLabel').classList.toggle('selected', !pointsMode);
+    syncSetupSliders();
+  }
+
+  function syncSetupSliders() {
+    const values = [
+      ['#gameMode', (Number($('#gameMode').value) * 100), null],
+      ['#targetPoints', (Number($('#targetPoints').value) - 6) / 54 * 100, $('#pointsValue')],
+      ['#targetKm', (Number($('#targetKm').value) - 500) / 19500 * 100, $('#distanceValue')],
+      ['#timerSlider', Number($('#timerSlider').value) / 4 * 100, $('#timerValue')]
+    ];
+    values.forEach(([selector, progress, output]) => {
+      const input = $(selector);
+      input.style.setProperty('--range-progress', `${progress}%`);
+      if (!output) return;
+      if (selector === '#targetPoints') output.value = `${input.value} Punkte`;
+      if (selector === '#targetKm') output.value = `${Number(input.value).toLocaleString('de-DE')} km`;
+      if (selector === '#timerSlider') output.value = ['Kein Zeitlimit', '30 Sekunden', '45 Sekunden', '60 Sekunden', '90 Sekunden'][Number(input.value)];
+    });
+  }
+
+  function installLandmarkFallback(img) {
+    if (!img) return;
+    const wrap = img.closest('.landmark-photo-wrap');
+    let retried = false;
+    img.addEventListener('error', async () => {
+      if (retried) {
+        img.hidden = true;
+        const placeholder = wrap.querySelector('.landmark-placeholder');
+        placeholder.hidden = false;
+        placeholder.textContent = img.alt;
+        return;
+      }
+      retried = true;
+      try {
+        const query = img.dataset.imageQuery.replace(/\.[^.]+$/, '');
+        const response = await fetch(`https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=1&srsearch=${encodeURIComponent(query)}&format=json&origin=*`);
+        const data = await response.json();
+        const title = data.query?.search?.[0]?.title;
+        if (!title) throw new Error('No matching Commons image');
+        img.src = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(title.replace(/^File:/, ''))}?width=1400`;
+      } catch {
+        img.hidden = true;
+        const placeholder = wrap.querySelector('.landmark-placeholder');
+        placeholder.hidden = false;
+        placeholder.textContent = img.alt;
+      }
+    });
+  }
+
+  function setMapStyle(style) {
+    mapStyle = ['pastel', 'landscape', 'shaded'].includes(style) ? style : 'pastel';
+    $('#mapStyle').value = mapStyle;
+    const frame = $('.map-frame');
+    frame.classList.remove('map-pastel', 'map-landscape', 'map-shaded');
+    frame.classList.add(`map-${mapStyle}`);
+    const reveal = $('#revealMap svg');
+    if (reveal) {
+      reveal.classList.remove('map-pastel', 'map-landscape', 'map-shaded');
+      reveal.classList.add(`map-${mapStyle}`);
+    }
   }
 
   function startGuessing() {
+    $('#gameScreen').classList.add('active-round');
     $('#briefing').hidden = true;
     $('#roundContent').hidden = false;
     current = 0;
@@ -576,13 +643,13 @@
       ? (gameEnded ? players.filter((player) => player.points === topScore) : [])
       : (gameEnded ? (() => { const pool = players.filter((player) => player.index !== firstKmLoserIndex); const best = Math.min(...pool.map((player) => player.totalKm)); return pool.filter((player) => Math.abs(player.totalKm - best) < 0.001); })() : []);
     const losers = gameMode === 'distance' && gameEnded && firstKmLoserIndex >= 0 ? [players[firstKmLoserIndex]] : [];
-    const rows = ordered.map((r) => `<div class="result-row" style="--player:${r.player.color}"><span class="rank-badge">${r.skipped ? '–' : r.rank + 1}</span><span class="result-symbol">${r.player.symbol}</span><span class="result-name">${escapeHtml(r.player.name)}</span><span class="result-distance">${r.skipped ? 'Kein Tipp' : formatDistance(r.distance)}</span><strong class="result-points">${gameMode === 'points' ? (r.points ? `+${r.points}` : '±0') : `Σ ${Math.round(r.player.totalKm).toLocaleString('de-DE')} km`}</strong></div>`).join('');
+    const rows = ordered.map((r) => `<div class="result-row" style="--player:${r.player.color}"><span class="rank-badge">${r.skipped ? '–' : r.rank + 1}</span><span class="result-symbol">${r.player.symbol}</span><span class="result-name">${escapeHtml(r.player.name)}</span><span class="result-distance">${r.skipped ? 'Kein Tipp' : formatDistance(r.distance)}</span><strong class="result-points ${gameMode === 'distance' ? 'km-total' : ''}">${gameMode === 'points' ? (r.points ? `+${r.points}` : '±0') : `Gesamt ${Math.round(r.player.totalKm).toLocaleString('de-DE')} km`}</strong></div>`).join('');
     const gameMessage = gameEnded
       ? gameMode === 'points' ? (winners.length > 1 ? `Gemeinsamer Sieg: ${winners.map((p) => escapeHtml(p.name)).join(' & ')}` : `${escapeHtml(winners[0].name)} gewinnt das Spiel!`)
         : `${losers.map((p) => escapeHtml(p.name)).join(' & ')} hat zuerst die Verlustgrenze erreicht. ${winners.map((p) => escapeHtml(p.name)).join(' & ')} ${winners.length > 1 ? 'gewinnen' : 'gewinnt'} mit der kleinsten Gesamtdistanz!`
       : roundLeaders.length > 1 ? `Geteilte Führung: ${roundLeaders.map((result) => escapeHtml(result.player.name)).join(' & ')} waren gleich nah!` : winner ? `${escapeHtml(winner.player.name)} war am nächsten dran!` : 'Diese Runde hat niemand getippt.';
     const winnerSummary = gameEnded ? winnerHistoryMarkup(winners) : '';
-    $('#results').innerHTML = `<h2>${gameMessage} <span aria-hidden="true">✦</span></h2><p class="muted">${escapeHtml(place.name)} liegt bei ${escapeHtml(place.location)}. Die Linien zeigen die Großkreis-Entfernung.</p><div class="reveal-map" id="revealMap"><div class="reveal-controls" aria-label="Kartensteuerung"><button type="button" id="revealZoomIn" aria-label="Vergrößern">＋</button><button type="button" id="revealZoomOut" aria-label="Verkleinern">−</button><button type="button" id="revealZoomReset" aria-label="Karte zurücksetzen">Welt</button></div></div><div class="result-list">${rows}</div>${winnerSummary}${gameEnded ? '<p class="auto-countdown">Spiel beendet.</p>' : '<p class="auto-countdown" id="nextCountdown">Die nächste Runde startet automatisch in 12 Sek.</p>'}<div class="result-actions">${gameEnded ? '<button class="primary" id="newGameFromResult" type="button">Neues Spiel</button>' : '<button class="primary" id="nextRound" type="button">Jetzt weiter <span aria-hidden="true">→</span></button>'}</div>`;
+    $('#results').innerHTML = `<h2>${gameMessage} <span aria-hidden="true">✦</span></h2><p class="muted">${escapeHtml(place.name)} liegt bei ${escapeHtml(place.location)}. Die Linien zeigen die Großkreis-Entfernung.</p><div class="reveal-map" id="revealMap"><div class="reveal-controls" aria-label="Kartensteuerung"><select id="revealMapStyle" aria-label="Kartenstil"><option value="pastel">Pastell</option><option value="landscape">Landschaft</option><option value="shaded">Schattierung</option></select><button type="button" id="revealZoomIn" aria-label="Vergrößern">＋</button><button type="button" id="revealZoomOut" aria-label="Verkleinern">−</button><button type="button" id="revealZoomReset" aria-label="Karte zurücksetzen">Welt</button></div></div><div class="result-list">${rows}</div>${winnerSummary}${gameEnded ? '<p class="auto-countdown">Spiel beendet.</p>' : '<p class="auto-countdown" id="nextCountdown">Die nächste Runde startet automatisch in 12 Sek.</p>'}<div class="result-actions">${gameEnded ? '<button class="primary" id="newGameFromResult" type="button">Neues Spiel</button>' : '<button class="primary" id="nextRound" type="button">Jetzt weiter <span aria-hidden="true">→</span></button>'}</div>`;
     $('#results').hidden = false;
     drawRevealMap(place);
     bindRevealMap();
@@ -639,8 +706,12 @@
     svgMap.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     const lines = routeData.map((route) => routePath(route.points).map((d) => `<path d="${d}" fill="none" stroke="${route.player.color}" opacity=".9"/>`).join('')).join('');
     const guessesMarkup = routeData.map((route) => { const [gx, gy] = project(route.guess.lat, route.guess.lon); return `<g transform="translate(${gx} ${gy})" class="reveal-marker guess-marker"><circle fill="${route.player.color}" stroke="white"/><text fill="white" font-weight="900" text-anchor="middle" dominant-baseline="central">${route.player.symbol}</text></g>`; }).join('');
-    svgMap.innerHTML = `<rect x="0" y="0" width="${MAP.w}" height="${MAP.h}" fill="#8fd1ec"/>${mapShapes()}<g class="distance-lines">${lines}</g>${guessesMarkup}<g transform="translate(${x} ${y})" class="reveal-marker solution-marker"><circle fill="#0f2c63" stroke="white"/><text fill="white" font-weight="900" text-anchor="middle" dominant-baseline="central">★</text></g>`;
+    svgMap.innerHTML = `<rect class="reveal-ocean" x="0" y="0" width="${MAP.w}" height="${MAP.h}" fill="#8fd1ec"/><image class="terrain-layer" x="0" y="0" width="${MAP.w}" height="${MAP.h}" href="https://commons.wikimedia.org/wiki/Special:FilePath/Equal%20Earth%20projection%20SW.jpg?width=2400" preserveAspectRatio="none"/><g class="reveal-countries">${mapShapes()}</g><g class="distance-lines">${lines}</g>${guessesMarkup}<g transform="translate(${x} ${y})" class="reveal-marker solution-marker"><circle fill="#0f2c63" stroke="white"/><text fill="white" font-weight="900" text-anchor="middle" dominant-baseline="central">★</text></g>`;
     $('#revealMap').prepend(svgMap);
+    svgMap.classList.add(`map-${mapStyle}`);
+    $('#revealMapStyle').value = mapStyle;
+    $('#revealMapStyle').addEventListener('change', (event) => setMapStyle(event.target.value));
+    setMapStyle(mapStyle);
     updateRevealCamera();
   }
 
@@ -730,8 +801,11 @@
 
   $('#addPlayer').addEventListener('click', () => addPlayer());
   renderTopics();
-  $('#gameMode').addEventListener('change', updateModeSettings);
+  $('#gameMode').addEventListener('input', updateModeSettings);
+  ['#targetPoints', '#targetKm', '#timerSlider'].forEach((selector) => $(selector).addEventListener('input', syncSetupSliders));
+  $('#mapStyle').addEventListener('change', (event) => setMapStyle(event.target.value));
   updateModeSettings();
+  setMapStyle('pastel');
   $('#startGame').addEventListener('click', startGame);
   $('#newGameButton').addEventListener('click', resetGame);
   $('#submitGuess').addEventListener('click', submitGuess);

@@ -32,11 +32,10 @@
           <div id="playerFields" class="player-fields"></div>
           <button class="add-player" id="addPlayer" type="button"><span>＋</span> Spieler hinzufügen</button>
           <section class="topic-picker" aria-labelledby="topicTitle"><div class="section-heading"><h2 id="topicTitle">Was wollt ihr entdecken?</h2><span class="muted" id="topicCount"></span></div><p class="topic-help">Wählt ein Thema oder kombiniert mehrere. Innerhalb der Auswahl kommen die Orte in gemischter Reihenfolge.</p><div id="topicChoices" class="topic-choices"></div></section>
-          <div class="landmark-note"><span class="note-icon">✦</span><span>Jede Runde zeigt ein Referenzbild, den Namen und einen kurzen Hinweis.</span></div>
-          <label class="setup-option" for="gameMode">Spielmodus <select id="gameMode"><option value="points" selected>Punkte sammeln</option><option value="distance">Kilometer daneben</option></select></label>
-          <label class="setup-option mode-setting" id="pointsSetting" for="targetPoints">Spielziel in Punkten <input id="targetPoints" type="number" min="6" max="60" step="1" value="15"><small>Das Spiel endet nach der Runde, in der jemand das Ziel erreicht.</small></label>
-          <label class="setup-option mode-setting" id="distanceSetting" for="targetKm" hidden>Verlustgrenze in km <input id="targetKm" type="number" min="500" max="100000" step="500" value="5000"><small>Wer die Grenze zuerst erreicht, scheidet aus. Die kleinste Gesamtdistanz gewinnt.</small></label>
-          <label class="setup-option" for="timerLimit">Zeit pro Tipp <select id="timerLimit"><option value="0" selected>Kein Zeitlimit</option><option value="30">30 Sekunden</option><option value="45">45 Sekunden</option><option value="60">60 Sekunden</option><option value="90">90 Sekunden</option></select><small>Bei Ablauf wird ein gesetzter Tipp abgegeben; ohne Tipp verfällt der Zug.</small></label>
+          <div class="setup-slider mode-slider" aria-label="Spielmodus"><span id="pointsModeLabel" class="selected">Punkte</span><input id="gameMode" type="range" min="0" max="1" step="1" value="0" aria-label="Spielmodus: Punkte oder Kilometer daneben"><span id="distanceModeLabel">km daneben</span></div>
+          <label class="setup-slider mode-setting" id="pointsSetting" for="targetPoints"><span>Spielziel in Punkten</span><output id="pointsValue" for="targetPoints">15</output><input id="targetPoints" type="range" min="6" max="60" step="1" value="15"><small>Das Spiel endet nach der Runde, in der jemand das Ziel erreicht.</small></label>
+          <label class="setup-slider mode-setting" id="distanceSetting" for="targetKm" hidden><span>Verlustgrenze in km</span><output id="distanceValue" for="targetKm">5.000 km</output><input id="targetKm" type="range" min="500" max="20000" step="500" value="5000"><small>Wer die Grenze zuerst erreicht, scheidet aus. Die kleinste Gesamtdistanz gewinnt.</small></label>
+          <label class="setup-slider" for="timerSlider"><span>Zeit pro Tipp</span><output id="timerValue" for="timerSlider">Kein Zeitlimit</output><input id="timerSlider" type="range" min="0" max="4" step="1" value="0"><small>Bei Ablauf wird ein gesetzter Tipp abgegeben; ohne Tipp verfällt der Zug.</small></label>
           <button class="primary start-button" id="startGame" type="button">Spiel starten <span aria-hidden="true">→</span></button>
         </div>
       </section>
@@ -59,13 +58,14 @@
                 <filter id="pinShadow" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#10213f" flood-opacity=".32"/></filter>
               </defs>
               <rect class="ocean" width="1000" height="434.7"/>
-              <rect width="1000" height="434.7" fill="url(#graticule)" pointer-events="none"/>
+              <image id="terrainLayer" x="0" y="0" width="1000" height="434.7" href="https://commons.wikimedia.org/wiki/Special:FilePath/Equal%20Earth%20projection%20SW.jpg?width=2400" preserveAspectRatio="none" pointer-events="none"/>
+              <rect id="graticuleLayer" width="1000" height="434.7" fill="url(#graticule)" pointer-events="none"/>
               <g id="continentLayer" class="continents" pointer-events="none"></g>
               <g id="pins"></g>
               <g id="correctPin" hidden></g>
               <rect class="map-hit" width="1000" height="434.7" fill="transparent"/>
             </svg>
-            <div class="map-controls" aria-label="Kartensteuerung"><button id="zoomIn" type="button" aria-label="Vergrößern">＋</button><button id="zoomOut" type="button" aria-label="Verkleinern">−</button><button id="zoomReset" type="button" aria-label="Karte zurücksetzen">Welt</button></div>
+            <div class="map-controls" aria-label="Kartensteuerung"><select id="mapStyle" aria-label="Kartenstil"><option value="pastel">Pastell</option><option value="landscape">Landschaft</option><option value="shaded">Schattierung</option></select><button id="zoomIn" type="button" aria-label="Vergrößern">＋</button><button id="zoomOut" type="button" aria-label="Verkleinern">−</button><button id="zoomReset" type="button" aria-label="Karte zurücksetzen">Welt</button></div>
             <div class="map-legend" id="mapLegend"><span class="legend-dot"></span>Dein Tipp</div>
           </div>
           <div class="submit-row"><div class="guess-status" id="guessStatus">Tippe auf die Karte, um deinen Tipp zu setzen.</div><div class="guess-actions"><button class="secondary" id="clearGuess" type="button" disabled>Tipp löschen</button><button class="primary" id="submitGuess" type="button" disabled>Tipp abgeben <span aria-hidden="true">→</span></button></div></div>

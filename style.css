@@ -15,3 +15,105 @@
 @media(max-width:760px){.game-layout{grid-template-columns:minmax(0,1fr) 70px;gap:7px}.score-track-panel{padding:7px 3px}.score-track{min-height:150px}.track-heading h2{font-size:14px}.track-marker{width:18px;height:18px;font-size:9px}.track-player{font-size:8px}.map-frame{min-height:280px;aspect-ratio:1.25}.briefing .landmark-photo{width:90px;height:68px}.winner-summary{padding:10px}.winner-round{grid-template-columns:52px minmax(0,1fr) auto;gap:4px 8px;font-size:11px}.winner-round strong{grid-column:2}.winner-round>span:nth-of-type(2){grid-column:2}.winner-round>b{grid-column:3;grid-row:1/4}.winner-round>span:nth-of-type(3){grid-column:2}.reveal-map{height:230px}}
 .game-layout{align-items:start}.score-track-panel{align-self:start;height:fit-content}.score-track{flex:0 0 135px;height:135px;min-height:0}.track-rail{top:6px;bottom:6px}
 @media(max-width:760px){.map-frame{aspect-ratio:1.9;min-height:180px}}
+
+/* Equal Earth map options */
+.map-frame #terrainLayer{display:none}
+.map-frame.map-landscape{background:#397f9a}
+.map-frame.map-landscape .ocean,.map-frame.map-landscape #graticuleLayer,.map-frame.map-landscape #continentLayer{display:none}
+.map-frame.map-landscape #terrainLayer{display:block}
+.map-frame.map-shaded{background:#fff}
+.map-frame.map-shaded .ocean{fill:#fff}
+.map-frame.map-shaded #graticuleLayer{display:none}
+.map-frame.map-shaded .continents{fill:#292929;stroke:#292929}
+.continents{stroke-width:.7;vector-effect:non-scaling-stroke}
+.map-controls select,.reveal-controls select{min-width:100%;height:36px;padding:0 7px;border:1px solid #d5e0ee;border-radius:9px;background:#fffdf8;color:var(--navy);font:800 12px var(--text);box-shadow:0 2px 6px #0f2c6320}
+.reveal-map svg .terrain-layer{display:none}
+.reveal-map svg.map-landscape .terrain-layer{display:block}
+.reveal-map svg.map-landscape .reveal-countries{display:none}
+.reveal-map svg.map-shaded .reveal-ocean{fill:#fff}
+.reveal-map svg.map-shaded .reveal-countries path{fill:#292929!important;stroke:#292929!important}
+.reveal-map svg .reveal-countries path{stroke:#e2d9be;stroke-width:.7;vector-effect:non-scaling-stroke}
+.reveal-map svg.map-shaded .reveal-countries path{stroke-width:.35}
+.reveal-controls select{min-width:104px;min-height:34px}
+
+/* Landmark briefing: image and landmark name lead the page. */
+.briefing{padding:clamp(18px,3vw,34px)}
+.briefing-head h2{display:none}
+.briefing .landmark-hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);min-height:clamp(280px,48vh,500px);margin:14px 0 12px;overflow:hidden;border-radius:18px;background:#fff;border:1px solid #dce8f1;box-shadow:0 8px 24px #0f2c6320}
+.landmark-photo-wrap{position:relative;min-height:260px;overflow:hidden;background:linear-gradient(145deg,#d9f1fb,#9cc8a2)}
+.briefing .landmark-photo{width:100%;height:100%;display:block;object-fit:cover}
+.landmark-placeholder{position:absolute;inset:0;display:grid;place-items:center;padding:24px;color:var(--navy);font:700 clamp(25px,4vw,48px)/1.05 var(--display);text-align:center;background:radial-gradient(ellipse at 50% 20%,#e0f6ff,#a8dcf2 72%)}
+.landmark-hero-info{display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,4vw,48px)}
+.landmark-hero-info h2{margin:0;color:var(--navy);font:700 clamp(32px,5vw,62px)/.98 var(--display);letter-spacing:-.03em}
+.landmark-hero-info p{margin:14px 0 0;color:var(--muted);font-size:clamp(16px,1.7vw,21px);font-weight:800}
+.briefing .ready-grid{margin-top:12px}
+.briefing .ready-button.primary{min-width:170px}
+.result-points.km-total{min-width:0;font:800 13px var(--text)}
+
+/* Landscape iPad: give the map most of the available viewport. */
+@media (orientation:landscape) and (min-width:768px) and (max-width:1366px){
+  .app{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+  .topbar{height:54px;flex:none}
+  main{width:100%;flex:1;min-height:0}
+  footer{min-height:26px;flex:none;font-size:11px}
+  .panel{margin-bottom:8px;border-radius:18px}
+  .game{padding:12px 18px;gap:8px;overflow:auto}
+  .game-heading h1{font-size:clamp(26px,3vw,34px);margin-top:2px}
+  .game-layout{grid-template-columns:minmax(0,1fr) 92px;gap:12px;flex:1;min-height:0}
+  .game-main{gap:8px}
+  .round-content{gap:8px}
+  .turn-banner{min-height:30px}
+  .map-instructions b{font-size:18px}
+  .map-frame{height:clamp(290px,49vh,450px);min-height:0;max-height:none;aspect-ratio:auto;flex:none}
+  .submit-row{min-height:46px}
+  .submit-row .primary,.guess-actions .secondary{min-height:46px}
+  .score-track-panel{width:92px}
+  .briefing{padding:14px 20px}
+  .briefing .landmark-hero{grid-template-columns:minmax(0,1.2fr) minmax(250px,.8fr);min-height:clamp(280px,48vh,420px);margin:8px 0}
+  .landmark-photo-wrap{min-height:250px}
+  .reveal-map{max-height:42vh;min-height:240px}
+  .results{padding:15px}
+  .result-list{gap:5px;margin:9px 0}
+  .result-row{padding:6px 10px}
+}
+
+@media (orientation:landscape) and (min-width:768px) and (max-width:1366px) and (max-height:760px){
+  .topbar{height:46px}
+  footer{min-height:20px}
+  .game{padding-top:8px;padding-bottom:8px;gap:6px}
+  .game-layout{gap:8px}
+  .map-frame{height:clamp(250px,46vh,350px)}
+  .briefing .landmark-hero{min-height:40vh}
+  .landmark-photo-wrap{min-height:220px}
+}
+
+/* Setup controls are touch-friendly sliders. */
+.setup-slider{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 12px;margin:14px 0;color:var(--navy);font-weight:900}
+.setup-slider output{color:var(--navy);font-weight:900;text-align:right;white-space:nowrap}
+.setup-slider input[type=range]{grid-column:1/-1;width:100%;height:28px;margin:0;appearance:none;-webkit-appearance:none;background:transparent;touch-action:pan-y;cursor:pointer}
+.setup-slider input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(to right,#2678d5 0 var(--range-progress,50%),#d8e2ee var(--range-progress,50%) 100%)}
+.setup-slider input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:#d8e2ee}
+.setup-slider input[type=range]::-moz-range-progress{height:8px;border-radius:8px;background:#2678d5}
+.setup-slider input[type=range]::-webkit-slider-thumb{width:24px;height:24px;margin-top:-8px;appearance:none;-webkit-appearance:none;border:3px solid white;border-radius:50%;background:#2678d5;box-shadow:0 1px 5px #0f2c6355}
+.setup-slider input[type=range]::-moz-range-thumb{width:18px;height:18px;border:3px solid white;border-radius:50%;background:#2678d5;box-shadow:0 1px 5px #0f2c6355}
+.setup-slider small{grid-column:1/-1;color:var(--muted);font-size:12px;font-weight:700}
+.mode-slider{grid-template-columns:auto minmax(100px,1fr) auto;gap:12px;margin:18px 0 8px}
+.mode-slider span{color:var(--muted);font-size:14px}
+.mode-slider span.selected{color:var(--navy)}
+.mode-slider input[type=range]{grid-column:auto}
+.mode-setting[hidden]{display:none}
+.setup-card{max-height:min(80vh,820px);overflow:auto;overscroll-behavior:contain}
+
+/* The score rail stays short on the briefing screen and matches the map in play. */
+#gameScreen.active-round .game-layout{align-items:stretch}
+#gameScreen.active-round .score-track-panel{align-self:stretch;height:auto}
+#gameScreen.active-round .score-track{flex:1 1 auto;height:auto;min-height:180px}
+
+@media (orientation:landscape) and (min-width:768px) and (max-width:1366px){
+  .setup{grid-template-columns:minmax(0,.85fr) minmax(390px,1.15fr);gap:clamp(20px,4vw,56px);padding:clamp(18px,3vw,40px)}
+  .setup-card{max-height:calc(100vh - 120px);padding:20px}
+  .setup-card .topic-picker{margin:12px 0 4px}
+  .setup-card .topic-help{margin:4px 0 8px}
+  .setup-card .topic-choice{min-height:40px}
+  .setup-card .setup-slider{margin:8px 0}
+}
