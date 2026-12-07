@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f2c63">
+  <title>Wo ist?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Wo ist? Startseite">
+        <span class="brand-mark" aria-hidden="true">⌖</span><span>Wo ist<span class="brand-q">?</span></span>
+      </a>
+      <div class="top-meta" id="topMeta" hidden></div>
+      <button class="ghost" id="newGameButton" type="button" hidden>Neues Spiel</button>
+    </header>
+
+    <main>
+      <section class="panel setup" id="setupScreen">
+        <div class="intro">
+          <div class="eyebrow">Die Welt wartet auf euren Tipp</div>
+          <h1>Wo ist<span class="brand-q">?</span></h1>
+          <p>Schaut euch die Sehenswürdigkeit an, zoomt in die Weltkarte und setzt euren Tipp. Wer am nächsten dran ist, sammelt die meisten Punkte.</p>
+        </div>
+        <div class="setup-card">
+          <div class="section-heading"><h2>Wer spielt mit?</h2><span class="muted" id="playerCount">2 von 5</span></div>
+          <div id="playerFields" class="player-fields"></div>
+          <button class="add-player" id="addPlayer" type="button"><span>＋</span> Spieler hinzufügen</button>
+          <section class="topic-picker" aria-labelledby="topicTitle"><div class="section-heading"><h2 id="topicTitle">Was wollt ihr entdecken?</h2><span class="muted" id="topicCount"></span></div><p class="topic-help">Wählt ein Thema oder kombiniert mehrere. Innerhalb der Auswahl kommen die Orte in gemischter Reihenfolge.</p><div id="topicChoices" class="topic-choices"></div></section>
+          <div class="landmark-note"><span class="note-icon">✦</span><span>Jede Runde zeigt ein Referenzbild, den Namen und einen kurzen Hinweis.</span></div>
+          <label class="setup-option" for="gameMode">Spielmodus <select id="gameMode"><option value="points" selected>Punkte sammeln</option><option value="distance">Kilometer daneben</option></select></label>
+          <label class="setup-option mode-setting" id="pointsSetting" for="targetPoints">Spielziel in Punkten <input id="targetPoints" type="number" min="6" max="60" step="1" value="15"><small>Das Spiel endet nach der Runde, in der jemand das Ziel erreicht.</small></label>
+          <label class="setup-option mode-setting" id="distanceSetting" for="targetKm" hidden>Verlustgrenze in km <input id="targetKm" type="number" min="500" max="100000" step="500" value="5000"><small>Wer die Grenze zuerst erreicht, scheidet aus. Die kleinste Gesamtdistanz gewinnt.</small></label>
+          <label class="setup-option" for="timerLimit">Zeit pro Tipp <select id="timerLimit"><option value="0" selected>Kein Zeitlimit</option><option value="30">30 Sekunden</option><option value="45">45 Sekunden</option><option value="60">60 Sekunden</option><option value="90">90 Sekunden</option></select><small>Bei Ablauf wird ein gesetzter Tipp abgegeben; ohne Tipp verfällt der Zug.</small></label>
+          <button class="primary start-button" id="startGame" type="button">Spiel starten <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="panel game" id="gameScreen" hidden>
+        <div class="game-heading">
+          <div><div class="eyebrow" id="roundLabel">RUNDE 1</div><h1 id="gameTitle">Wo steht dieses Bauwerk?</h1></div>
+          <div class="scoreboard" id="scoreboard" aria-label="Spielstand"></div>
+        </div>
+        <div class="game-layout">
+          <div class="game-main">
+            <section class="briefing" id="briefing" tabindex="-1" hidden></section>
+            <div class="round-content" id="roundContent" hidden>
+          <div class="turn-banner" id="turnBanner"></div>
+          <div class="map-instructions"><b>Setze oder verschiebe deinen Tipp</b><span>Tippen/klicken · Ziehen zum Verschieben · Mausrad oder +/− zum Zoomen</span><span class="turn-timer" id="turnTimer" aria-live="off">Ohne Zeitlimit</span><span class="sr-only" id="timerAnnouncement" aria-live="polite" aria-atomic="true"></span></div>
+          <div class="map-frame">
+            <svg id="worldMap" viewBox="0 0 1000 434.7" preserveAspectRatio="xMidYMid meet" role="application" tabindex="0" aria-label="Interaktive Weltkarte. Tippe auf die Karte oder positioniere deinen Tipp mit den Pfeiltasten. Enter oder Leertaste gibt den Tipp ab.">
+              <defs>
+                <pattern id="graticule" width="100" height="50" patternUnits="userSpaceOnUse"><path d="M100 0H0V50" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/></pattern>
+                <filter id="pinShadow" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#10213f" flood-opacity=".32"/></filter>
+              </defs>
+              <rect class="ocean" width="1000" height="434.7"/>
+              <rect width="1000" height="434.7" fill="url(#graticule)" pointer-events="none"/>
+              <g id="continentLayer" class="continents" pointer-events="none"></g>
+              <g id="pins"></g>
+              <g id="correctPin" hidden></g>
+              <rect class="map-hit" width="1000" height="434.7" fill="transparent"/>
+            </svg>
+            <div class="map-controls" aria-label="Kartensteuerung"><button id="zoomIn" type="button" aria-label="Vergrößern">＋</button><button id="zoomOut" type="button" aria-label="Verkleinern">−</button><button id="zoomReset" type="button" aria-label="Karte zurücksetzen">Welt</button></div>
+            <div class="map-legend" id="mapLegend"><span class="legend-dot"></span>Dein Tipp</div>
+          </div>
+          <div class="submit-row"><div class="guess-status" id="guessStatus">Tippe auf die Karte, um deinen Tipp zu setzen.</div><div class="guess-actions"><button class="secondary" id="clearGuess" type="button" disabled>Tipp löschen</button><button class="primary" id="submitGuess" type="button" disabled>Tipp abgeben <span aria-hidden="true">→</span></button></div></div>
+        </div>
+        <section class="handoff" id="handoff" tabindex="-1" hidden></section>
+        <section class="results" id="results" tabindex="-1" hidden></section>
+          </div>
+          <aside class="score-track-panel" aria-label="Punkte-Rechenschieber">
+            <div class="track-heading"><h2>Punkte</h2><span id="goalLabel">Ziel 15</span></div>
+            <div class="score-track" id="scoreTrack"></div>
+            <div class="track-legend" id="trackLegend"></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer>Ein Spiel für neugierige Weltentdecker <span>✦</span></footer>
+  </div>
+  <script src="map-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
