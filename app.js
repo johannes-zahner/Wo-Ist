@@ -4,7 +4,7 @@
   const COLORS = ['#e94f58', '#2678d5', '#f0a629', '#21a778', '#965bc7'];
   const SYMBOLS = ['●', '▲', '■', '◆', '✦'];
   const TOPICS = [
-    { id: 'new-wonders', name: 'Neue Weltwunder', places: [
+    { id: 'new-wonders', name: 'Neue Weltwunder', icon: '🏛️', color: '#f2c230', places: [
       ['Chinesische Mauer','Ein gewaltiges Verteidigungsbauwerk zieht sich über Bergrücken.',40.4319,116.5704,'Great Wall of China at Jinshanling.jpg','China'],
       ['Petra','Eine in rosafarbenen Fels gehauene Stadt in der Wüste.',30.3285,35.4444,'Al-Khazneh Petra Jordan.jpg','Jordanien'],
       ['Christusstatue von Rio','Eine monumentale Christusstatue blickt über eine Küstenmetropole.',-22.9519,-43.2105,'Cristo Redentor - Rio de Janeiro, Brasil.jpg','Rio de Janeiro, Brasilien'],
@@ -13,7 +13,7 @@
       ['Kolosseum','Ein steinernes Amphitheater mitten in Rom.',41.8902,12.4922,'Colosseum in Rome, Italy - April 2007.jpg','Rom, Italien'],
       ['Taj Mahal','Ein weißes Marmormausoleum am Ufer des Yamuna.',27.1751,78.0421,'Taj Mahal, Agra, India edit2.jpg','Agra, Indien']
     ]},
-    { id: 'old-wonders', name: 'Alte Weltwunder', places: [
+    { id: 'old-wonders', name: 'Alte Weltwunder', icon: '🏺', color: '#e8a24a', places: [
       ['Cheops-Pyramide','Das einzige der antiken Weltwunder, das noch weitgehend erhalten ist.',29.9792,31.1342,'Pyramid of Khufu.jpg','Gizeh, Ägypten'],
       ['Hängende Gärten von Babylon','Ein sagenumwobener Garten, dessen genauer Standort ungeklärt ist.',32.5364,44.4200,'Hanging Gardens of Babylon.jpg','Babylon, Irak (traditionelle Zuordnung)'],
       ['Zeusstatue von Olympia','Eine riesige Kultstatue stand einst im Heiligtum von Olympia.',37.6379,21.6300,'Statue of Zeus at Olympia.jpg','Olympia, Griechenland'],
@@ -22,42 +22,42 @@
       ['Koloss von Rhodos','Eine gewaltige Bronzestatue soll einst am Hafen gestanden haben.',36.4510,28.2270,'Colossus of Rhodes.jpg','Rhodos, Griechenland (traditionelle Zuordnung)'],
       ['Leuchtturm von Alexandria','Ein Leuchtturm führte Schiffe in den antiken Hafen.',31.2139,29.8856,'Lighthouse of Alexandria.jpg','Alexandria, Ägypten']
     ]},
-    { id: 'parks', name: 'Nationalparks', places: [
+    { id: 'parks', name: 'Nationalparks', icon: '🌲', color: '#3dbb7a', places: [
       ['Yellowstone-Nationalpark','Geysire und heiße Quellen prägen diesen berühmten Park.',44.4280,-110.5885,'Grand Prismatic Spring Yellowstone National Park.jpg','Wyoming, USA'],
       ['Yosemite-Nationalpark','Granithänge und Wasserfälle formen das Yosemite Valley.',37.7459,-119.5936,'Yosemite Valley from Tunnel View.jpg','Kalifornien, USA'],
       ['Banff-Nationalpark','Türkisfarbene Seen liegen zwischen den kanadischen Rocky Mountains.',51.4968,-115.9281,'Moraine Lake 17092005.jpg','Alberta, Kanada'],
       ['Serengeti-Nationalpark','Weite Savannen sind Schauplatz einer großen Tierwanderung.',-2.3333,34.8333,'Serengeti savana.jpg','Tansania'],
       ['Kruger-Nationalpark','In diesem südafrikanischen Schutzgebiet leben die Big Five.',-23.9884,31.5547,'Kruger National Park South Africa.jpg','Südafrika']
     ]},
-    { id: 'buildings', name: 'Bedeutende Gebäude', places: [
+    { id: 'buildings', name: 'Bedeutende Gebäude', icon: '🏙️', color: '#2678d5', places: [
       ['Eiffelturm','Ein Wahrzeichen aus Eisen ragt hoch über die Dächer.',48.8584,2.2945,'Eiffel Tower from the Trocadero, Paris, France.jpg','Paris, Frankreich'],
       ['Sydney Opera House','Segelartige Dächer prägen dieses Opernhaus am Hafen.',-33.8568,151.2153,'Sydney Opera House and Sydney Harbour Bridge.jpg','Sydney, Australien'],
       ['Burj Khalifa','Derzeit eines der höchsten Gebäude der Welt.',25.1972,55.2744,'Burj Khalifa.jpg','Dubai, Vereinigte Arabische Emirate'],
       ['Sagrada Família','Eine bis heute im Bau befindliche Basilika mit Türmen und Fassaden.',41.4036,2.1744,'Sagrada Familia 8-12-09.jpg','Barcelona, Spanien'],
       ['Empire State Building','Ein Wolkenkratzer im Art-déco-Stil prägt die Skyline Manhattans.',40.7484,-73.9857,'Empire State Building from the Top of the Rock.jpg','New York, USA']
     ]},
-    { id: 'rivers', name: 'Große Flüsse', places: [
+    { id: 'rivers', name: 'Große Flüsse', icon: '🌊', color: '#3bb7c9', places: [
       ['Amazonas','Einer der wasserreichsten Flüsse der Erde mündet in den Atlantik.',-0.1500,-49.0000,'Amazon river.jpg','Amazonasmündung, Brasilien'],
       ['Nil','Der lange Strom fließt durch Nordostafrika ins Mittelmeer.',30.1500,31.2000,'Nile River in Egypt.jpg','Nildelta, Ägypten'],
       ['Mississippi','Dieser nordamerikanische Strom erreicht den Golf von Mexiko.',29.1500,-89.2500,'Mississippi River delta from space.jpg','Mississippidelta, USA'],
       ['Ganges','Ein für viele Menschen heiliger Fluss fließt durch Indien und Bangladesch.',22.0500,90.0000,'Ganges River Delta.jpg','Gangesdelta, Bangladesch'],
       ['Donau','Europas zweitlängster Fluss mündet ins Schwarze Meer.',45.2000,29.7500,'Danube Delta satellite image.jpg','Donaudelta, Rumänien']
     ]},
-    { id: 'monuments', name: 'Historische Monumente', places: [
+    { id: 'monuments', name: 'Historische Monumente', icon: '🗿', color: '#8d8f99', places: [
       ['Stonehenge','Ein prähistorischer Steinkreis steht auf einer englischen Ebene.',51.1789,-1.8262,'Stonehenge2007 07 30.jpg','Wiltshire, England'],
       ['Akropolis von Athen','Ein antikes Tempelensemble überragt das Zentrum von Athen.',37.9715,23.7257,'The Acropolis of Athens.jpg','Athen, Griechenland'],
       ['Angkor Wat','Ein weitläufiger Tempelkomplex liegt im kambodschanischen Dschungel.',13.4125,103.8670,'Angkor Wat temple.jpg','Siem Reap, Kambodscha'],
       ['Moai von Rapa Nui','Monumentale Steinfiguren stehen auf einer abgelegenen Pazifikinsel.',-27.1258,-109.2767,'Moai Rano Raraku.jpg','Osterinsel, Chile'],
       ['Megalithen von Ħaġar Qim','Prähistorische Tempel aus großen Steinblöcken blicken aufs Mittelmeer.',35.8278,14.4408,'Hagar Qim temple Malta.jpg','Malta']
     ]},
-    { id: 'nature', name: 'Naturwunder', places: [
+    { id: 'nature', name: 'Naturwunder', icon: '⛰️', color: '#6e9a52', places: [
       ['Grand Canyon','Ein gewaltiger Canyon schneidet sich durch das Colorado-Plateau.',36.1069,-112.1129,'Grand Canyon view from South Rim.jpg','Arizona, USA'],
       ['Victoriafälle','Der Sambesi stürzt hier in eine tiefe, schmale Schlucht.',-17.9243,25.8572,'Victoria Falls aerial.jpg','Sambia/Simbabwe'],
       ['Mount Everest','Der höchste Gipfel der Erde liegt im Himalaya.',27.9881,86.9250,'Mount Everest as seen from Drukair2.jpg','Nepal/China'],
       ['Great Barrier Reef','Das größte Korallenriffsystem der Erde erstreckt sich vor Australiens Küste.',-18.2871,147.6992,'Great Barrier Reef.jpg','Queensland, Australien'],
       ['Iguazú-Wasserfälle','Hunderte Kaskaden liegen mitten im Regenwald.',-25.6953,-54.4367,'Iguazu Falls aerial view.jpg','Argentinien/Brasilien']
     ]},
-    { id: 'unesco', name: 'UNESCO-Welterbestätten', places: [
+    { id: 'unesco', name: 'UNESCO-Welterbestätten', icon: '⭐', color: '#965bc7', places: [
       ['Altstadt von Dubrovnik','Eine ummauerte Hafenstadt liegt an der Adriaküste.',42.6413,18.1098,'Dubrovnik Old Town.jpg','Kroatien'],
       ['Historisches Zentrum von Cusco','Die frühere Inka-Hauptstadt liegt hoch in den peruanischen Anden.',-13.5170,-71.9785,'Cusco Peru Plaza de Armas.jpg','Peru'],
       ['Felsenkirchen von Lalibela','Mittelalterliche Kirchen wurden direkt aus dem Fels gehauen.',12.0318,39.0473,'Lalibela Bete Giyorgis.jpg','Äthiopien'],
@@ -201,7 +201,7 @@
   }
 
   function renderTopics() {
-    $('#topicChoices').innerHTML = TOPICS.map((topic, index) => `<label class="topic-choice"><input type="checkbox" value="${topic.id}" ${index === 0 ? 'checked' : ''}><span class="topic-check" aria-hidden="true">✓</span><span class="topic-text"><b>${topic.name}</b><small>${topic.places.length} Orte</small></span></label>`).join('');
+    $('#topicChoices').innerHTML = TOPICS.map((topic, index) => `<label class="topic-choice" style="--topic-color:${topic.color}"><input type="checkbox" value="${topic.id}" ${index === 0 ? 'checked' : ''}><span class="topic-icon" aria-hidden="true">${topic.icon}</span><span class="topic-text"><b>${topic.name}</b><small>${topic.places.length} Orte</small></span><span class="topic-check" aria-hidden="true">✓</span></label>`).join('');
     const update = () => {
       const selected = [...document.querySelectorAll('#topicChoices input:checked')];
       $('#topicCount').textContent = selected.length ? `${selected.length} Themen · ${selected.reduce((sum, input) => sum + TOPICS.find((topic) => topic.id === input.value).places.length, 0)} Orte` : 'Bitte Thema wählen';
@@ -799,8 +799,22 @@
     $('#startGame').focus();
   }
 
+  function renderIntroFan() {
+    const fan = $('#introFan');
+    if (!fan) return;
+    const samples = [
+      TOPICS.find((t) => t.id === 'buildings').places[0],
+      TOPICS.find((t) => t.id === 'nature').places[0],
+      TOPICS.find((t) => t.id === 'new-wonders').places[0],
+      TOPICS.find((t) => t.id === 'monuments').places[0]
+    ];
+    const angles = [-11, -4, 5, 13];
+    fan.innerHTML = samples.map((place, i) => `<div class="postcard" style="--r:${angles[i]}deg;--i:${i}"><img src="${place.image}" alt="" loading="lazy" onerror="this.style.display='none'"></div>`).join('');
+  }
+
   $('#addPlayer').addEventListener('click', () => addPlayer());
   renderTopics();
+  renderIntroFan();
   $('#gameMode').addEventListener('input', updateModeSettings);
   ['#targetPoints', '#targetKm', '#timerSlider'].forEach((selector) => $(selector).addEventListener('input', syncSetupSliders));
   $('#mapStyle').addEventListener('change', (event) => setMapStyle(event.target.value));
