@@ -159,6 +159,8 @@ def main():
         picked['de:' + m['dewiki']] = dict(m, fame=m.get('fame', 300 if 'wunder_neu' in m['cats'] or 'wunder_alt' in m['cats'] else 120), r=m.get('r', 0), file=m.get('file') or imgs.get(m['dewiki']))
     for e in picked.values():
         e.update(man.get('patch', {}).get(e['name'], {}))
+        if e['name'] in man.get('photos', {}):  # Titelbild war eine Landkarte o. Ä.
+            e['file'] = man['photos'][e['name']]
         if e['name'] in man.get('lines', {}):
             e['line'], e['r'] = man['lines'][e['name']], 0
 

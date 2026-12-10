@@ -36,10 +36,14 @@
   const where = (l) => [l.place, l.country].filter(Boolean).join(', ');
 
   const freshDraft = () => ({ count: 2, names: ['', '', '', '', ''], cpu: ['', '', '', '', ''], mode: 'points', goal: { points: 30, km: 5000 }, categories: ['wunder_neu'].filter((id) => ALL_CATS.includes(id)), catsV: 2, time: 0 });
-  const S = { screen: 'setup', draft: freshDraft(), game: null, pin: null, view: null, lockUntil: 0, gen: 0, cpuT: 0, endShown: false };
+  const S = { screen: 'setup', draft: freshDraft(), game: null, pin: null, view: null, lockUntil: 0, gen: 0, cpuT: 0, endShown: false, online: null };
 
   /* ---------- Speichern ---------- */
-  function save() { try { localStorage.setItem(STORE, JSON.stringify({ draft: S.draft, game: S.game, screen: S.screen })); } catch (e) { /* privat / voll */ } }
+  // Online liegt der Spielstand im Raum; gespeichert wird nur der Code (zum Wiederbetreten nach dem Neuladen)
+  function save() {
+    const snap = S.online ? { draft: S.draft, game: null, screen: 'setup', online: { code: S.online.code } } : { draft: S.draft, game: S.game, screen: S.screen };
+    try { localStorage.setItem(STORE, JSON.stringify(snap)); } catch (e) { /* privat / voll */ }
+  }
   function load() { try { return JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { return null; } }
   function cleanDraft(d) {
     const out = freshDraft();
@@ -64,6 +68,26 @@
   const lock = () => { S.lockUntil = performance.now() + TAP_LOCK_MS; };
   function say(text) { const el = $('say'); el.textContent = ''; setTimeout(() => { el.textContent = text; }, 30); }
   const names = (ids) => { const n = ids.map((id) => player(id).name); return n.length > 1 ? `${n.slice(0, -1).join(', ')} und ${n[n.length - 1]}` : n[0]; };
+
+  /* Online: Jedes Gerät tippt für die Farben, die es belegt hat. Freie Farben (noch kein Gerät)
+     und die Computer übernimmt der Gastgeber (ist er weg: das Gerät mit der kleinsten Kennung). */
+  const seatOf = (id) => (S.online && S.online.doc ? S.online.doc.seats[id] : null);
+  function leaderId() {
+    const o = S.online, here = o.present || {};
+    if (here[o.doc.host]) return o.doc.host;
+    return Object.keys(here).sort()[0] || o.doc.host;
+  }
+  const amLeader = () => !!(S.online && S.online.doc) && leaderId() === S.online.me;
+  const mineIds = () => S.game.players.filter((p) => !p.cpu && (seatOf(p.id) === S.online.me || (seatOf(p.id) == null && amLeader()))).map((p) => p.id);
+  /* Wer auf diesem Gerät gerade tippt (offline: wer am Zug ist, auch ein Computer) */
+  function localCur() {
+    const g = S.game;
+    if (!g || g.round.phase !== 'guessing' || g.winners) return null;
+    if (!S.online) return L.currentPlayerId(g);
+    if (!S.online.doc) return null;
+    const mine = mineIds();
+    return L.pending(g).find((id) => mine.includes(id)) ?? null;
+  }
 
   /* ---------- Karte: Natural-Earth-Projektion (wie tools/build_map.py) und zurück ---------- */
   function project(lat, lon) {
@@ -234,13 +258,14 @@
     if (S.intro) { hideIntro(); return; }
     if (S.handover) return;
     if (!S.game || S.game.winners || S.game.round.phase !== 'guessing') return;
-    const id = L.currentPlayerId(S.game);
+    const id = localCur();
     if (id === null || isCpu(id)) return;
     const [ux, uy] = toUnits(cx, cy);
     const p = unproject(ux, uy);
     if (p.lat < -60 || p.lat > 85) return; // außerhalb der Karte
     const first = !S.pin;
     S.pin = p;
+    S.pinFor = id;
     renderMarks();
     renderTray();
     if (first) $('btnGuess') && $('btnGuess').classList.add('ready');
@@ -291,7 +316,7 @@
       html += targetSvg(l);
       html += res.map((r) => pinSvg(player(r.player).color, r.lat, r.lon, r.place === 1 ? 'best' : '', kmText(r.km))).join('');
     } else if (g && S.pin) {
-      const id = L.currentPlayerId(g);
+      const id = localCur();
       if (id !== null) html = pinSvg(player(id).color, S.pin.lat, S.pin.lon, 'drop');
     }
     $('marks').innerHTML = html;
@@ -377,12 +402,14 @@
     renderPlayers();
     renderTray();
     renderMarks();
-    $('map').classList.toggle('can-tap', g.round.phase === 'guessing' && !isCpu(L.currentPlayerId(g)));
+    const c = localCur();
+    $('map').classList.toggle('can-tap', c !== null && !isCpu(c));
+    renderRoomBtn();
   }
 
   function renderPlayers() {
     const g = S.game, r = g.round;
-    const cur = L.currentPlayerId(g);
+    const cur = localCur();
     const km = g.options.mode === 'km';
     $('players').classList.toggle('many', g.players.length > 3);
     $('players').innerHTML = g.players.map((p) => {
@@ -393,8 +420,9 @@
       if (p.out && !(res && res.out)) tag = '<span class="tag out">raus</span>';
       else if (res && res.out) tag = '<span class="tag out">scheidet aus</span>';
       else if (res && !km) tag = `<span class="gain">${res.points ? '+' + res.points : '±0'}</span>`;
-      else if (p.id === cur) tag = '<span class="now">ist dran</span>';
+      else if (p.id === cur) tag = `<span class="now">${S.online ? 'du bist dran' : 'ist dran'}</span>`;
       else if (done) tag = '<span class="tag done">✓ getippt</span>';
+      else if (S.online && r.phase === 'guessing' && r.order.includes(p.id)) tag = '<span class="tag">tippt …</span>';
       // Balken: Anteil am Ziel/Limit; unbegrenzt: im Vergleich zum Spitzenreiter
       const val = km ? p.km : p.score;
       const full = g.options.goal || Math.max(1, ...g.players.map((x) => (km ? x.km : x.score)));
@@ -415,7 +443,7 @@
     let html = '';
     if (S.review) {
       const sel = S.review.sel;
-      html = `<div class="q rq"><span class="qtx"><span class="qk">Rückschau · ${g.history.length} Runden</span><span class="qn">${sel == null ? 'Alle Tipps' : esc(LM[g.history[sel].landmark].name)}</span>${sel == null ? '<span class="qp">Runde antippen für Details</span>' : `<span class="qp">${esc(LM[g.history[sel].landmark].place)}, ${esc(LM[g.history[sel].landmark].country)}</span>`}</span></div>
+      html = `<div class="q rq"><span class="qtx"><span class="qk">Rückschau · ${g.history.length} Runden</span><span class="qn">${sel == null ? 'Alle Tipps' : esc(LM[g.history[sel].landmark].name)}</span>${sel == null ? '<span class="qp">Runde antippen für Details</span>' : `<span class="qp">${esc(where(LM[g.history[sel].landmark]))}</span>`}</span></div>
         <ol class="rounds">${g.history.map((h, i) => {
           const best = h.results.filter((x) => x.place === 1 && !x.none);
           const who = best.length ? `${best.map((x) => esc(player(x.player).name)).join(', ')} · ${kmText(best[0].km)}` : 'kein Tipp';
@@ -427,11 +455,17 @@
       if (on) on.scrollIntoView({ block: 'nearest', inline: 'nearest' });
       return;
     }
-    if (r.phase === 'guessing') {
-      const id = L.currentPlayerId(g);
+    if (r.phase === 'guessing' && localCur() === null) {
+      // online: dieses Gerät hat getippt, die anderen noch nicht
+      const wait = L.pending(g);
+      html = `${questionHtml(false)}
+        <div class="turn wait"><span class="tok" aria-hidden="true">⏳</span><div><div class="who-t">Gleich wird aufgelöst</div><div class="hint">${wait.length ? `Es fehlt noch ${esc(names(wait))}.` : 'Einen Moment …'}</div></div></div>
+        <div class="acts"><span class="muted left">${wait.length ? `noch ${wait.length} tippen` : ''}</span></div>`;
+    } else if (r.phase === 'guessing') {
+      const id = localCur();
       const p = player(id);
       const cpu = !!p.cpu;
-      const left = r.order.length - r.guesses.length;
+      const left = L.pending(g).length;
       html = `${questionHtml(false)}
         <div class="turn" style="${pvars(p.color)}" id="turn"><span class="tok" aria-hidden="true">${cpu ? ROBOT : pal(p.color).sym}</span><div><div class="who-t">${esc(p.name)}</div>${!cpu && g.options.time ? '<div class="timer" id="timer"><i></i><b></b></div>' : ''}<div class="hint">${cpu ? 'tippt gerade …' : S.pin ? 'Nadel verschieben: noch mal tippen.' : 'Tippe auf die Karte, wo es liegt.'}</div></div></div>
         <div class="acts">${cpu ? '' : `<button type="button" class="btn primary big${S.pin ? ' ready' : ''}" id="btnGuess" style="${pvars(p.color)}" ${S.pin ? '' : 'disabled'}>Tipp abgeben</button>`}<span class="muted left">${left > 1 ? `noch ${left} tippen` : 'als Letzte(r)'}</span></div>`;
@@ -516,6 +550,7 @@
   function timeUp() {
     stopTimer();
     if (!S.game || S.game.round.phase !== 'guessing') return;
+    if (S.online) { const id = localCur(); if (id !== null) { const pin = S.pin; S.pin = null; onlineGuess(id, pin); } return; }
     if (S.pin) { S.lockUntil = 0; confirmGuess(); return; }
     S.game = L.skipGuess(S.game);
     say('Zeit abgelaufen.');
@@ -526,6 +561,7 @@
     if (!S.pin || locked()) return;
     lock();
     stopTimer();
+    if (S.online) { const id = localCur(), pin = S.pin; S.pin = null; if (id !== null) onlineGuess(id, pin); return; }
     S.game = L.placeGuess(S.game, S.pin.lat, S.pin.lon);
     S.pin = null;
     advance();
@@ -544,13 +580,16 @@
     afterChange();
   }
 
+  const revealPts = () => { const l = lm(); return [project(l.lat, l.lon)].concat(S.game.round.results.filter((r) => !r.none).map((r) => project(r.lat, r.lon))); };
   function revealRound() {
     S.game = L.reveal(S.game, LM);
     save();
+    showReveal();
+  }
+  function showReveal() {
     renderGame();
     const l = lm();
-    const pts = [project(l.lat, l.lon)].concat(S.game.round.results.filter((r) => !r.none).map((r) => project(r.lat, r.lon)));
-    animateView(viewFor(pts), 900);
+    animateView(viewFor(revealPts()), 900);
     const best = S.game.round.results.filter((r) => r.place === 1).map((r) => r.player);
     say(`${l.name} liegt in ${where(l)}. Am nächsten: ${names(best)}.`);
     if (S.game.winners) {
@@ -562,6 +601,7 @@
   function nextRound() {
     if (locked()) return;
     lock();
+    if (S.online) { onlineNextRound(); return; }
     S.game = L.startRound(S.game, LM);
     S.pin = null;
     save();
@@ -599,6 +639,7 @@
   function afterChange() {
     clearTimeout(S.cpuT);
     const g = S.game;
+    if (S.online) { onlineAfterChange(); return; }
     if (!g || S.intro || S.screen !== 'game' || g.round.phase !== 'guessing') return;
     const id = L.currentPlayerId(g);
     if (!isCpu(id)) {
@@ -620,6 +661,7 @@
     S.endShown = true;
     const w = g.winners;
     $('endTitle').textContent = `🏆 ${names(w)} ${w.length > 1 ? 'gewinnen' : 'gewinnt'}!`;
+    $('btnEndSetup').textContent = S.online ? 'Raum verlassen' : 'Neues Spiel';
     const km = g.options.mode === 'km';
     $('final').innerHTML = L.standings(g).map((p, i) => `<li style="${pvars(p.color)}" class="${w.includes(p.id) ? 'win' : ''}"><span class="place">${i + 1}.</span><span class="tok" aria-hidden="true">${p.cpu ? ROBOT : pal(p.color).sym}</span><span class="rn">${esc(p.name)}</span><span class="rkm">${km ? `${num(p.km)} km${p.out && !w.includes(p.id) ? ' · raus' : ''}` : `${p.score} Punkte`}</span></li>`).join('');
     openDialog('end');
@@ -643,6 +685,7 @@
   }
 
   function backToSetup() {
+    if (S.online) { leaveOnline(); return; }
     S.review = null;
     S.gen++;
     clearTimeout(S.cpuT);
@@ -654,6 +697,284 @@
     S.screen = 'setup';
     save();
     render();
+  }
+
+  /* ---------- Online-Spiel (Firebase, siehe online.js) ----------
+     Im Raum liegt { v, gid, host, game, seats }: seats[i] = Kennung des Geräts, das für Spieler i tippt (oder null).
+     Alle tippen gleichzeitig auf ihrem eigenen Gerät; wer den letzten Tipp abgibt, deckt im selben Schritt auf. */
+  const OL = window.WoIstOnline;
+  const ONLINE_V = 1; // bei inkompatiblen Änderungen hochzählen
+  const CID = /^[a-z0-9]{12}$/;
+  const rid = () => Math.random().toString(36).slice(2, 10);
+
+  function toast(text, error) {
+    const el = $('toast');
+    el.setAttribute('role', error ? 'alert' : 'status');
+    el.textContent = text;
+    el.hidden = false;
+    clearTimeout(S.toastT);
+    S.toastT = setTimeout(() => { el.hidden = true; }, 4200);
+  }
+
+  /* Was von anderen Geräten kommt, wird geprüft, bevor es angezeigt wird */
+  function cleanDoc(d) {
+    if (!d || d.v !== ONLINE_V || typeof d.gid !== 'string' || !CID.test(d.host || '') || !L.isValidState(d.game, LM)) return null;
+    const g = d.game, n = g.players.length;
+    if (!Array.isArray(d.seats) || d.seats.length !== n) return null;
+    if (g.round.phase === 'revealed' && !g.round.results.every((x) => x && Number.isInteger(x.player) && x.player >= 0 && x.player < n && typeof x.km === 'number')) return null;
+    if (!g.history.every((h) => LM[h.landmark] && Array.isArray(h.results) && h.results.every((x) => x && player0(g, x.player) && (x.none || (typeof x.lat === 'number' && typeof x.lon === 'number'))))) return null;
+    g.players.forEach((p, i) => { p.name = String(p.name).trim().slice(0, 14) || defaultName(i, p.cpu); });
+    const seats = d.seats.map((x, i) => (typeof x === 'string' && CID.test(x) && !g.players[i].cpu ? x : null));
+    return { v: d.v, seq: d.seq, gid: d.gid.slice(0, 20), host: d.host, game: g, seats };
+  }
+  const player0 = (g, id) => Number.isInteger(id) && id >= 0 && id < g.players.length;
+
+  /* Änderung am Raum: fn bekommt den neuesten Stand und gibt den neuen zurück (oder null = nichts tun) */
+  function act(fn) {
+    const o = S.online;
+    if (!o || !o.room) return Promise.resolve(null);
+    return o.room.act(null, (raw) => { const d = cleanDoc(raw); if (!d) return null; const nd = fn(d); return nd ? { ...nd, v: ONLINE_V } : null; })
+      .catch(() => { if (S.online === o) toast('Das hat nicht geklappt – keine Verbindung?', true); return null; });
+  }
+
+  function onlineGuess(id, pin) {
+    const num = S.game.round.number, gid = S.online.doc.gid;
+    // sofort selbst anzeigen (nächste eigene Farbe oder „warten“), der Raum bestätigt gleich
+    try { S.game = pin ? L.placeGuess(S.game, pin.lat, pin.lon, id) : L.skipGuess(S.game, id); } catch (e) { return; }
+    if (!pin) say('Zeit abgelaufen.');
+    S.timerFor = null;
+    renderGame();
+    animateView(fitWorld(), 350);
+    afterChange();
+    act((d) => {
+      let g = d.game;
+      if (d.gid !== gid || g.round.number !== num || !L.pending(g).includes(id)) return null;
+      g = pin ? L.placeGuess(g, pin.lat, pin.lon, id) : L.skipGuess(g, id);
+      if (L.allGuessed(g)) g = L.reveal(g, LM);
+      return { ...d, game: g };
+    });
+  }
+  function onlineCpu(num, gid) {
+    act((d) => {
+      let g = d.game;
+      if (d.gid !== gid || g.round.number !== num || g.round.phase !== 'guessing') return null;
+      const cpus = L.pending(g).filter((id) => g.players[id].cpu);
+      if (!cpus.length) return null;
+      cpus.forEach((id) => { const p = L.cpuGuess(g, LM, null, id); g = L.placeGuess(g, p.lat, p.lon, id); });
+      if (L.allGuessed(g)) g = L.reveal(g, LM);
+      return { ...d, game: g };
+    });
+  }
+  function onlineAfterChange() {
+    const g = S.game, o = S.online;
+    if (!g || !o || !o.doc || S.screen !== 'game' || g.round.phase !== 'guessing' || g.winners) return;
+    // Computer tippen über den Gastgeber (auch während dort noch die Bildkarte offen ist)
+    if (amLeader() && L.pending(g).some(isCpu)) {
+      const num = g.round.number, gid = o.doc.gid;
+      S.cpuT = setTimeout(() => { if (S.online === o) onlineCpu(num, gid); }, CPU_MS * 1.5);
+    }
+    if (S.intro) return;
+    const id = localCur();
+    if (id !== null && g.options.time && !S.timerEnd) {
+      const key = `${o.doc.gid}:${g.round.number}:${id}`;
+      if (S.timerFor !== key) { S.timerFor = key; runTimer(g.options.time * 1000); }
+    }
+  }
+  function onlineNextRound() {
+    const num = S.game.round.number, gid = S.online.doc.gid;
+    act((d) => (d.gid !== gid || d.game.round.number !== num || d.game.round.phase !== 'revealed' || d.game.winners ? null : { ...d, game: L.startRound(d.game, LM) }));
+  }
+  function onlineFinish() {
+    const gid = S.online.doc.gid;
+    act((d) => (d.gid !== gid || d.game.winners ? null : { ...d, game: L.finish(d.game) }));
+  }
+  function onlineRematch() {
+    const gid = S.online.doc.gid;
+    act((d) => {
+      if (d.gid !== gid) return null;
+      const g = d.game;
+      return { ...d, gid: rid(), game: L.newGame(LM, { players: g.players.map((p) => ({ name: p.name, color: p.color, cpu: p.cpu })), options: g.options }) };
+    });
+  }
+
+  /* Neuer Stand aus dem Raum (auch der eigene) */
+  function onDoc(raw) {
+    const o = S.online;
+    if (raw === null) { toast('Den Raum gibt es nicht mehr.', true); leaveOnline(); return; }
+    const d = cleanDoc(raw);
+    if (!d) {
+      if (!o.bad) { o.bad = true; toast('Dieses Gerät versteht den Spielstand nicht. Bitte die Seite neu laden.', true); }
+      return;
+    }
+    o.bad = false;
+    const prevDoc = o.doc, prev = S.game;
+    o.doc = d;
+    const g = d.game;
+    S.game = g;
+    if (!$('room').hidden) renderSeats();
+    const firstShow = S.screen !== 'game' || !prevDoc || !prev;
+    if (firstShow || prevDoc.gid !== d.gid || prev.round.number !== g.round.number) {
+      // neues Spiel oder neue Runde
+      clearTimeout(S.cpuT);
+      stopTimer();
+      S.timerFor = null;
+      S.pin = null;
+      S.review = null;
+      if (!firstShow && prevDoc.gid !== d.gid) { S.endShown = false; $('end').hidden = true; }
+      S.screen = 'game';
+      S.gen++;
+      render();
+      requestAnimationFrame(() => {
+        if (S.online !== o) return;
+        if (g.round.phase === 'revealed') {
+          setView(viewFor(revealPts()));
+          if (g.winners && !S.endShown) openEnd();
+          return;
+        }
+        if (firstShow) setView(fitWorld()); else animateView(fitWorld(), 450);
+        if (g.winners) { if (!S.endShown) openEnd(); return; }
+        showIntro();
+        afterChange();
+      });
+      return;
+    }
+    if (prev.round.phase === 'guessing' && g.round.phase === 'revealed') {
+      // aufgedeckt (hat das letzte Gerät erledigt)
+      clearTimeout(S.cpuT);
+      stopTimer();
+      S.pin = null;
+      if (S.intro) { S.intro = false; $('intro').hidden = true; }
+      showReveal();
+      return;
+    }
+    if (!prev.winners && g.winners) { renderGame(); if (!S.endShown) openEnd(); return; }
+    if (S.pin && S.pinFor !== localCur()) S.pin = null; // Farbe wurde abgegeben oder übernommen
+    renderGame();
+    afterChange();
+  }
+
+  async function createOnline() {
+    const d = S.draft;
+    const players = COLORS.slice(0, d.count).map((c, i) => {
+      const p = { name: (d.names[i] || '').trim() || defaultName(i, d.cpu[i]), color: i };
+      if (d.cpu[i]) p.cpu = d.cpu[i];
+      return p;
+    });
+    const me = OL.clientId();
+    const game = L.newGame(LM, { players, options: { mode: d.mode, goal: d.goal[d.mode], categories: d.categories, time: d.time } });
+    const seats = players.map(() => null);
+    seats[players.findIndex((p) => !p.cpu)] = me; // der Gastgeber spielt die erste Farbe
+    $('btnOnline').disabled = true;
+    try {
+      const res = await OL.create({ v: ONLINE_V, gid: rid(), host: me, game, seats });
+      await enterOnline(res.code, true);
+    } catch (e) {
+      toast('Online-Spiel ließ sich nicht starten. Ist das iPad mit dem Internet verbunden?', true);
+    } finally { $('btnOnline').disabled = false; }
+  }
+
+  async function joinOnline(code, showRoom = true) {
+    code = OL.normCode(code);
+    if (!OL.validCode(code)) { toast('Der Raum-Code hat 4 Zeichen, z. B. K7MX.', true); return; }
+    await enterOnline(code, showRoom);
+  }
+
+  async function enterOnline(code, showRoom) {
+    if (S.online) leaveOnline(true);
+    const o = { code, me: OL.clientId(), doc: null, room: null, present: {}, conn: true };
+    S.online = o;
+    try {
+      const room = await OL.join(code, {
+        onDoc: (raw) => { if (S.online === o) onDoc(raw); },
+        onConn: (on) => { if (S.online === o) { o.conn = on; renderRoomBtn(); } },
+        onPresence: (p) => {
+          if (S.online !== o) return;
+          o.present = p || {};
+          renderRoomBtn();
+          if (!$('room').hidden) renderSeats();
+          if (o.doc && S.screen === 'game' && !S.review) { renderGame(); afterChange(); }
+        },
+        onError: () => { if (S.online === o) { toast('Verbindung zum Raum verloren.', true); leaveOnline(); } }
+      });
+      if (S.online !== o) { room.leave(); return; }
+      o.room = room;
+    } catch (e) {
+      if (S.online === o) S.online = null;
+      toast(e && e.message === 'Raum nicht gefunden' ? `Den Raum ${code} gibt es nicht.` : 'Keine Verbindung zum Online-Spiel.', true);
+      save();
+      render();
+      return;
+    }
+    save();
+    afterChange();
+    if (showRoom) openRoom();
+  }
+
+  function leaveOnline(silent) {
+    const o = S.online;
+    if (!o) return;
+    if (o.room) o.room.leave();
+    S.online = null;
+    if (silent) return;
+    clearTimeout(S.cpuT);
+    stopTimer();
+    S.gen++;
+    S.game = null;
+    S.pin = null;
+    S.review = null;
+    S.intro = false;
+    $('intro').hidden = true;
+    ['room', 'end', 'confirmNew'].forEach((id) => { $(id).hidden = true; });
+    S.screen = 'setup';
+    if (location.search) history.replaceState(null, '', location.pathname);
+    save();
+    render();
+  }
+
+  function renderRoomBtn() {
+    const o = S.online, b = $('btnRoom');
+    b.hidden = !o;
+    if (o) b.innerHTML = `<span class="dot${o.conn ? '' : ' off'}" aria-hidden="true"></span>Raum ${esc(o.code)}`;
+  }
+  function openRoom() {
+    if (!S.online) return;
+    renderSeats();
+    openDialog('room');
+  }
+  function renderSeats() {
+    const o = S.online;
+    if (!o || !o.doc) return;
+    const here = o.present || {};
+    $('roomCode').textContent = o.code;
+    $('roomUrl').textContent = location.host + location.pathname;
+    $('seats').innerHTML = o.doc.game.players.map((p) => {
+      const s = o.doc.seats[p.id];
+      let st, btn = '';
+      if (p.cpu) st = 'Computer';
+      else if (s === o.me) { st = 'du'; btn = `<button type="button" class="btn sm" data-free="${p.id}">Freigeben</button>`; }
+      else if (s && here[s]) st = 'anderes Gerät';
+      else if (s) { st = 'nicht verbunden'; btn = `<button type="button" class="btn sm" data-take="${p.id}">Übernehmen</button>`; }
+      else { st = 'frei'; btn = `<button type="button" class="btn sm primary" data-take="${p.id}">Das bin ich</button>`; }
+      return `<li class="seat${s === o.me ? ' mine' : ''}${p.cpu ? ' cpu' : ''}" style="${pvars(p.color)}"><span class="tok" aria-hidden="true">${p.cpu ? ROBOT : pal(p.color).sym}</span><span class="sn">${esc(p.name)}</span><span class="ss">${st}</span>${btn}</li>`;
+    }).join('');
+  }
+  function setSeat(id, mine) {
+    const me = S.online.me;
+    act((d) => {
+      if (!player0(d.game, id) || d.game.players[id].cpu) return null;
+      const seats = d.seats.slice();
+      seats[id] = mine ? me : null;
+      return { ...d, seats };
+    });
+  }
+  async function shareRoom() {
+    const url = `${location.origin}${location.pathname}?raum=${S.online.code}`;
+    const text = `Spiel mit bei „Wo ist …?“ – Raum ${S.online.code}`;
+    try {
+      if (navigator.share) { await navigator.share({ title: 'Wo ist …?', text, url }); return; }
+      await navigator.clipboard.writeText(`${text}: ${url}`);
+      toast('Einladung kopiert.');
+    } catch (e) { /* abgebrochen */ }
   }
 
   /* ---------- Dialoge ---------- */
@@ -729,6 +1050,15 @@
       renderSetup();
     });
     $('btnStart').addEventListener('click', startGame);
+    $('btnOnline').addEventListener('click', createOnline);
+    $('joinForm').addEventListener('submit', (e) => { e.preventDefault(); $('joinCode').blur(); joinOnline($('joinCode').value); });
+    $('joinCode').addEventListener('input', (e) => { e.target.value = OL.normCode(e.target.value); });
+    $('btnRoom').addEventListener('click', openRoom);
+    $('btnShare').addEventListener('click', shareRoom);
+    $('seats').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-take],[data-free]');
+      if (b) setSeat(Number(b.dataset.take ?? b.dataset.free), b.dataset.take != null);
+    });
     $('tray').addEventListener('click', (e) => {
       const b = e.target.closest('button');
       if (!b) return;
@@ -739,14 +1069,20 @@
       else if (b.dataset.rv != null) openReview(Number(b.dataset.rv));
       else if (b.id === 'btnRvAll') openReview(null);
       else if (b.id === 'btnRvDone') closeReview();
-      else if (b.id === 'btnFinish') { S.game = L.finish(S.game); save(); renderGame(); openEnd(); }
+      else if (b.id === 'btnFinish') { if (S.online) onlineFinish(); else { S.game = L.finish(S.game); save(); renderGame(); openEnd(); } }
     });
     $('btnRules').addEventListener('click', () => openDialog('rules'));
-    $('btnNew').addEventListener('click', () => openDialog('confirmNew'));
+    $('btnNew').addEventListener('click', () => {
+      $('confirmTitle').textContent = S.online ? 'Raum verlassen?' : 'Neues Spiel beginnen?';
+      $('confirmText').textContent = S.online ? 'Die anderen können ohne dich weiterspielen. Mit dem Code kommst du wieder hinein.' : 'Das laufende Spiel wird beendet, der Spielstand geht verloren.';
+      $('btnConfirmNew').textContent = S.online ? 'Verlassen' : 'Neues Spiel';
+      openDialog('confirmNew');
+    });
     $('btnConfirmNew').addEventListener('click', () => { closeDialog($('confirmNew')); backToSetup(); });
     $('btnRematch').addEventListener('click', () => {
       const g = S.game;
       closeDialog($('end'));
+      if (S.online) { onlineRematch(); return; }
       newGameFrom(g.players.map((p) => ({ name: p.name, color: p.color, cpu: p.cpu })), g.options);
     });
     $('btnEndSetup').addEventListener('click', () => { closeDialog($('end')); backToSetup(); });
@@ -765,6 +1101,7 @@
 
   function start() {
     const snap = load();
+    const invite = new URLSearchParams(location.search).get('raum');
     S.draft = cleanDraft(snap && snap.draft);
     if (snap && snap.game && L.isValidState(snap.game, LM)) {
       S.game = snap.game;
@@ -776,6 +1113,9 @@
     $('intro').addEventListener('click', hideIntro);
     $('credits').innerHTML = LM.filter((l) => l.photo).map((l) => `<li><a href="${esc(l.photo.page)}" target="_blank" rel="noopener">${esc(l.name)}</a>: ${esc(l.photo.artist)}, ${esc(l.photo.license)}</li>`).join('');
     render();
+    // Einladungslink (?raum=K7MX) oder nach dem Neuladen zurück in den Raum
+    const code = invite || (snap && snap.online && snap.online.code);
+    if (code && OL) { joinOnline(code, !!invite); return; }
     if (S.screen === 'game') {
       requestAnimationFrame(() => {
         if (S.game.round.phase === 'revealed') {

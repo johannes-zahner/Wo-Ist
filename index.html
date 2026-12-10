@@ -27,6 +27,7 @@
     <div class="goal" id="goalLabel"></div>
     <div class="top-actions" id="topActions" hidden>
       <span class="round" id="roundLabel"></span>
+      <button type="button" class="ghost room-b" id="btnRoom" hidden></button>
       <button type="button" class="ghost" id="btnRules">Regeln</button>
       <button type="button" class="ghost" id="btnNew">Neues Spiel</button>
     </div>
@@ -57,8 +58,19 @@
           <legend>Sehenswürdigkeiten <span class="muted" id="catCount"></span> <button type="button" class="linkbtn" id="catAll">Alle wählen</button></legend>
           <div class="catgrid" id="catPick" role="group" aria-label="Kategorien wählen"></div>
         </fieldset>
+        <div class="online-box">
+          <div class="online-t"><b>Online spielen</b> – jeder tippt auf seinem eigenen Gerät.</div>
+          <div class="online-row">
+            <button type="button" class="btn big" id="btnOnline">Online-Spiel starten</button>
+            <form class="join-row" id="joinForm" autocomplete="off">
+              <label class="sr-only" for="joinCode">Raum-Code</label>
+              <input id="joinCode" type="text" maxlength="4" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Code" aria-label="Raum-Code">
+              <button type="submit" class="btn big">Beitreten</button>
+            </form>
+          </div>
         <div class="setup-actions">
           <button type="button" class="btn primary big" id="btnStart">Spiel starten</button>
+        </div>
         </div>
       </div>
       <div class="postcard" id="postcard" aria-hidden="true"></div>
@@ -89,6 +101,7 @@
       <li><b>Wertung Punkte:</b> Platz 1 bekommt 3 Punkte, Platz 2 bekommt 2, Platz 3 bekommt 1. Wer zuerst das Ziel (10, 30 oder 50 Punkte) erreicht, gewinnt. Schaffen es mehrere in derselben Runde, gewinnt, wer mehr Punkte hat.</li>
       <li><b>Unbegrenzt:</b> Es gibt kein Ziel und kein Limit. Ihr spielt, so lange ihr wollt; mit <b>Spiel beenden</b> gewinnt, wer vorne liegt (meiste Punkte bzw. wenigste Kilometer).</li>
       <li><b>Wertung Kilometer:</b> Die Kilometer daneben werden zusammengezählt, pro Runde höchstens 2000 km. Wer über dem Limit (2000, 5000 oder 15000 km) liegt, scheidet aus. Wer als Letzter übrig bleibt, gewinnt.</li>
+      <li><b>Online:</b> Jeder tippt gleichzeitig auf seinem eigenen Gerät. Aufgedeckt wird, sobald alle getippt haben.</li>
       <li><b>Zeit pro Tipp</b> (10 oder 30 Sekunden): Vor jedem Zug gibt man das iPad weiter und drückt <b>Los!</b>. Ist die Zeit um, zählt die gesetzte Nadel. Wer keine gesetzt hat, wird Letzter der Runde (0 Punkte bzw. 2000 km).</li>
       <li>Gemessen wird die Luftlinie auf der Erdkugel.</li>
     </ol>
@@ -100,7 +113,7 @@
 <div class="overlay" id="confirmNew" hidden>
   <div class="dialog small" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle">
     <h2 id="confirmTitle">Neues Spiel beginnen?</h2>
-    <p>Das laufende Spiel wird beendet, der Spielstand geht verloren.</p>
+    <p id="confirmText">Das laufende Spiel wird beendet, der Spielstand geht verloren.</p>
     <div class="dialog-actions">
       <button type="button" class="btn" data-close>Abbrechen</button>
       <button type="button" class="btn primary" id="btnConfirmNew">Neues Spiel</button>
@@ -120,9 +133,25 @@
   </div>
 </div>
 
+<div class="overlay" id="room" hidden>
+  <div class="dialog small" role="dialog" aria-modal="true" aria-labelledby="roomTitle">
+    <h2 id="roomTitle">Online-Spiel</h2>
+    <p class="roomcode"><span>Raum-Code</span><b id="roomCode"></b></p>
+    <p class="muted">Mitspieler öffnen <b id="roomUrl"></b> und geben den Code ein – oder du teilst die Einladung.</p>
+    <div class="seats-t">Wer tippt auf welchem Gerät?</div>
+    <ul class="seats" id="seats"></ul>
+    <p class="muted fine">Freie Farben und die Computer tippt der Gastgeber mit.</p>
+    <div class="dialog-actions"><button type="button" class="btn" id="btnShare">Einladung teilen</button><button type="button" class="btn primary" data-close>Fertig</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
 <script src="js/map.js"></script>
 <script src="js/landmarks.js"></script>
 <script src="js/logic.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/online.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

@@ -141,19 +141,27 @@
     return state;
   }
 
+  /* Wer als Nächstes tippt: der Erste in der Reihenfolge ohne Tipp (online tippen alle gleichzeitig) */
   function currentPlayerId(state) {
     var r = state.round;
     if (!r || r.phase !== 'guessing') return null;
-    return r.guesses.length < r.order.length ? r.order[r.guesses.length] : null;
+    var left = pending(state);
+    return left.length ? left[0] : null;
+  }
+
+  function pending(state) {
+    var r = state.round;
+    if (!r || r.phase !== 'guessing') return [];
+    return r.order.filter(function (id) { return !r.guesses.some(function (g) { return g.player === id; }); });
   }
 
   function allGuessed(state) {
     return state.round.phase === 'guessing' && state.round.guesses.length === state.round.order.length;
   }
 
-  function placeGuess(prev, lat, lon) {
-    var id = currentPlayerId(prev);
-    if (id === null) throw new Error('Niemand ist am Zug');
+  function placeGuess(prev, lat, lon, id) {
+    if (id == null) id = currentPlayerId(prev);
+    if (id === null || pending(prev).indexOf(id) < 0) throw new Error('Niemand ist am Zug');
     if (!(lat >= -90 && lat <= 90 && lon >= -180 && lon <= 180)) throw new Error('Ungültiger Tipp');
     var state = clone(prev);
     state.round.guesses.push({ player: id, lat: lat, lon: lon });
@@ -161,9 +169,9 @@
   }
 
   /* Zeit abgelaufen, ohne Nadel: kein Tipp. Zählt als letzter Platz (0 Punkte) bzw. volle 2000 km. */
-  function skipGuess(prev) {
-    var id = currentPlayerId(prev);
-    if (id === null) throw new Error('Niemand ist am Zug');
+  function skipGuess(prev, id) {
+    if (id == null) id = currentPlayerId(prev);
+    if (id === null || pending(prev).indexOf(id) < 0) throw new Error('Niemand ist am Zug');
     var state = clone(prev);
     state.round.guesses.push({ player: id, lat: null, lon: null, none: true });
     return state;
@@ -253,9 +261,9 @@
      (Rayleigh-verteilt). Leicht = wie ein Kind, schwer = Geografie-Fan. */
   var CPU_KM = { easy: 1400, medium: 550, hard: 180 };
 
-  function cpuGuess(state, landmarks, rng) {
+  function cpuGuess(state, landmarks, rng, id) {
     rng = rng || Math.random;
-    var id = currentPlayerId(state);
+    if (id == null) id = currentPlayerId(state);
     if (id === null) throw new Error('Niemand ist am Zug');
     var level = state.players[id].cpu || 'medium';
     var lm = landmarks[state.round.landmark];
@@ -283,7 +291,10 @@
       var r = s.round;
       if (!r || !okId(r.landmark) || !Array.isArray(r.order) || !Array.isArray(r.guesses)) return false;
       if (r.guesses.length > r.order.length) return false;
-      if (!r.guesses.every(function (g, i) { return g.player === r.order[i] && (g.none === true || (typeof g.lat === 'number' && typeof g.lon === 'number')); })) return false;
+      if (!r.guesses.every(function (g, i) {
+        return r.order.indexOf(g.player) >= 0 && !r.guesses.slice(0, i).some(function (x) { return x.player === g.player; }) &&
+          (g.none === true || (typeof g.lat === 'number' && typeof g.lon === 'number' && Math.abs(g.lat) <= 90 && Math.abs(g.lon) <= 180));
+      })) return false;
       if (s.winners != null && (!Array.isArray(s.winners) || !s.winners.length)) return false;
       if (r.phase === 'revealed') return Array.isArray(r.results);
       return r.phase === 'guessing' && (!s.winners || s.ended === true);
@@ -294,7 +305,7 @@
     VERSION: VERSION, MIN_PLAYERS: MIN_PLAYERS, MAX_PLAYERS: MAX_PLAYERS, POINTS: POINTS, KM_CAP: KM_CAP,
     GOALS: GOALS, CPU_LEVELS: CPU_LEVELS, TIMES: TIMES,
     shuffle: shuffle, distanceKm: distanceKm, targetKm: targetKm, destination: destination, pool: pool, allCategories: allCategories,
-    newGame: newGame, startRound: startRound, currentPlayerId: currentPlayerId, allGuessed: allGuessed,
+    newGame: newGame, startRound: startRound, currentPlayerId: currentPlayerId, pending: pending, allGuessed: allGuessed,
     placeGuess: placeGuess, skipGuess: skipGuess, reveal: reveal, finish: finish, standings: standings, activeIds: activeIds,
     cpuGuess: cpuGuess, isValidState: isValidState
   };
