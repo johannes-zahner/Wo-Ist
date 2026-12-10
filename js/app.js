@@ -32,10 +32,13 @@
   const flagHtml = (iso, cls = '') => (/^[A-Z]{2}$/.test(iso) ? `<img class="flag ${cls}" src="flags/${iso.toLowerCase()}.svg" alt="" draggable="false" decoding="async">` : '');
   const CATS = window.WOIST_CATEGORIES;
   const ALL_CATS = CATS.map((c) => c.id);
-  const catCount = (id) => LM.filter((l) => l.cats.includes(id)).length;
+  const REGION_NAMES = { eu: 'Europa', as: 'Asien', af: 'Afrika', na: 'Nordamerika', sa: 'Südamerika', oz: 'Ozeanien' };
+  const REG = LM.map((l) => L.regionOf(l));
+  const inRegions = (i, regs) => regs.length === L.REGIONS.length || regs.includes(REG[i]);
+  const catCount = (id) => LM.filter((l, i) => l.cats.includes(id) && inRegions(i, S.draft.regions)).length;
   const where = (l) => [l.place, l.country].filter(Boolean).join(', ');
 
-  const freshDraft = () => ({ count: 2, names: ['', '', '', '', ''], cpu: ['', '', '', '', ''], mode: 'points', goal: { points: 30, km: 5000 }, categories: ['wunder_neu'].filter((id) => ALL_CATS.includes(id)), catsV: 2, time: 0 });
+  const freshDraft = () => ({ count: 2, names: ['', '', '', '', ''], cpu: ['', '', '', '', ''], mode: 'points', goal: { points: 30, km: 5000 }, categories: ['wunder_neu'].filter((id) => ALL_CATS.includes(id)), catsV: 2, regions: L.REGIONS.slice(), time: 0 });
   const S = { screen: 'setup', draft: freshDraft(), game: null, pin: null, view: null, lockUntil: 0, gen: 0, cpuT: 0, endShown: false, online: null };
 
   /* ---------- Speichern ---------- */
@@ -58,6 +61,7 @@
     if (d.goal && L.GOALS.km.includes(d.goal.km)) out.goal.km = d.goal.km;
     if (d.catsV === 2 && Array.isArray(d.categories)) { const c = ALL_CATS.filter((id) => d.categories.includes(id)); if (c.length) out.categories = c; }
     if (L.TIMES.includes(d.time)) out.time = d.time;
+    if (Array.isArray(d.regions)) { const r = L.REGIONS.filter((id) => d.regions.includes(id)); if (r.length) out.regions = r; }
     return out;
   }
 
@@ -123,6 +127,20 @@
     let w = MAP.w, h = w * ar;
     if (h < MAP.h) { h = MAP.h; w = h / ar; }
     return { x: (MAP.w - w) / 2, y: (MAP.h - h) / 2, w, h };
+  }
+  /* Ausgangsansicht: die ganze Welt oder, bei gewählten Kontinenten, deren Ausschnitt */
+  function fitHome() {
+    const o = S.game && S.game.options;
+    if (!o || !o.regions || o.regions.length === L.REGIONS.length) return fitWorld();
+    const key = o.regions.join(',');
+    if (S.homeKey !== key) {
+      S.homeKey = key;
+      // alle Orte der Kontinente (nicht nur der gewählten Kategorien: verrät nichts); Hawaii/Samoa nicht (liegen jenseits der Datumsgrenze)
+      S.homePts = LM.filter((l, i) => o.regions.includes(REG[i]) && !(REG[i] === 'oz' && l.lon < -100)).map((l) => project(l.lat, l.lon));
+    }
+    if (!S.homePts.length) return fitWorld();
+    const v = viewFor(S.homePts);
+    return { ...v, y: v.y + v.h * 0.04 };
   }
   function clampView(v) {
     const full = fitWorld();
@@ -237,7 +255,7 @@
       const b = e.target.closest('[data-z]');
       if (!b) return;
       const v = S.view;
-      if (b.dataset.z === 'all') animateView(fitWorld(), 450);
+      if (b.dataset.z === 'all') animateView(fitHome(), 450);
       else animateView({ x: v.x + v.w / 2 - (v.w * (b.dataset.z === 'in' ? 0.5 : 2)) / 2, y: v.y + v.h / 2 - (v.h * (b.dataset.z === 'in' ? 0.5 : 2)) / 2, w: v.w * (b.dataset.z === 'in' ? 0.5 : 2), h: v.h * (b.dataset.z === 'in' ? 0.5 : 2) }, 300);
     });
     new ResizeObserver(() => { if (S.view) setView(S.view); else if (rect().width) setView(fitWorld()); }).observe($('map'));
@@ -369,8 +387,13 @@
       const on = d.categories.includes(c.id);
       return `<button type="button" class="catchip${on ? ' on' : ''}" data-cat="${c.id}" aria-pressed="${on}"><span class="cicon" aria-hidden="true">${c.icon}</span><span class="cname2">${esc(c.name)}<small>${catCount(c.id)}</small></span></button>`;
     }).join('');
-    const nPool = LM.filter((l) => l.cats.some((c) => d.categories.includes(c))).length;
-    $('catCount').textContent = `${nPool} Sehenswürdigkeiten`;
+    const nPool = LM.filter((l, i) => l.cats.some((c) => d.categories.includes(c)) && inRegions(i, d.regions)).length;
+    $('catCount').textContent = nPool ? `${nPool} Sehenswürdigkeiten` : 'keine – andere Kategorie oder Kontinente wählen';
+    $('btnStart').disabled = !nPool;
+    $('btnOnline').disabled = !nPool;
+    const allR = d.regions.length === L.REGIONS.length;
+    $('regionSeg').innerHTML = `<button type="button" class="${allR ? 'on' : ''}" aria-pressed="${allR}" data-reg="all">Ganze Welt</button>` +
+      L.REGIONS.map((r) => { const on = !allR && d.regions.includes(r); return `<button type="button" class="${on ? 'on' : ''}" aria-pressed="${on}" data-reg="${r}">${REGION_NAMES[r]}</button>`; }).join('');
     $('catAll').textContent = d.categories.length === ALL_CATS.length ? 'Nur eine' : 'Alle wählen';
     $('timeSeg').innerHTML = L.TIMES.map((v) =>
       `<button type="button" role="radio" aria-checked="${v === d.time}" class="${v === d.time ? 'on' : ''}" data-time="${v}">${v ? v + ' Sek.' : 'unbegrenzt'}</button>`).join('');
@@ -399,6 +422,8 @@
     const g = S.game;
     $('goalLabel').innerHTML = goalText(g.options) + (g.options.time ? ` · <b>${g.options.time} Sek.</b> pro Tipp` : '');
     $('roundLabel').textContent = `Runde ${g.round.number}`;
+    const regs = g.options.regions || L.REGIONS;
+    $('zoom').querySelector('[data-z="all"]').textContent = regs.length === L.REGIONS.length ? 'Welt' : regs.length === 1 ? REGION_NAMES[regs[0]] : 'Übersicht';
     renderPlayers();
     renderTray();
     renderMarks();
@@ -492,7 +517,7 @@
       if (d.cpu[i]) p.cpu = d.cpu[i];
       return p;
     });
-    newGameFrom(players, { mode: d.mode, goal: d.goal[d.mode], categories: d.categories, time: d.time });
+    newGameFrom(players, { mode: d.mode, goal: d.goal[d.mode], categories: d.categories, regions: d.regions, time: d.time });
   }
   function newGameFrom(players, options) {
     S.review = null;
@@ -507,7 +532,7 @@
     S.endShown = false;
     save();
     render();
-    requestAnimationFrame(() => { setView(fitWorld()); showIntro(); });
+    requestAnimationFrame(() => { setView(fitHome()); showIntro(); });
   }
 
   /* ---------- Zeit pro Tipp ----------
@@ -572,7 +597,7 @@
     if (L.allGuessed(S.game)) { revealRound(); return; }
     save();
     renderGame();
-    animateView(fitWorld(), 350);
+    animateView(fitHome(), 350);
     const id = L.currentPlayerId(S.game);
     say(`${player(id).name} ist dran.`);
     const t = $('turn');
@@ -606,7 +631,7 @@
     S.pin = null;
     save();
     renderGame();
-    animateView(fitWorld(), 450);
+    animateView(fitHome(), 450);
     showIntro();
   }
 
@@ -676,7 +701,7 @@
     S.review = { sel };
     renderGame();
     const hs = sel == null ? S.game.history : [S.game.history[sel]];
-    animateView(sel == null && hs.length > 1 ? fitWorld() : viewFor(reviewPoints(hs)), 700);
+    animateView(sel == null && hs.length > 1 ? fitHome() : viewFor(reviewPoints(hs)), 700);
   }
   function closeReview() {
     S.review = null;
@@ -744,7 +769,7 @@
     if (!pin) say('Zeit abgelaufen.');
     S.timerFor = null;
     renderGame();
-    animateView(fitWorld(), 350);
+    animateView(fitHome(), 350);
     afterChange();
     act((d) => {
       let g = d.game;
@@ -831,7 +856,7 @@
           if (g.winners && !S.endShown) openEnd();
           return;
         }
-        if (firstShow) setView(fitWorld()); else animateView(fitWorld(), 450);
+        if (firstShow) setView(fitHome()); else animateView(fitHome(), 450);
         if (g.winners) { if (!S.endShown) openEnd(); return; }
         showIntro();
         afterChange();
@@ -861,7 +886,7 @@
       return p;
     });
     const me = OL.clientId();
-    const game = L.newGame(LM, { players, options: { mode: d.mode, goal: d.goal[d.mode], categories: d.categories, time: d.time } });
+    const game = L.newGame(LM, { players, options: { mode: d.mode, goal: d.goal[d.mode], categories: d.categories, regions: d.regions, time: d.time } });
     const seats = players.map(() => null);
     seats[players.findIndex((p) => !p.cpu)] = me; // der Gastgeber spielt die erste Farbe
     $('btnOnline').disabled = true;
@@ -1044,6 +1069,18 @@
       save();
       renderSetup();
     });
+    $('regionSeg').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-reg]');
+      if (!b) return;
+      const r = b.dataset.reg, cur = d().regions, all = cur.length === L.REGIONS.length;
+      let next;
+      if (r === 'all') next = L.REGIONS.slice();
+      else if (all) next = [r]; // von „Ganze Welt“ aus: nur diesen Kontinent
+      else next = cur.includes(r) ? cur.filter((x) => x !== r) : cur.concat(r);
+      d().regions = next.length ? L.REGIONS.filter((x) => next.includes(x)) : L.REGIONS.slice();
+      save();
+      renderSetup();
+    });
     $('catAll').addEventListener('click', () => {
       d().categories = d().categories.length === ALL_CATS.length ? [ALL_CATS[0]] : ALL_CATS.slice();
       save();
@@ -1121,7 +1158,7 @@
         if (S.game.round.phase === 'revealed') {
           const l = lm();
           setView(viewFor([project(l.lat, l.lon)].concat(S.game.round.results.filter((r) => !r.none).map((r) => project(r.lat, r.lon)))));
-        } else setView(fitWorld());
+        } else setView(fitHome());
         if (S.game.round.phase === 'guessing' && !S.game.round.guesses.length) showIntro(); else afterChange();
       });
     }

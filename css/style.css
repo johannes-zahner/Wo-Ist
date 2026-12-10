@@ -318,3 +318,5 @@ legend .muted{font-weight:700;margin-left:6px}
 .turn.wait .tok{background:#e7eef8;font-size:22px}
 .toast{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;max-width:min(92vw,520px);background:var(--ink);color:#fff;font-weight:800;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .toast[hidden]{display:none}
+.region-seg{flex-wrap:wrap;max-width:100%}
+.region-seg button{font-size:17px;padding:0 14px}

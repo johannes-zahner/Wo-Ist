@@ -72,6 +72,40 @@
     return Math.max(0, distanceKm(g, lm) - (lm.r || 0));
   }
 
+  /* ---------- Kontinente ----------
+     Nach Land (ISO-Code); Russland und die Türkei nach Längengrad geteilt, Überseegebiete
+     (Réunion, Martinique, Hawaii …) nach Lage. Antarktis gehört zu keinem Kontinent (nur bei „alle“). */
+  var REGIONS = ['eu', 'as', 'af', 'na', 'sa', 'oz'];
+  var ISO_REGION = {};
+  [['eu', 'AD AL AT BA BE BG BY CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS SE SI SK SM UA VA XK'],
+    ['as', 'AE AF AM AZ BD BH BN BT CN GE ID IL IN IQ IR JO JP KG KH KP KR KW KZ LA LB LK MM MN MV MY NP OM PH PK PS QA SA SG SY TH TJ TL TM TW UZ VN YE'],
+    ['af', 'AO BF BI BJ BW CD CF CG CI CM CV DJ DZ EG EH ER ET GA GH GM GN GQ GW KE LR LS LY MA MG ML MR MU MW MZ NA NE NG RW SC SD SL SN SO SS ST SZ TD TG TN TZ UG ZA ZM ZW'],
+    ['na', 'AG BB BS BZ CA CR CU DM DO GD GL GT HN HT JM KN LC MX NI PA SV TT US VC'],
+    ['sa', 'AR BO BR CL CO EC GY PE PY SR UY VE'],
+    ['oz', 'AU FJ FM KI MH NR NZ PG PW SB TO TV VU WS']
+  ].forEach(function (e) { e[1].split(' ').forEach(function (c) { ISO_REGION[c] = e[0]; }); });
+
+  function regionByCoords(lat, lon) {
+    if (lat < -60) return null;
+    if (lon < -150 && lat < 30) return 'oz'; // Hawaii, Samoa
+    if (lon < -25) return lat > 12 ? 'na' : 'sa';
+    if (lon > 110 && lat < -10 || lon > 150) return 'oz';
+    if ((lat < 37 && lon < 32.3) || (lat < 12 && lon < 60)) return 'af';
+    if (lat >= 36 && lon < 40) return 'eu';
+    return 'as';
+  }
+  function regionOf(l) {
+    var iso = l.iso || '';
+    if (iso === 'AQ') return null;
+    if (iso === 'RU') return l.lon > 60 ? 'as' : 'eu';
+    if (iso === 'TR') return l.lon < 29.2 ? 'eu' : 'as';
+    var r = ISO_REGION[iso];
+    if (!r) return regionByCoords(l.lat, l.lon);
+    // Überseegebiete europäischer Länder und der USA nach Lage
+    if ((r === 'eu' && (l.lat < 35 && iso !== 'CY' && iso !== 'MT' || l.lon < -30)) || (iso === 'US' && l.lon < -150 && l.lat < 30)) return regionByCoords(l.lat, l.lon);
+    return r;
+  }
+
   function allCategories(landmarks) {
     var out = [];
     landmarks.forEach(function (l) { (l.cats || []).forEach(function (c) { if (out.indexOf(c) < 0) out.push(c); }); });
@@ -80,6 +114,7 @@
 
   function pool(landmarks, options) {
     return landmarks.filter(function (l) {
+      if (options.regions && options.regions.length < REGIONS.length && options.regions.indexOf(regionOf(l)) < 0) return false;
       return (l.cats || []).some(function (c) { return options.categories.indexOf(c) >= 0; });
     }).map(function (l) { return l.id; });
   }
@@ -94,7 +129,8 @@
     if (n < MIN_PLAYERS || n > MAX_PLAYERS) throw new Error('2 bis 5 Spieler');
     var all = allCategories(landmarks);
     var cats = (o.categories || []).filter(function (c, i, a) { return all.indexOf(c) >= 0 && a.indexOf(c) === i; });
-    var options = { mode: mode, goal: goal, categories: cats.length ? cats : all, time: TIMES.indexOf(o.time) >= 0 ? o.time : 0 };
+    var regs = REGIONS.filter(function (r) { return (o.regions || REGIONS).indexOf(r) >= 0; });
+    var options = { mode: mode, goal: goal, categories: cats.length ? cats : all, regions: regs.length ? regs : REGIONS.slice(), time: TIMES.indexOf(o.time) >= 0 ? o.time : 0 };
     var state = {
       version: VERSION,
       options: options,
@@ -283,6 +319,7 @@
       var o = s.options;
       if (!o || !GOALS[o.mode] || GOALS[o.mode].indexOf(o.goal) < 0) return false;
       if (!Array.isArray(o.categories) || !o.categories.length) return false;
+      if (o.regions != null && (!Array.isArray(o.regions) || !o.regions.length || !o.regions.every(function (r) { return REGIONS.indexOf(r) >= 0; }))) return false;
       var n = s.players && s.players.length;
       if (!(n >= MIN_PLAYERS && n <= MAX_PLAYERS)) return false;
       if (!s.players.every(function (p, i) { return p.id === i && typeof p.name === 'string' && p.score >= 0 && p.km >= 0 && typeof p.out === 'boolean'; })) return false;
@@ -303,7 +340,7 @@
 
   root.WoIstLogic = {
     VERSION: VERSION, MIN_PLAYERS: MIN_PLAYERS, MAX_PLAYERS: MAX_PLAYERS, POINTS: POINTS, KM_CAP: KM_CAP,
-    GOALS: GOALS, CPU_LEVELS: CPU_LEVELS, TIMES: TIMES,
+    GOALS: GOALS, CPU_LEVELS: CPU_LEVELS, TIMES: TIMES, REGIONS: REGIONS, regionOf: regionOf,
     shuffle: shuffle, distanceKm: distanceKm, targetKm: targetKm, destination: destination, pool: pool, allCategories: allCategories,
     newGame: newGame, startRound: startRound, currentPlayerId: currentPlayerId, pending: pending, allGuessed: allGuessed,
     placeGuess: placeGuess, skipGuess: skipGuess, reveal: reveal, finish: finish, standings: standings, activeIds: activeIds,
