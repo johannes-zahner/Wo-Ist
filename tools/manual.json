@@ -1,0 +1,548 @@
+{
+ "_info": "Von Hand gepflegte Einträge für tools/build_landmarks.py. 'items': feste Einträge (Weltwunder). 'line': Punkte einer Linie (z. B. Chinesische Mauer); gemessen wird zum nächsten Abschnitt. 'exclude': Wikidata-IDs, die nicht ins Spiel sollen. 'names': deutsche Namen überschreiben.",
+ "items": [
+  {
+   "cats": [
+    "wunder_alt"
+   ],
+   "name": "Pyramiden von Gizeh",
+   "dewiki": "Pyramiden von Gizeh",
+   "iso": "EG",
+   "country": "Ägypten",
+   "lat": 29.9792,
+   "lon": 31.1342
+  },
+  {
+   "cats": [
+    "wunder_alt"
+   ],
+   "name": "Hängende Gärten der Semiramis",
+   "dewiki": "Hängende Gärten der Semiramis",
+   "iso": "IQ",
+   "country": "Irak",
+   "lat": 32.5364,
+   "lon": 44.4209
+  },
+  {
+   "cats": [
+    "wunder_alt"
+   ],
+   "name": "Tempel der Artemis",
+   "dewiki": "Tempel der Artemis (Ephesos)",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 37.9497,
+   "lon": 27.3639,
+   "file": "Column of Temple of Artemis in Ephesus with nest of Ciconia.jpg"
+  },
+  {
+   "cats": [
+    "wunder_alt"
+   ],
+   "name": "Zeusstatue des Phidias",
+   "dewiki": "Zeusstatue des Phidias",
+   "iso": "GR",
+   "country": "Griechenland",
+   "lat": 37.6379,
+   "lon": 21.63
+  },
+  {
+   "cats": [
+    "wunder_alt"
+   ],
+   "name": "Mausoleum von Halikarnassos",
+   "dewiki": "Mausoleum von Halikarnassos",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 37.0379,
+   "lon": 27.4241
+  },
+  {
+   "cats": [
+    "wunder_alt"
+   ],
+   "name": "Koloss von Rhodos",
+   "dewiki": "Koloss von Rhodos",
+   "iso": "GR",
+   "country": "Griechenland",
+   "lat": 36.451,
+   "lon": 28.2278
+  },
+  {
+   "cats": [
+    "wunder_alt"
+   ],
+   "name": "Leuchtturm von Alexandria",
+   "dewiki": "Pharos von Alexandria",
+   "iso": "EG",
+   "country": "Ägypten",
+   "lat": 31.214,
+   "lon": 29.8856
+  },
+  {
+   "cats": [
+    "wunder_neu"
+   ],
+   "name": "Chinesische Mauer",
+   "dewiki": "Chinesische Mauer",
+   "iso": "CN",
+   "country": "China",
+   "lat": 40.354,
+   "lon": 116.017,
+   "line": [
+    [
+     39.97,
+     119.8
+    ],
+    [
+     40.43,
+     117.25
+    ],
+    [
+     40.35,
+     116.02
+    ],
+    [
+     40.43,
+     114.88
+    ],
+    [
+     40.18,
+     113.3
+    ],
+    [
+     39.45,
+     111.47
+    ],
+    [
+     38.29,
+     109.74
+    ],
+    [
+     37.78,
+     107.4
+    ],
+    [
+     38.48,
+     106.27
+    ],
+    [
+     37.93,
+     102.64
+    ],
+    [
+     39.1,
+     100.45
+    ],
+    [
+     39.8,
+     98.21
+    ]
+   ]
+  },
+  {
+   "cats": [
+    "wunder_neu"
+   ],
+   "name": "Petra",
+   "dewiki": "Petra (Jordanien)",
+   "iso": "JO",
+   "country": "Jordanien",
+   "lat": 30.3285,
+   "lon": 35.4444
+  },
+  {
+   "cats": [
+    "wunder_neu"
+   ],
+   "name": "Cristo Redentor",
+   "dewiki": "Cristo Redentor (Rio de Janeiro)",
+   "iso": "BR",
+   "country": "Brasilien",
+   "lat": -22.9519,
+   "lon": -43.2105
+  },
+  {
+   "cats": [
+    "wunder_neu"
+   ],
+   "name": "Machu Picchu",
+   "dewiki": "Machu Picchu",
+   "iso": "PE",
+   "country": "Peru",
+   "lat": -13.1631,
+   "lon": -72.545
+  },
+  {
+   "cats": [
+    "wunder_neu"
+   ],
+   "name": "Chichén Itzá",
+   "dewiki": "Chichén Itzá",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 20.6843,
+   "lon": -88.5678
+  },
+  {
+   "cats": [
+    "wunder_neu"
+   ],
+   "name": "Kolosseum",
+   "dewiki": "Kolosseum",
+   "iso": "IT",
+   "country": "Italien",
+   "lat": 41.8902,
+   "lon": 12.4922
+  },
+  {
+   "cats": [
+    "wunder_neu"
+   ],
+   "name": "Taj Mahal",
+   "dewiki": "Taj Mahal",
+   "iso": "IN",
+   "country": "Indien",
+   "lat": 27.1751,
+   "lon": 78.0421
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Uluru",
+   "dewiki": "Uluru",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -25.3444,
+   "lon": 131.0369,
+   "r": 2
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Great Barrier Reef",
+   "dewiki": "Great Barrier Reef",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -18.2871,
+   "lon": 147.6992,
+   "r": 0
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Halong-Bucht",
+   "dewiki": "Halong-Bucht",
+   "iso": "VN",
+   "country": "Vietnam",
+   "lat": 20.9101,
+   "lon": 107.1839,
+   "r": 25
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Totes Meer",
+   "dewiki": "Totes Meer",
+   "iso": "JO",
+   "country": "Jordanien / Israel",
+   "lat": 31.559,
+   "lon": 35.4732,
+   "r": 20
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Salar de Uyuni",
+   "dewiki": "Salar de Uyuni",
+   "iso": "BO",
+   "country": "Bolivien",
+   "lat": -20.1338,
+   "lon": -67.4891,
+   "r": 60
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Pamukkale",
+   "dewiki": "Pamukkale",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 37.9137,
+   "lon": 29.1187,
+   "r": 0
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Giant’s Causeway",
+   "dewiki": "Giant’s Causeway",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 55.2408,
+   "lon": -6.5116,
+   "r": 0
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Cliffs of Moher",
+   "dewiki": "Cliffs of Moher",
+   "iso": "IE",
+   "country": "Irland",
+   "lat": 52.9715,
+   "lon": -9.4309,
+   "r": 0
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Amazonas-Regenwald",
+   "dewiki": "Amazonas-Regenwald",
+   "iso": "BR",
+   "country": "Brasilien u. a.",
+   "lat": -3.4653,
+   "lon": -62.2159,
+   "r": 1000
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Okavango-Delta",
+   "dewiki": "Okavangodelta",
+   "iso": "BW",
+   "country": "Botswana",
+   "lat": -19.2833,
+   "lon": 22.9,
+   "r": 80
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Galápagos-Inseln",
+   "dewiki": "Galapagosinseln",
+   "iso": "EC",
+   "country": "Ecuador",
+   "lat": -0.6,
+   "lon": -90.5,
+   "r": 100
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Antelope Canyon",
+   "dewiki": "Antelope Canyon",
+   "iso": "US",
+   "country": "USA",
+   "lat": 36.8619,
+   "lon": -111.3743,
+   "r": 0
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Monument Valley",
+   "dewiki": "Monument Valley",
+   "iso": "US",
+   "country": "USA",
+   "lat": 36.998,
+   "lon": -110.0985,
+   "r": 15
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Kappadokien",
+   "dewiki": "Kappadokien",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 38.6431,
+   "lon": 34.8289,
+   "r": 30
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Zuckerhut",
+   "dewiki": "Zuckerhut",
+   "iso": "BR",
+   "country": "Brasilien",
+   "lat": -22.9486,
+   "lon": -43.1566,
+   "r": 0,
+   "file": "Rio de Janeiro skyline and Sugarloaf Mountain at sunset, Brazil 3.jpg"
+  },
+  {
+   "cats": [
+    "naturwunder"
+   ],
+   "name": "Plitvicer Seen",
+   "dewiki": "Nationalpark Plitvicer Seen",
+   "iso": "HR",
+   "country": "Kroatien",
+   "lat": 44.8654,
+   "lon": 15.582,
+   "r": 8
+  }
+ ],
+ "lines": {
+  "Great Barrier Reef": [
+   [
+    -10.7,
+    142.6
+   ],
+   [
+    -14.0,
+    144.5
+   ],
+   [
+    -16.5,
+    145.9
+   ],
+   [
+    -19.0,
+    148.0
+   ],
+   [
+    -21.5,
+    150.5
+   ],
+   [
+    -24.0,
+    152.5
+   ]
+  ]
+ },
+ "exclude": [],
+ "names": {
+  "Q373567": "Glacier-Nationalpark (USA)",
+  "Q1161253": "Glacier-Nationalpark (Kanada)"
+ },
+ "exclude_names": [
+  "7 World Trade Center",
+  "Abeno Harukas",
+  "Ajanta-Höhlen",
+  "Alamut",
+  "Amsterdam-Insel",
+  "Apostolischer Palast",
+  "Arafat",
+  "Athos",
+  "Bajo-Nuevo-Bank",
+  "Bastille",
+  "Bazardüzü",
+  "Berg Tabor",
+  "Blombos-Höhle",
+  "Campus Martius",
+  "Crystal Palace",
+  "Cueva de las Manos",
+  "David",
+  "Denissowa-Höhle",
+  "Derby Museum and Art Gallery",
+  "Edifício Itália",
+  "Edifício do Banespa",
+  "Elephanta-Höhlen",
+  "Ellora",
+  "Felsenmalereien von Kondoa",
+  "Firth of Forth",
+  "Firth of Tay",
+  "Fort Jesus",
+  "Gezer",
+  "Gorham-Höhle",
+  "Grabmal von Askia",
+  "Großer Buddha von Leshan",
+  "Gräber der Buganda-Könige in Kasubi",
+  "Heliopolis",
+  "Herculaneum",
+  "Hermon",
+  "Herodium",
+  "Hirā'",
+  "Hollywood Walk of Fame",
+  "Höhle von Altamira",
+  "Höhle von Kapowa",
+  "Ironbridge-Schlucht",
+  "Jakobsweg",
+  "Jeddah Tower",
+  "Jerusalemer Tempel",
+  "KZ Auschwitz",
+  "KZ Buchenwald",
+  "Kangertittivaq",
+  "Kanheri-Höhlen",
+  "Katakomben von Paris",
+  "Kernavė",
+  "Kolbeinsey",
+  "Machpela",
+  "Mausoleum von Halikarnassos",
+  "Mirante do Vale",
+  "Mode Gakuen Cocoon Tower",
+  "Mogao-Grotten",
+  "Moskau City",
+  "Mount Rushmore",
+  "Museum of Philistine Culture",
+  "National Library of Australia",
+  "Nationalpark Brimstone Hill Fortress",
+  "Nemrut Dağı",
+  "Nevado del Huila",
+  "Nike von Samothrake",
+  "Okinotorishima",
+  "Palais des Tuileries",
+  "Pankissi-Tal",
+  "Parnass",
+  "Pharos von Alexandria",
+  "Qusair 'Amra",
+  "Rockall",
+  "Royal Greenwich Observatory",
+  "Ryugyŏng Hot'el",
+  "Sanchi",
+  "Sankt-Paul-Insel",
+  "Schlei",
+  "Schloss Montsoreau",
+  "Schloss Montsoreau – Museum für zeitgenössische Kunst",
+  "Seokguram",
+  "Sepphoris",
+  "Serranilla Bank",
+  "Shanidar",
+  "Sinai",
+  "Sinai-Halbinsel",
+  "Smithsonian Institution",
+  "Solway Firth",
+  "Staatsmuseum der Künste von Aserbaidschan",
+  "Sterkfontein",
+  "Struve-Bogen",
+  "Takht-i Suleiman",
+  "Tausend-Buddha-Höhlen von Bäzäklik",
+  "Tempel-Institut",
+  "Tempelberg",
+  "Vandzhjach-Gletscher",
+  "Venus von Milo",
+  "Villa Romana del Casale",
+  "Wikipedia-Denkmal",
+  "World Trade Center",
+  "Ölberg",
+  "İçəri Şəhər"
+ ],
+ "patch": {
+  "Mount Erebus": {
+   "iso": "AQ",
+   "country": "Antarktis"
+  },
+  "Van Gogh Museum": {
+   "iso": "NL",
+   "country": "Niederlande"
+  }
+ }
+}

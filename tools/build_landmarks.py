@@ -1,0 +1,192 @@
+"""Wo ist …? – Spielliste der Sehenswürdigkeiten bauen.
+
+Liest tools/candidates.json (von fetch_candidates.py) und tools/manual.json, wählt je Kategorie die
+bekanntesten Einträge mit Foto aus, holt Urheber und Lizenz der Fotos von Wikimedia Commons und schreibt js/landmarks.js.
+Die Fotos selbst lädt das Spiel beim Anzeigen direkt von Wikimedia (und speichert sie dann für offline).
+
+Aufruf: python3 tools/build_landmarks.py
+"""
+import html, json, math, os, re, time, urllib.parse, urllib.request, urllib.error
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+UA = {'User-Agent': 'WoIstGame/1.0 (educational family game)'}
+PHOTO_WIDTH = 1280
+
+CATEGORIES = [
+    {'id': 'wunder_neu', 'name': 'Neue Weltwunder', 'icon': '🌟'},
+    {'id': 'wunder_alt', 'name': 'Antike Weltwunder', 'icon': '🏛️'},
+    {'id': 'nationalparks', 'name': 'Nationalparks', 'icon': '🌲'},
+    {'id': 'naturwunder', 'name': 'Naturwunder', 'icon': '🏔️'},
+    {'id': 'gebaeude', 'name': 'Bedeutende Gebäude', 'icon': '🏰'},
+]
+COUNT = {'nationalparks': 150, 'gebaeude': 200}
+# Höchstzahl je Wikidata-Klasse bei den Gebäuden, damit nicht WM-Stadien und Museen die Liste füllen
+CLS_CAP = {'Q483110': 12, 'Q33506': 8, 'Q207694': 8}
+# Naturwunder: so viele je Art (Summe ~150)
+# (Inseln lassen wir weg: das sind meist Länder und Gebiete, keine Naturwunder; dazu kommen Einträge aus manual.json)
+NATURE_QUOTA = {'Berg': 30, 'Vulkan': 18, 'Wasserfall': 22, 'See': 18, 'Schlucht': 8, 'Höhle': 8, 'Gletscher': 10,
+                'Wüste': 14, 'Riff': 2, 'Fjord': 6, 'Felsen': 2}
+# Bei diesen Arten zählt der nächste Rand (Fläche als Kreis angenähert)
+AREA_KINDS = {'See', 'Wüste', 'Insel', 'Gletscher', 'Riff', 'Fjord'}
+
+
+def fetch(url):
+    for i in range(6):
+        try:
+            return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
+            print('  ', e, '- neuer Versuch', flush=True)
+            time.sleep(8 * (i + 1))
+    raise SystemExit('Wikimedia antwortet nicht')
+
+
+def clean_name(r, names):
+    if r.get('qid') in names:
+        return names[r['qid']]
+    lab = r.get('label') or ''
+    if lab and not re.fullmatch(r'Q\d+', lab):
+        return lab
+    return re.sub(r'\s*\(.*\)$', '', r.get('dewiki') or lab)
+
+
+def radius(r, kind, cat):
+    a = r.get('area_km2')
+    if not a or a <= 0:
+        return 0
+    if cat == 'nationalparks' or kind in AREA_KINDS:
+        return min(1800, round(math.sqrt(a / math.pi)))
+    return 0
+
+
+def page_images(titles):
+    """Titelbild der deutschen Wikipedia-Artikel (für die Weltwunder)."""
+    out = {}
+    for k in range(0, len(titles), 40):
+        d = fetch('https://de.wikipedia.org/w/api.php?format=json&action=query&prop=pageimages&piprop=name&redirects=1&titles='
+                  + urllib.parse.quote('|'.join(titles[k:k + 40])))
+        q = d['query']
+        norm = {x['from']: x['to'] for x in q.get('normalized', [])}
+        red = {x['from']: x['to'] for x in q.get('redirects', [])}
+        pages = {p['title']: p for p in q['pages'].values()}
+        for t in titles[k:k + 40]:
+            t2 = red.get(norm.get(t, t), norm.get(t, t))
+            if pages.get(t2, {}).get('pageimage'):
+                out[t] = pages[t2]['pageimage']
+    return out
+
+
+def photo_info(files):
+    """Vorschau-Adresse, Urheber, Lizenz je Commons-Datei."""
+    out = {}
+    files = sorted(set(files))
+    for k in range(0, len(files), 40):
+        chunk = files[k:k + 40]
+        d = fetch('https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url|extmetadata'
+                  '&iiextmetadatafilter=Artist|LicenseShortName&iiurlwidth=%d&titles=' % PHOTO_WIDTH
+                  + urllib.parse.quote('|'.join('File:' + f for f in chunk)))
+        q = d['query']
+        back = {x['to']: x['from'] for x in q.get('normalized', [])}
+        for p in q['pages'].values():
+            if 'imageinfo' not in p:
+                continue
+            ii = p['imageinfo'][0]
+            em = ii.get('extmetadata', {})
+            artist = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', html.unescape(em.get('Artist', {}).get('value', '')))).strip()
+            name = back.get(p['title'], p['title'])[5:]
+            out[name] = {
+                'src': ii.get('thumburl') or ii['url'],
+                'artist': (artist[:57] + '…') if len(artist) > 60 else (artist or 'unbekannt'),
+                'license': em.get('LicenseShortName', {}).get('value', 'frei'),
+                'page': ii.get('descriptionurl'),
+            }
+        print('  Fotos', min(k + 40, len(files)), '/', len(files), flush=True)
+        time.sleep(1)
+    return out
+
+
+def main():
+    cand = json.load(open(os.path.join(HERE, 'candidates.json')))
+    man = json.load(open(os.path.join(HERE, 'manual.json')))
+    exclude, names = set(man.get('exclude', [])), man.get('names', {})
+    exclude_names = set(man.get('exclude_names', []))
+    picked = {}  # Schlüssel: Wikidata-ID oder deutscher Artikel
+
+    def add(r, cat, kind=None):
+        if r['qid'] in exclude or r.get('label') in exclude_names or r.get('dewiki') in exclude_names or not r.get('image'):
+            return False
+        e = picked.get(r['qid'])
+        if e:
+            if cat not in e['cats']:
+                e['cats'].append(cat)
+            return False
+        picked[r['qid']] = {
+            'name': clean_name(r, names), 'dewiki': r.get('dewiki'), 'iso': r.get('iso'), 'country': r.get('country'),
+            'lat': round(r['lat'], 4), 'lon': round(r['lon'], 4), 'cats': [cat], 'fame': r['links'],
+            'r': radius(r, kind, cat), 'kind': kind, 'file': r['image'], 'qid': r['qid'],
+        }
+        return True
+
+    for cat in ('nationalparks', 'gebaeude'):
+        n, per = 0, {}
+        for r in cand[cat]:
+            if n >= COUNT[cat]:
+                break
+            c = r.get('cls')
+            if c in CLS_CAP and per.get(c, 0) >= CLS_CAP[c]:
+                continue
+            if add(r, cat):
+                n += 1
+                per[c] = per.get(c, 0) + 1
+    have = {}
+    for r in cand['naturwunder']:
+        k = r['kind']
+        if have.get(k, 0) < NATURE_QUOTA.get(k, 0) and add(r, 'naturwunder', k):
+            have[k] = have.get(k, 0) + 1
+
+    # Weltwunder von Hand; gibt es denselben Artikel schon, bekommt er die Kategorie dazu
+    by_dewiki = {e['dewiki']: e for e in picked.values() if e.get('dewiki')}
+    imgs = page_images([m['dewiki'] for m in man['items']])
+    for m in man['items']:
+        e = by_dewiki.get(m['dewiki'])
+        if e:
+            e['cats'] = m['cats'] + [c for c in e['cats'] if c not in m['cats']]
+            e['name'], e['lat'], e['lon'] = m['name'], m['lat'], m['lon']
+            if m.get('line'):
+                e['line'] = m['line']
+            e['fame'] = max(e['fame'], 300)
+            continue
+        picked['de:' + m['dewiki']] = dict(m, fame=m.get('fame', 300 if 'wunder_neu' in m['cats'] or 'wunder_alt' in m['cats'] else 120), r=m.get('r', 0), file=m.get('file') or imgs.get(m['dewiki']))
+    for e in picked.values():
+        e.update(man.get('patch', {}).get(e['name'], {}))
+        if e['name'] in man.get('lines', {}):
+            e['line'], e['r'] = man['lines'][e['name']], 0
+
+    info = photo_info([e['file'] for e in picked.values() if e.get('file')])
+    out = []
+    for e in sorted(picked.values(), key=lambda x: -x['fame']):
+        item = {'name': e['name'], 'iso': e.get('iso') or '', 'country': e.get('country') or '', 'lat': e['lat'], 'lon': e['lon'],
+                'cats': e['cats'], 'fame': e['fame']}
+        if e.get('r'):
+            item['r'] = e['r']
+        if e.get('line'):
+            item['line'] = e['line']
+        if e.get('kind'):
+            item['kind'] = e['kind']
+        p = info.get(e.get('file') or '') or info.get((e.get('file') or '').replace('_', ' '))
+        if p:
+            item['photo'] = p
+        out.append(item)
+    js = ('/* Generiert von tools/build_landmarks.py (Daten: Wikidata, Fotos: Wikimedia Commons) – nicht von Hand bearbeiten.\n'
+          '   Je Eintrag: Name, Land, Koordinaten, Kategorien, Bekanntheit (Anzahl Wikipedia-Sprachversionen),\n'
+          '   r = Radius in km (große Gebiete: gemessen wird zum Rand), line = Punkte einer Linie, photo = Foto mit Nachweis. */\n'
+          '(function (root) {\n  root.WOIST_CATEGORIES = ' + json.dumps(CATEGORIES, ensure_ascii=False) + ';\n'
+          '  root.WOIST_LANDMARKS = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('},{', '},\n{') + '.map(function (l, i) { l.id = i; return l; });\n'
+          '})(typeof window !== \'undefined\' ? window : globalThis);\n')
+    open(os.path.join(ROOT, 'js', 'landmarks.js'), 'w').write(js)
+    count = {c['id']: sum(1 for x in out if c['id'] in x['cats']) for c in CATEGORIES}
+    print(len(out), 'Einträge', count, 'ohne Foto:', [x['name'] for x in out if 'photo' not in x])
+
+
+if __name__ == '__main__':
+    main()
