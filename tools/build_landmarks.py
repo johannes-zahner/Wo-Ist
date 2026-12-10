@@ -19,10 +19,11 @@ CATEGORIES = [
     {'id': 'nationalparks', 'name': 'Nationalparks', 'icon': '🌲'},
     {'id': 'naturwunder', 'name': 'Naturwunder', 'icon': '🏔️'},
     {'id': 'gebaeude', 'name': 'Bedeutende Gebäude', 'icon': '🏰'},
+    {'id': 'historisch', 'name': 'Historische Orte', 'icon': '🏺'},
 ]
-COUNT = {'nationalparks': 150, 'gebaeude': 200}
+COUNT = {'nationalparks': 150, 'gebaeude': 200, 'historisch': 150}
 # Höchstzahl je Wikidata-Klasse bei den Gebäuden, damit nicht WM-Stadien und Museen die Liste füllen
-CLS_CAP = {'Q483110': 12, 'Q33506': 8, 'Q207694': 8}
+CLS_CAP = {'gebaeude': {'Q483110': 12, 'Q33506': 8, 'Q207694': 8}, 'historisch': {'Q5003624': 14}}
 # Naturwunder: so viele je Art (Summe ~150)
 # (Inseln lassen wir weg: das sind meist Länder und Gebiete, keine Naturwunder; dazu kommen Einträge aus manual.json)
 NATURE_QUOTA = {'Berg': 30, 'Vulkan': 18, 'Wasserfall': 22, 'See': 18, 'Schlucht': 8, 'Höhle': 8, 'Gletscher': 10,
@@ -113,7 +114,12 @@ def main():
     picked = {}  # Schlüssel: Wikidata-ID oder deutscher Artikel
 
     def add(r, cat, kind=None):
-        if r['qid'] in exclude or r.get('label') in exclude_names or r.get('dewiki') in exclude_names or not r.get('image'):
+        names_ = {r.get('label'), r.get('dewiki')}
+        if r['qid'] in exclude or not r.get('image') or re.fullmatch(r'Q\d+', r.get('label') or ''):
+            return False
+        if names_ & set(man.get('exclude_in', {}).get(cat, [])):
+            return False
+        if names_ & exclude_names and not names_ & set(man.get('allow_in', {}).get(cat, [])):
             return False
         e = picked.get(r['qid'])
         if e:
@@ -127,13 +133,14 @@ def main():
         }
         return True
 
-    for cat in ('nationalparks', 'gebaeude'):
+    for cat in ('nationalparks', 'gebaeude', 'historisch'):
         n, per = 0, {}
         for r in cand[cat]:
             if n >= COUNT[cat]:
                 break
             c = r.get('cls')
-            if c in CLS_CAP and per.get(c, 0) >= CLS_CAP[c]:
+            cap = CLS_CAP.get(cat, {})
+            if c in cap and per.get(c, 0) >= cap[c]:
                 continue
             if add(r, cat):
                 n += 1

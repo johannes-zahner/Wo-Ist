@@ -26,6 +26,9 @@ BUILDINGS = [
     'Q483110', 'Q153562', 'Q4989906', 'Q57821', 'Q12516', 'Q179700', 'Q33506', 'Q207694', 'Q82117', 'Q641226',
     'Q39715', 'Q12323', 'Q5003624', 'Q1497364', 'Q751876', 'Q202570', 'Q163687', 'Q162875', 'Q15102440',
 ]
+# Historische Orte: Ausgrabungsstätte, antike Stadt, Ruine, römische Stadt, Megalith, Felsenarchitektur,
+# Gedenkstätte, Konzentrationslager, Vernichtungslager, Völkermord-Gedenkstätte (keine Schlachtfelder)
+HISTORIC = ['Q839954', 'Q15661340', 'Q109607', 'Q2202509', 'Q193475', 'Q2737134', 'Q5003624', 'Q152081', 'Q153813', 'Q1885014']
 
 # Schritt 1: nur Kandidaten + Bekanntheit (schnell); Schritt 2: Details für genau diese Einträge
 TOP = """
@@ -119,6 +122,16 @@ def main():
                 seen.setdefault(r['qid'], r)
             time.sleep(2)
         res['gebaeude'] = sorted(seen.values(), key=lambda r: -r['links'])[:450]
+        save()
+    if 'historisch' not in res:
+        seen = {}
+        for c in HISTORIC:
+            print('Historisch', c, '…', flush=True)
+            for r in rows([c], 30, 150):
+                r['cls'] = c
+                seen.setdefault(r['qid'], r)
+            time.sleep(2)
+        res['historisch'] = sorted(seen.values(), key=lambda r: -r['links'])[:450]
         save()
     print({k: len(v) for k, v in res.items()})
 
