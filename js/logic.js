@@ -95,6 +95,7 @@
     return 'as';
   }
   function regionOf(l) {
+    if (REGIONS.indexOf(l.reg) >= 0) return l.reg; // z. B. Punkte im Ozean
     var iso = l.iso || '';
     if (iso === 'AQ') return null;
     if (iso === 'RU') return l.lon > 60 ? 'as' : 'eu';

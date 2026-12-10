@@ -456,11 +456,15 @@
     }).join('');
   }
 
+  /* Extremorte werden als Rätsel gefragt („Wo ist … der höchste Berg der Erde?“), der Name kommt erst beim Auflösen.
+     Nur wenn die Kategorie Extremorte mitspielt; sonst heißt Mount Everest einfach Mount Everest. */
+  const qOf = (l) => (l.q && S.game && S.game.options.categories.includes('extremorte') ? l.q : null);
+  const cap1 = (t) => t.charAt(0).toUpperCase() + t.slice(1);
   function questionHtml(revealed) {
-    const l = lm();
+    const l = lm(), q = qOf(l);
     return revealed
-      ? `<div class="q revealed">${photoHtml(l, 'qimg')}<div class="qtx"><div class="qk">Runde ${S.game.round.number} · aufgelöst</div><div class="qn">${flagHtml(l.iso, 'qf')}<span>${esc(l.name)}</span></div><div class="qp">${esc(where(l))}</div></div></div>`
-      : `<button type="button" class="q" id="btnIntro" aria-label="Karte ${esc(l.name)} zeigen">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">Wo ist …</span><span class="qn"><span>${esc(l.name)}</span><span class="qm">?</span></span></span></button>`;
+      ? `<div class="q revealed">${photoHtml(l, 'qimg')}<div class="qtx"><div class="qk">${q ? esc(cap1(q)) : `Runde ${S.game.round.number} · aufgelöst`}</div><div class="qn">${flagHtml(l.iso, 'qf')}<span>${esc(l.name)}</span></div><div class="qp">${esc(where(l))}</div></div></div>`
+      : `<button type="button" class="q" id="btnIntro" aria-label="Karte ${esc(q || l.name)} zeigen">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">Wo ist …</span><span class="qn${q ? ' long' : ''}">${q ? `<span>${esc(q)}<span class="qm">?</span></span>` : `<span>${esc(l.name)}</span><span class="qm">?</span>`}</span></span></button>`;
   }
 
   function renderTray() {
@@ -641,7 +645,7 @@
   function showIntro() {
     const l = lm();
     const el = $('intro');
-    el.innerHTML = `<div class="ic-card${l.photo ? '' : ' no-photo'}">${l.photo ? `<div class="ic-photo">${photoHtml(l)}</div>` : ''}<div class="ic-t"><span>Runde ${S.game.round.number} · Wo ist …</span><b>${esc(l.name)}?</b></div><span class="ic-go">Antippen zum Weiterspielen</span></div>`;
+    el.innerHTML = `<div class="ic-card${l.photo ? '' : ' no-photo'}">${l.photo ? `<div class="ic-photo">${photoHtml(l)}</div>` : ''}<div class="ic-t"><span>Runde ${S.game.round.number} · Wo ist …</span><b${qOf(l) ? ' class="long"' : ''}>${esc(qOf(l) || l.name)}?</b></div><span class="ic-go">Antippen zum Weiterspielen</span></div>`;
     el.hidden = false;
     S.intro = true;
     // Foto der nächsten Runde schon mal laden

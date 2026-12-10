@@ -398,6 +398,364 @@
    "lat": 44.8654,
    "lon": 15.582,
    "r": 8
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Challengertief",
+   "dewiki": "Challengertief",
+   "iso": "",
+   "country": "Pazifischer Ozean (Marianengraben)",
+   "lat": 11.3733,
+   "lon": 142.5917,
+   "q": "der tiefste Punkt der Ozeane",
+   "fame": 70,
+   "reg": "oz"
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Oimjakon",
+   "dewiki": "Oimjakon",
+   "iso": "RU",
+   "country": "Russland (Jakutien)",
+   "lat": 63.4641,
+   "lon": 142.7737,
+   "q": "der kälteste bewohnte Ort der Erde",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Mawsynram",
+   "dewiki": "Mawsynram",
+   "iso": "IN",
+   "country": "Indien",
+   "lat": 25.2975,
+   "lon": 91.5826,
+   "q": "der regenreichste Ort der Erde",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Longyearbyen",
+   "dewiki": "Longyearbyen",
+   "iso": "NO",
+   "country": "Norwegen (Spitzbergen)",
+   "lat": 78.2232,
+   "lon": 15.6267,
+   "q": "die nördlichste Stadt der Welt",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Ushuaia",
+   "dewiki": "Ushuaia",
+   "iso": "AR",
+   "country": "Argentinien",
+   "lat": -54.8019,
+   "lon": -68.303,
+   "q": "die südlichste Stadt der Welt",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Tristan da Cunha",
+   "dewiki": "Tristan da Cunha",
+   "iso": "GB",
+   "country": "Tristan da Cunha (Vereinigtes Königreich)",
+   "lat": -37.0675,
+   "lon": -12.3105,
+   "q": "der abgelegenste bewohnte Ort der Erde",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Bouvetinsel",
+   "dewiki": "Bouvetinsel",
+   "iso": "NO",
+   "country": "Norwegen (Bouvetinsel)",
+   "lat": -54.4208,
+   "lon": 3.3464,
+   "q": "die abgelegenste Insel der Erde",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Point Nemo",
+   "dewiki": "Pol der Unzugänglichkeit",
+   "iso": "",
+   "country": "Südpazifik",
+   "lat": -48.8767,
+   "lon": -123.3933,
+   "q": "der landfernste Punkt im Ozean",
+   "fame": 70,
+   "reg": "oz"
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Kontinentaler Pol der Unzugänglichkeit",
+   "dewiki": "Pol der Unzugänglichkeit",
+   "iso": "CN",
+   "country": "China (Xinjiang)",
+   "lat": 46.2833,
+   "lon": 86.6667,
+   "q": "der meerfernste Punkt an Land",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Grönland",
+   "dewiki": "Grönland",
+   "iso": "GL",
+   "country": "Grönland (Dänemark)",
+   "lat": 72.0,
+   "lon": -40.0,
+   "q": "die größte Insel der Erde",
+   "fame": 70,
+   "r": 700
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "La Paz",
+   "dewiki": "La Paz",
+   "iso": "BO",
+   "country": "Bolivien",
+   "lat": -16.4958,
+   "lon": -68.1333,
+   "q": "der höchstgelegene Regierungssitz der Welt",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Reykjavík",
+   "dewiki": "Reykjavík",
+   "iso": "IS",
+   "country": "Island",
+   "lat": 64.1466,
+   "lon": -21.9426,
+   "q": "die nördlichste Hauptstadt der Welt",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Wellington",
+   "dewiki": "Wellington",
+   "iso": "NZ",
+   "country": "Neuseeland",
+   "lat": -41.2866,
+   "lon": 174.7756,
+   "q": "die südlichste Hauptstadt der Welt",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "La Rinconada",
+   "dewiki": "La Rinconada (Peru)",
+   "iso": "PE",
+   "country": "Peru",
+   "lat": -14.6308,
+   "lon": -69.4456,
+   "q": "die höchstgelegene Stadt der Welt",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Werjowkina-Höhle",
+   "dewiki": "Werjowkina-Höhle",
+   "iso": "GE",
+   "country": "Georgien (Abchasien)",
+   "lat": 43.4156,
+   "lon": 40.3564,
+   "q": "die tiefste bekannte Höhle der Erde",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Ojos del Salado",
+   "dewiki": "Ojos del Salado",
+   "iso": "CL",
+   "country": "Chile / Argentinien",
+   "lat": -27.1092,
+   "lon": -68.5414,
+   "q": "der höchste Vulkan der Erde",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Tokio",
+   "dewiki": "Tokio",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 35.6895,
+   "lon": 139.6917,
+   "q": "die größte Metropolregion der Welt",
+   "fame": 200
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Vatikanstadt",
+   "dewiki": "Vatikanstadt",
+   "iso": "VA",
+   "country": "Vatikanstadt",
+   "lat": 41.9029,
+   "lon": 12.4534,
+   "q": "das kleinste Land der Welt",
+   "fame": 200
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Dallol",
+   "dewiki": "Dallol",
+   "iso": "ET",
+   "country": "Äthiopien",
+   "lat": 14.2417,
+   "lon": 40.2983,
+   "q": "der Ort mit der höchsten Jahresmitteltemperatur",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Kap Hoorn",
+   "dewiki": "Kap Hoorn",
+   "iso": "CL",
+   "country": "Chile",
+   "lat": -55.98,
+   "lon": -67.275,
+   "q": "das südlichste Kap Südamerikas",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Kap Agulhas",
+   "dewiki": "Kap Agulhas",
+   "iso": "ZA",
+   "country": "Südafrika",
+   "lat": -34.8333,
+   "lon": 20.0,
+   "q": "die Südspitze Afrikas",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Vredefort-Krater",
+   "dewiki": "Vredefort-Krater",
+   "iso": "ZA",
+   "country": "Südafrika",
+   "lat": -27.0,
+   "lon": 27.5,
+   "q": "der größte bekannte Einschlagkrater der Erde",
+   "fame": 70,
+   "r": 50
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Catatumbo-Gewitter",
+   "dewiki": "Catatumbo-Gewitter",
+   "iso": "VE",
+   "country": "Venezuela",
+   "lat": 9.5,
+   "lon": -71.7,
+   "q": "der Ort mit den meisten Blitzen der Erde",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "General Sherman Tree",
+   "dewiki": "General Sherman Tree",
+   "iso": "US",
+   "country": "USA (Kalifornien)",
+   "lat": 36.5819,
+   "lon": -118.7511,
+   "q": "der größte Baum der Erde",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Kola-Bohrung",
+   "dewiki": "Kola-Bohrung",
+   "iso": "RU",
+   "country": "Russland",
+   "lat": 69.3964,
+   "lon": 30.6086,
+   "q": "das tiefste Bohrloch der Erde",
+   "fame": 70
+  },
+  {
+   "cats": [
+    "extremorte"
+   ],
+   "name": "Bay of Fundy",
+   "dewiki": "Bay of Fundy",
+   "iso": "CA",
+   "country": "Kanada",
+   "lat": 45.3,
+   "lon": -64.3,
+   "q": "die Bucht mit dem höchsten Tidenhub der Erde",
+   "fame": 70,
+   "r": 30
+  },
+  {
+   "cats": [
+    "naturwunder",
+    "extremorte"
+   ],
+   "name": "Kilimandscharo",
+   "dewiki": "Kilimandscharo",
+   "iso": "TZ",
+   "country": "Tansania",
+   "lat": -3.0758,
+   "lon": 37.3533,
+   "q": "der höchste Berg Afrikas",
+   "fame": 150,
+   "kind": "Berg"
   }
  ],
  "lines": {
@@ -491,6 +849,7 @@
   "Mode Gakuen Cocoon Tower",
   "Mogao-Grotten",
   "Moskau City",
+  "Mount Erebus",
   "Mount Rushmore",
   "Museum of Philistine Culture",
   "National Library of Australia",
@@ -554,7 +913,23 @@
   "Galápagos-Inseln": "Bartolome Island, Galapagos (50122421803).jpg",
   "Kalahari": "Sand dune in the Kalahari Desert (Namibia).jpg",
   "Atacamawüste": "Atacama Desert Landscape (iced moment 870-CC).jpg",
-  "Belize Barrier Reef": "Belize Barrier Reef - 55445964364.jpg"
+  "Belize Barrier Reef": "Belize Barrier Reef - 55445964364.jpg",
+  "Vatikanstadt": "Vatican City and St. Peter Square evening twilight aerial view.jpg",
+  "Longyearbyen": "Longyearbyen-from-above-Hiorthfjellet.jpg",
+  "Grönland": "Uummannaq distance BIG.jpg",
+  "Reykjavík": "Reykjavik City Iceland Downtown Cityscape.jpg",
+  "Wellington": "Wellington City from Wellington Harbour Ferry.jpg",
+  "Kap Agulhas": "Southernmost tip of Africa.JPG",
+  "Mawsynram": "Mawsynram, Meghalaya.jpg",
+  "Challengertief": "Bathyscaphe Trieste.jpg",
+  "Point Nemo": "",
+  "Kontinentaler Pol der Unzugänglichkeit": "",
+  "Heilige Moschee": "The Kaaba during Hajj - edited.jpg",
+  "Kola-Bohrung": "Кольская сверхглубокая скважина crop.jpg",
+  "Sahara": "Erg Chebbi in the evening light.jpg",
+  "Kaspisches Meer": "On the Caspian Sea coast, Azerbaijan.jpg",
+  "Oberer See": "Shores of Lake Superior in early April.jpg",
+  "Bay of Fundy": "Bay of Fundy Low Tide.jpg"
  },
  "allow_in": {
   "historisch": [
@@ -660,5 +1035,36 @@
    "Kiš",
    "Sais"
   ]
+ },
+ "extreme": {
+  "Mount Everest": "der höchste Berg der Erde",
+  "Totes Meer": "der tiefste Punkt an Land",
+  "Death Valley": "der heißeste gemessene Ort der Erde",
+  "Atacamawüste": "die trockenste Wüste außerhalb der Pole",
+  "Kaspisches Meer": "der größte See der Erde",
+  "Baikalsee": "der tiefste See der Erde",
+  "Salto Ángel": "der höchste Wasserfall der Erde",
+  "Sahara": "die größte Hitzewüste der Erde",
+  "Great Barrier Reef": "das größte Korallenriff der Erde",
+  "Sơn-Đoòng-Höhle": "die größte Höhle der Erde",
+  "Mauna Kea": "der höchste Berg – vom Meeresboden gemessen",
+  "Chimborazo": "der Gipfel, der dem Weltall am nächsten ist",
+  "Burj Khalifa": "das höchste Gebäude der Welt",
+  "Salar de Uyuni": "die größte Salzfläche der Erde",
+  "Titicacasee": "der höchstgelegene schiffbare See der Erde",
+  "Mammoth-Cave-Nationalpark": "das längste Höhlensystem der Erde",
+  "Amazonas-Regenwald": "der größte Regenwald der Erde",
+  "Oberer See": "der größte Süßwassersee der Erde",
+  "Okavango-Delta": "das größte Binnendelta der Erde",
+  "Aconcagua": "der höchste Berg Amerikas",
+  "Denali": "der höchste Berg Nordamerikas",
+  "Elbrus": "der höchste Berg Europas",
+  "Carstensz-Pyramide": "der höchste Berg Ozeaniens",
+  "Mount Kosciuszko": "der höchste Berg Australiens",
+  "Victoriasee": "der größte See Afrikas",
+  "Chinesische Mauer": "das längste Bauwerk der Erde",
+  "Angkor Wat": "das größte religiöse Bauwerk der Erde",
+  "Verbotene Stadt": "der größte Palastkomplex der Welt",
+  "Heilige Moschee": "die größte Moschee der Welt"
  }
 }

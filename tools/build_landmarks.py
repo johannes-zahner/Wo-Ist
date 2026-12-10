@@ -20,6 +20,7 @@ CATEGORIES = [
     {'id': 'naturwunder', 'name': 'Naturwunder', 'icon': '🏔️'},
     {'id': 'gebaeude', 'name': 'Bedeutende Gebäude', 'icon': '🏰'},
     {'id': 'historisch', 'name': 'Historische Orte', 'icon': '🏺'},
+    {'id': 'extremorte', 'name': 'Extremorte', 'icon': '🌡️'},
 ]
 COUNT = {'nationalparks': 150, 'gebaeude': 200, 'historisch': 150}
 # Höchstzahl je Wikidata-Klasse bei den Gebäuden, damit nicht WM-Stadien und Museen die Liste füllen
@@ -163,7 +164,16 @@ def main():
                 e['line'] = m['line']
             e['fame'] = max(e['fame'], 300)
             continue
-        picked['de:' + m['dewiki']] = dict(m, fame=m.get('fame', 300 if 'wunder_neu' in m['cats'] or 'wunder_alt' in m['cats'] else 120), r=m.get('r', 0), file=m.get('file') or imgs.get(m['dewiki']))
+        picked['de:' + m['name']] = dict(m, fame=m.get('fame', 300 if 'wunder_neu' in m['cats'] or 'wunder_alt' in m['cats'] else 120), r=m.get('r', 0), file=m.get('file') or imgs.get(m['dewiki']))
+    # Extremorte: bekannte Orte bekommen die Kategorie und die Rätselfrage („der höchste Berg der Erde“)
+    ext = man.get('extreme', {})
+    for e in picked.values():
+        if e['name'] in ext:
+            e['cats'] = e['cats'] + ['extremorte']
+            e['q'] = ext[e['name']]
+    missing = set(ext) - {e['name'] for e in picked.values()}
+    if missing:
+        print('Extremorte nicht gefunden:', missing)
     for e in picked.values():
         e.update(man.get('patch', {}).get(e['name'], {}))
         if e['name'] in man.get('photos', {}):  # Titelbild war eine Landkarte o. Ä.
@@ -182,6 +192,10 @@ def main():
             item['line'] = e['line']
         if e.get('kind'):
             item['kind'] = e['kind']
+        if e.get('q'):
+            item['q'] = e['q']
+        if e.get('reg'):
+            item['reg'] = e['reg']
         p = info.get(e.get('file') or '') or info.get((e.get('file') or '').replace('_', ' '))
         if p:
             item['photo'] = p

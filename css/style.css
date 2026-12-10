@@ -320,3 +320,7 @@ legend .muted{font-weight:700;margin-left:6px}
 .toast[hidden]{display:none}
 .region-seg{flex-wrap:wrap;max-width:100%}
 .region-seg button{font-size:17px;padding:0 14px}
+/* Extremorte: die Frage ist länger als ein Name */
+.qn.long{font-size:clamp(19px,2vw,25px)}
+.ic-t b.long{font-size:clamp(24px,2.8vw,34px)}
+.ic-card.no-photo .ic-t b.long{font-size:40px}
