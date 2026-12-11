@@ -144,6 +144,61 @@ def photo_info(files):
     return out
 
 
+LANG = re.compile(r'isch\b|isch:|\[|Aussprache|auch |eigentlich|deutsch|lat\.|griech\.|lateinisch|arabisch|IPA|offiziell|[^\u0000-\u024F\u1E00-\u1EFF–—’„“‚‘°±²·×…€\s]')
+
+
+def clean_extract(t):
+    # Klammern mit Aussprache und fremdsprachigen Namen weglassen („Der Eiffelturm (französisch Tour Eiffel [tuʁ ɛfɛl]) ist …“)
+    out_t, depth, start = '', 0, 0
+    for i, ch in enumerate(t):  # nur äußerste Klammern prüfen, auch wenn innen weitere stehen
+        if ch == '(':
+            if depth == 0:
+                start = i
+            depth += 1
+        elif ch == ')' and depth:
+            depth -= 1
+            if depth == 0:
+                grp = t[start:i + 1]
+                out_t += '' if LANG.search(grp) else grp
+        elif depth == 0:
+            out_t += ch
+    t = out_t
+    t = re.sub(r'\s*\[[^\]]*\]', '', t)  # Aussprache in eckigen Klammern
+    t = re.sub(r'\s+', ' ', t).replace(' ,', ',').strip()
+    if re.search(r'steht für|Begriffsklärung|folgende|enthält\.?$', t[:200]):  # Seite ist nur eine Auswahl, kein Artikel
+        return ''
+    # Abkürzungen und Initialen („St. Lawrence“, „z. B.“) enden keinen Satz
+    t = re.sub(r'(?<![A-Za-zÄÖÜäöüß])([A-Za-zÄÖÜäöü]|St|Dr|Nr|Mt|Hl|Prof|ca|bzw|usw|etc|vgl|Jh|Mio|Mrd|ggf|inkl|Str|Kap)\.(?=\s)', lambda mm: mm.group(1) + '\u2024', t)
+    out = ''
+    for snt in re.split(r'(?<=[a-zäöüß)][.!?])\s+(?=[A-ZÄÖÜ„])', t):
+        if out and len(out) + len(snt) > 420:
+            break
+        out = (out + ' ' + snt).strip()
+    return out.replace('\u2024', '.')
+
+
+def extracts(titles):
+    """Einleitung der deutschen Wikipedia-Artikel (für „Mehr erfahren“); zwischengespeichert in tools/extracts.json."""
+    path = os.path.join(HERE, 'extracts.json')
+    cache = json.load(open(path)) if os.path.exists(path) else {}
+    todo = sorted({t for t in titles if t and t not in cache})
+    for k in range(0, len(todo), 20):
+        chunk = todo[k:k + 20]
+        d = fetch('https://de.wikipedia.org/w/api.php?format=json&action=query&prop=extracts&exintro=1&explaintext=1&exlimit=20&redirects=1&titles='
+                  + urllib.parse.quote('|'.join(chunk)))
+        q = d['query']
+        norm = {x['from']: x['to'] for x in q.get('normalized', [])}
+        red = {x['from']: x['to'] for x in q.get('redirects', [])}
+        pages = {p['title']: p for p in q['pages'].values()}
+        for t in chunk:
+            t2 = red.get(norm.get(t, t), norm.get(t, t))
+            cache[t] = {'title': t2, 'text': pages.get(t2, {}).get('extract', '')}
+        print('  Texte', min(k + 20, len(todo)), '/', len(todo), flush=True)
+        json.dump(cache, open(path, 'w'), ensure_ascii=False, indent=0)
+        time.sleep(1)
+    return cache
+
+
 def main():
     cand = json.load(open(os.path.join(HERE, 'candidates.json')))
     man = json.load(open(os.path.join(HERE, 'manual.json')))
@@ -235,6 +290,7 @@ def main():
         e['country'] = cn.get(e.get('country'), e.get('country'))
     dedup(picked)
 
+    texts = extracts([e.get('dewiki') for e in picked.values()])
     info = photo_info([e['file'] for e in picked.values() if e.get('file')])
     out = []
     for e in sorted(picked.values(), key=lambda x: -x['fame']):
@@ -250,6 +306,12 @@ def main():
             item['q'] = e['q']
         if e.get('reg'):
             item['reg'] = e['reg']
+        tx = texts.get(e.get('dewiki') or '')
+        if tx and tx['text']:
+            item['wiki'] = tx['title']
+            item['info'] = clean_extract(tx['text'])
+        if e['name'] in man.get('facts', {}):
+            item['fact'] = man['facts'][e['name']]
         p = info.get(e.get('file') or '') or info.get((e.get('file') or '').replace('_', ' '))
         if p:
             item['photo'] = p

@@ -309,6 +309,34 @@
     for (let b = 0; b < 360; b += 8) pts.push(project(...Object.values(L.destination(l, l.r, b))).map((v) => v.toFixed(2)).join(','));
     return `<polygon class="area" points="${pts.join(' ')}"/>`;
   }
+  /* Linie vom Tipp zum Ziel auf dem kürzesten Weg über die Erdkugel (Großkreis). Auf der flachen Karte ist er
+     gebogen; geht er über den Kartenrand, läuft die Linie links hinaus und rechts weiter (oder umgekehrt). */
+  function arcD(a, b) {
+    const r = Math.PI / 180;
+    const v = (p) => [Math.cos(p.lat * r) * Math.cos(p.lon * r), Math.cos(p.lat * r) * Math.sin(p.lon * r), Math.sin(p.lat * r)];
+    const A = v(a), B = v(b);
+    const d = Math.acos(Math.max(-1, Math.min(1, A[0] * B[0] + A[1] * B[1] + A[2] * B[2]))), sd = Math.sin(d);
+    const n = Math.max(1, Math.ceil(d / r / 2)); // etwa alle 2 Grad ein Punkt
+    const pts = [];
+    for (let i = 0; i <= n; i++) {
+      const t = i / n;
+      const P = sd < 1e-9 ? (t < 1 ? A : B) : A.map((c, k) => (Math.sin((1 - t) * d) * c + Math.sin(t * d) * B[k]) / sd);
+      pts.push({ lat: Math.atan2(P[2], Math.hypot(P[0], P[1])) / r, lon: Math.atan2(P[1], P[0]) / r });
+    }
+    const segs = [[pts[0]]];
+    for (let i = 1; i < pts.length; i++) {
+      const p = pts[i - 1], q = pts[i];
+      if (Math.abs(q.lon - p.lon) > 180) { // Datumsgrenze: am Rand abschneiden und auf der anderen Seite weiter
+        const edge = p.lon > 0 ? 180 : -180, qlon = q.lon + (p.lon > 0 ? 360 : -360);
+        const lat = p.lat + ((q.lat - p.lat) * (edge - p.lon)) / (qlon - p.lon);
+        segs[segs.length - 1].push({ lat, lon: edge });
+        segs.push([{ lat, lon: -edge }]);
+      }
+      segs[segs.length - 1].push(q);
+    }
+    return segs.map((sg) => 'M' + sg.map((p) => project(p.lat, p.lon).map((x) => x.toFixed(2)).join(' ')).join('L')).join('');
+  }
+  const raySvg = (c, g, l) => `<path class="ray" style="${pvars(c)}" d="${arcD(g, l)}"/>`;
   function renderMarks() {
     const g = S.game;
     let html = '';
@@ -318,21 +346,17 @@
       const order = g.history.map((h, i) => i).filter((i) => i !== sel).concat(sel == null ? [] : [sel]);
       html = order.map((i) => {
         const h = g.history[i], l = LM[h.landmark], on = sel === i;
-        const [tx, ty] = project(l.lat, l.lon);
         const res = h.results.filter((r) => !r.none).reverse();
         return `<g class="rv${sel != null && !on ? ' dim' : ''}">${areaSvg(l)}${res.map((r) => {
-          const [x, y] = project(r.lat, r.lon);
-          return `<line class="ray" style="${pvars(player(r.player).color)}" x1="${x.toFixed(2)}" y1="${y.toFixed(2)}" x2="${tx.toFixed(2)}" y2="${ty.toFixed(2)}"/>`;
+          return raySvg(player(r.player).color, r, l);
         }).join('')}${res.map((r) => pinSvg(player(r.player).color, r.lat, r.lon, 'small', on ? kmText(r.km) : '')).join('')}${targetSvg(l, String(h.number))}</g>`;
       }).join('');
     } else if (g && g.round.phase === 'revealed') {
       const l = lm();
-      const [tx, ty] = project(l.lat, l.lon);
       const res = g.round.results.filter((r) => !r.none).reverse(); // der Beste liegt oben
       html += areaSvg(l);
       html += res.map((r) => {
-        const [x, y] = project(r.lat, r.lon);
-        return `<line class="ray" style="${pvars(player(r.player).color)}" x1="${x.toFixed(2)}" y1="${y.toFixed(2)}" x2="${tx.toFixed(2)}" y2="${ty.toFixed(2)}"/>`;
+        return raySvg(player(r.player).color, r, l);
       }).join('');
       html += targetSvg(l);
       html += res.map((r) => pinSvg(player(r.player).color, r.lat, r.lon, r.place === 1 ? 'best' : '', kmText(r.km))).join('');
@@ -394,6 +418,7 @@
     $('catCount').textContent = !nPool ? 'keine – andere Kategorie oder Kontinente wählen' : nPool < 20 ? `nur ${nPool} – Orte wiederholen sich` : `${nPool} Sehenswürdigkeiten`;
     $('btnStart').disabled = !nPool;
     $('btnOnline').disabled = !nPool;
+    schedulePhotos();
     const allR = d.regions.length === L.REGIONS.length;
     $('regionSeg').innerHTML = `<button type="button" class="${allR ? 'on' : ''}" aria-pressed="${allR}" data-reg="all">Ganze Welt</button>` +
       L.REGIONS.map((r) => { const on = !allR && d.regions.includes(r); return `<button type="button" class="${on ? 'on' : ''}" aria-pressed="${on}" data-reg="${r}">${REGION_NAMES[r]}</button>`; }).join('');
@@ -467,7 +492,7 @@
   function questionHtml(revealed) {
     const l = lm(), q = qOf(l);
     return revealed
-      ? `<div class="q revealed">${photoHtml(l, 'qimg')}<div class="qtx"><div class="qk">${q ? esc(cap1(q)) : `Runde ${S.game.round.number} · aufgelöst`}</div><div class="qn">${flagHtml(l.iso, 'qf')}<span>${esc(l.name)}</span></div><div class="qp">${esc(where(l))}</div></div></div>`
+      ? `<button type="button" class="q revealed" data-learn="${l.id}" aria-label="Mehr über ${esc(l.name)} erfahren">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">${q ? esc(cap1(q)) : `Runde ${S.game.round.number} · aufgelöst`}</span><span class="qn">${flagHtml(l.iso, 'qf')}<span>${esc(l.name)}</span></span><span class="qp">${esc(where(l))}</span><span class="qlearn">ⓘ Mehr erfahren</span></span></button>`
       : `<button type="button" class="q" id="btnIntro" aria-label="Karte ${esc(q || l.name)} zeigen">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">Wo ist …</span><span class="qn${q ? ' long' : ''}">${q ? `<span>${esc(q)}<span class="qm">?</span></span>` : `<span>${esc(l.name)}<span class="qm">?</span></span>`}</span></span></button>`;
   }
 
@@ -476,7 +501,7 @@
     let html = '';
     if (S.review) {
       const sel = S.review.sel;
-      html = `<div class="q rq"><span class="qtx"><span class="qk">Rückschau · ${g.history.length} Runden</span><span class="qn">${sel == null ? 'Alle Tipps' : esc(LM[g.history[sel].landmark].name)}</span>${sel == null ? '<span class="qp">Runde antippen für Details</span>' : `<span class="qp">${esc(where(LM[g.history[sel].landmark]))}</span>`}</span></div>
+      html = `<div class="q rq"><span class="qtx"><span class="qk">Rückschau · ${g.history.length} Runden</span><span class="qn">${sel == null ? 'Alle Tipps' : esc(LM[g.history[sel].landmark].name)}</span>${sel == null ? '<span class="qp">Runde antippen für Details</span>' : `<span class="qp">${esc(where(LM[g.history[sel].landmark]))}</span><button type="button" class="qlearn" data-learn="${g.history[sel].landmark}">ⓘ Mehr erfahren</button>`}</span></div>
         <ol class="rounds">${g.history.map((h, i) => {
           const best = h.results.filter((x) => x.place === 1 && !x.none);
           const who = best.length ? `${best.map((x) => esc(player(x.player).name)).join(', ')} · ${kmText(best[0].km)}` : 'kein Tipp';
@@ -947,6 +972,7 @@
     if (S.online) leaveOnline(true);
     const o = { code, me: OL.clientId(), doc: null, room: null, present: {}, conn: true };
     S.online = o;
+    schedulePhotos(2500);
     try {
       const room = await OL.join(code, {
         onDoc: (raw) => { if (S.online === o) onDoc(raw); },
@@ -1047,6 +1073,76 @@
       toast('Einladung kopiert.');
     } catch (e) { /* abgebrochen */ }
   }
+
+  /* ---------- Mehr erfahren: nach dem Auflösen Foto, Rekord (Extremorte) und Einleitung aus Wikipedia ---------- */
+  function openLearn(l) {
+    if (!l) return;
+    $('learnPhoto').innerHTML = l.photo ? `<div class="ic-photo">${photoHtml(l)}</div>` : '';
+    $('learnTitle').textContent = l.name;
+    $('learnWhere').innerHTML = `${flagHtml(l.iso)}<span>${esc(where(l))}</span>`;
+    const f = $('learnFact');
+    f.hidden = !(l.q || l.fact);
+    f.innerHTML = `${l.q ? `<b>🏆 ${esc(cap1(l.q))}</b>` : ''}${l.fact ? `<span>${esc(l.fact)}</span>` : ''}`;
+    $('learnText').textContent = l.info || '';
+    const w = $('learnWiki');
+    w.hidden = !l.wiki;
+    if (l.wiki) w.href = 'https://de.wikipedia.org/wiki/' + encodeURIComponent(l.wiki.replace(/ /g, '_'));
+    openDialog('learn');
+    $('learn').querySelector('.dialog').scrollTop = 0;
+  }
+
+  /* ---------- Fotos offline: die Fotos der gewählten Kategorien im Hintergrund auf dem Gerät speichern ----------
+     Der Service Worker (sw.js) liefert sie dann auch ohne Internet aus. */
+  const PH = { run: false, again: false, have: 0, total: 0, timer: 0, persist: false };
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  function showPhotoStat() {
+    const el = $('photoStat');
+    if (!el) return;
+    el.hidden = !PH.total;
+    el.textContent = PH.have >= PH.total ? `📷 Alle ${PH.total} Fotos sind offline gespeichert.`
+      : navigator.onLine ? `📷 Fotos für offline werden gespeichert … ${PH.have} / ${PH.total}`
+        : `📷 Ohne Internet: ${PH.have} von ${PH.total} Fotos gespeichert – die übrigen fehlen.`;
+  }
+  function schedulePhotos(delay = 1500) {
+    if (PH.timer) return;
+    PH.timer = setTimeout(() => { PH.timer = 0; syncPhotos(); }, delay);
+  }
+  async function syncPhotos() {
+    if (!('caches' in window)) return;
+    if (PH.run) { PH.again = true; return; }
+    PH.run = true;
+    try {
+      if (!PH.persist && navigator.storage && navigator.storage.persist) { PH.persist = true; navigator.storage.persist().catch(() => {}); }
+      const cache = await caches.open('woist-photos');
+      const o = S.game && S.screen === 'game' ? S.game.options : S.draft;
+      const urls = [...new Set(LM.filter((l, i) => l.photo && l.cats.some((c) => o.categories.includes(c)) && inRegions(i, o.regions)).map((l) => l.photo.src))];
+      const todo = [];
+      PH.have = 0; PH.total = urls.length;
+      for (const u of urls) { if (await cache.match(u, { ignoreVary: true })) PH.have++; else todo.push(u); }
+      showPhotoStat();
+      let fails = 0;
+      const work = async () => {
+        while (todo.length && fails < 10 && navigator.onLine && !PH.again) {
+          const u = todo.shift();
+          try {
+            const res = await fetch(u, { mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer' });
+            if (!res.ok) throw new Error(res.status);
+            await cache.put(u, res);
+            PH.have++; fails = 0;
+          } catch (e) { fails++; todo.push(u); await sleep(Math.min(fails, 5) * 2000); } // Wikimedia bremst bei vielen Anfragen: später noch mal
+          showPhotoStat();
+          await sleep(250);
+        }
+      };
+      await Promise.all([work(), work()]);
+      if (todo.length && navigator.onLine) setTimeout(() => schedulePhotos(0), 60000); // der Rest beim nächsten Versuch
+    } catch (e) { /* ohne Cache-Speicher bleibt alles wie vorher */ }
+    PH.run = false;
+    showPhotoStat();
+    if (PH.again) { PH.again = false; schedulePhotos(300); }
+  }
+  window.addEventListener('online', () => schedulePhotos(500));
+  window.addEventListener('offline', showPhotoStat);
 
   /* ---------- Dialoge ---------- */
   let lastFocus = null;
@@ -1174,6 +1270,10 @@
     });
     $('btnEndSetup').addEventListener('click', () => { closeDialog($('end')); backToSetup(); });
     $('btnReview').addEventListener('click', () => openReview(null));
+    document.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-learn]');
+      if (b) openLearn(LM[Number(b.dataset.learn)]);
+    });
     document.querySelectorAll('.overlay').forEach((o) => {
       o.addEventListener('click', (e) => { if (e.target === o || e.target.closest('[data-close]')) closeDialog(o); });
     });
@@ -1216,6 +1316,7 @@
   }
 
   start();
+  schedulePhotos(3000);
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => { /* egal */ }); });
   }
