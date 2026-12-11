@@ -1,5 +1,5 @@
 {
- "_info": "Von Hand gepflegte Einträge für tools/build_landmarks.py. 'items': feste Einträge (Weltwunder). 'line': Punkte einer Linie (z. B. Chinesische Mauer); gemessen wird zum nächsten Abschnitt. 'exclude': Wikidata-IDs, die nicht ins Spiel sollen. 'names': deutsche Namen überschreiben.",
+ "_info": "Von Hand gepflegte Einträge für tools/build_landmarks.py. 'items': feste Einträge (Weltwunder). 'line': Punkte einer Linie (z. B. Chinesische Mauer); gemessen wird zum nächsten Abschnitt. 'exclude': Wikidata-IDs, die nicht ins Spiel sollen. 'names': deutsche Namen überschreiben. 'patch': Felder je Name überschreiben (z. B. fame entscheidet, welcher Name beim Zusammenlegen naher Orte bleibt). 'country_names': Ländernamen vereinheitlichen.",
  "items": [
   {
    "cats": [
@@ -462,7 +462,7 @@
    "country": "Argentinien",
    "lat": -54.8019,
    "lon": -68.303,
-   "q": "die südlichste Stadt der Welt",
+   "q": "gilt als südlichste Stadt der Welt",
    "fame": 70
   },
   {
@@ -555,7 +555,7 @@
    "country": "Island",
    "lat": 64.1466,
    "lon": -21.9426,
-   "q": "die nördlichste Hauptstadt der Welt",
+   "q": "die nördlichste Hauptstadt eines unabhängigen Staates",
    "fame": 70
   },
   {
@@ -568,7 +568,7 @@
    "country": "Neuseeland",
    "lat": -41.2866,
    "lon": 174.7756,
-   "q": "die südlichste Hauptstadt der Welt",
+   "q": "die südlichste Hauptstadt eines unabhängigen Staates",
    "fame": 70
   },
   {
@@ -609,19 +609,6 @@
    "lon": -68.5414,
    "q": "der höchste Vulkan der Erde",
    "fame": 70
-  },
-  {
-   "cats": [
-    "extremorte"
-   ],
-   "name": "Tokio",
-   "dewiki": "Tokio",
-   "iso": "JP",
-   "country": "Japan",
-   "lat": 35.6895,
-   "lon": 139.6917,
-   "q": "die größte Metropolregion der Welt",
-   "fame": 200
   },
   {
    "cats": [
@@ -756,6 +743,223 @@
    "q": "der höchste Berg Afrikas",
    "fame": 150,
    "kind": "Berg"
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Eiffelturm",
+   "dewiki": "Eiffelturm",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 48.8584,
+   "lon": 2.2945,
+   "fame": 250
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Big Ben",
+   "dewiki": "Big Ben",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 51.5007,
+   "lon": -0.1246,
+   "fame": 200
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Sagrada Família",
+   "dewiki": "Sagrada Família",
+   "iso": "ES",
+   "country": "Spanien",
+   "lat": 41.4036,
+   "lon": 2.1744,
+   "fame": 180
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Kölner Dom",
+   "dewiki": "Kölner Dom",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 50.9413,
+   "lon": 6.9583,
+   "fame": 150
+  },
+  {
+   "cats": [
+    "gebaeude",
+    "historisch"
+   ],
+   "name": "Akropolis",
+   "dewiki": "Akropolis (Athen)",
+   "iso": "GR",
+   "country": "Griechenland",
+   "lat": 37.9715,
+   "lon": 23.7257,
+   "fame": 200
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Petersdom",
+   "dewiki": "Petersdom",
+   "iso": "VA",
+   "country": "Vatikanstadt",
+   "lat": 41.9022,
+   "lon": 12.4539,
+   "fame": 180
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Golden Gate Bridge",
+   "dewiki": "Golden Gate Bridge",
+   "iso": "US",
+   "country": "USA",
+   "lat": 37.8199,
+   "lon": -122.4783,
+   "fame": 200
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Moskauer Kreml",
+   "dewiki": "Moskauer Kreml",
+   "iso": "RU",
+   "country": "Russland",
+   "lat": 55.752,
+   "lon": 37.6175,
+   "fame": 180
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Notre-Dame de Paris",
+   "dewiki": "Notre-Dame de Paris",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 48.853,
+   "lon": 2.3499,
+   "fame": 180
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Schiefer Turm von Pisa",
+   "dewiki": "Schiefer Turm von Pisa",
+   "iso": "IT",
+   "country": "Italien",
+   "lat": 43.723,
+   "lon": 10.3966,
+   "fame": 180
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Tower Bridge",
+   "dewiki": "Tower Bridge",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 51.5055,
+   "lon": -0.0754,
+   "fame": 150
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Arc de Triomphe",
+   "dewiki": "Arc de Triomphe de l’Étoile",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 48.8738,
+   "lon": 2.295,
+   "fame": 150
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Mount Rushmore",
+   "dewiki": "Mount Rushmore National Memorial",
+   "iso": "US",
+   "country": "USA",
+   "lat": 43.8791,
+   "lon": -103.4591,
+   "fame": 150
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Brooklyn Bridge",
+   "dewiki": "Brooklyn Bridge",
+   "iso": "US",
+   "country": "USA",
+   "lat": 40.7061,
+   "lon": -73.9969,
+   "fame": 130
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "CN Tower",
+   "dewiki": "CN Tower",
+   "iso": "CA",
+   "country": "Kanada",
+   "lat": 43.6426,
+   "lon": -79.3871,
+   "fame": 130
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Atomium",
+   "dewiki": "Atomium",
+   "iso": "BE",
+   "country": "Belgien",
+   "lat": 50.8949,
+   "lon": 4.3415,
+   "fame": 120
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Space Needle",
+   "dewiki": "Space Needle",
+   "iso": "US",
+   "country": "USA",
+   "lat": 47.6205,
+   "lon": -122.3493,
+   "fame": 120
+  },
+  {
+   "cats": [
+    "gebaeude"
+   ],
+   "name": "Karlsbrücke",
+   "dewiki": "Karlsbrücke",
+   "iso": "CZ",
+   "country": "Tschechien",
+   "lat": 50.0865,
+   "lon": 14.4114,
+   "fame": 120
   }
  ],
  "lines": {
@@ -789,7 +993,8 @@
  "exclude": [],
  "names": {
   "Q373567": "Glacier-Nationalpark (USA)",
-  "Q1161253": "Glacier-Nationalpark (Kanada)"
+  "Q1161253": "Glacier-Nationalpark (Kanada)",
+  "Q1481968": "Große Moschee von Aleppo"
  },
  "exclude_names": [
   "7 World Trade Center",
@@ -799,6 +1004,7 @@
   "Amsterdam-Insel",
   "Apostolischer Palast",
   "Arafat",
+  "Asych-Höhle",
   "Athos",
   "Bajo-Nuevo-Bank",
   "Bastille",
@@ -806,6 +1012,7 @@
   "Berg Tabor",
   "Blombos-Höhle",
   "Campus Martius",
+  "Crypto.com Arena",
   "Crystal Palace",
   "Cueva de las Manos",
   "David",
@@ -815,6 +1022,7 @@
   "Edifício do Banespa",
   "Elephanta-Höhlen",
   "Ellora",
+  "Estádio Governador Magalhães Pinto",
   "Felsenmalereien von Kondoa",
   "Firth of Forth",
   "Firth of Tay",
@@ -824,6 +1032,7 @@
   "Grabmal von Askia",
   "Großer Buddha von Leshan",
   "Gräber der Buganda-Könige in Kasubi",
+  "Hampden Park",
   "Heliopolis",
   "Herculaneum",
   "Hermon",
@@ -833,6 +1042,7 @@
   "Höhle von Altamira",
   "Höhle von Kapowa",
   "Ironbridge-Schlucht",
+  "Ischtar-Tor",
   "Jakobsweg",
   "Jeddah Tower",
   "Jerusalemer Tempel",
@@ -850,7 +1060,6 @@
   "Mogao-Grotten",
   "Moskau City",
   "Mount Erebus",
-  "Mount Rushmore",
   "Museum of Philistine Culture",
   "National Library of Australia",
   "Nationalpark Brimstone Hill Fortress",
@@ -858,6 +1067,7 @@
   "Nevado del Huila",
   "Nike von Samothrake",
   "Okinotorishima",
+  "Optymistychna",
   "Palais des Tuileries",
   "Pankissi-Tal",
   "Parnass",
@@ -886,7 +1096,9 @@
   "Tausend-Buddha-Höhlen von Bäzäklik",
   "Tempel-Institut",
   "Tempelberg",
+  "Trump Tower",
   "Vandzhjach-Gletscher",
+  "Veltins-Arena",
   "Venus von Milo",
   "Villa Romana del Casale",
   "Wikipedia-Denkmal",
@@ -902,6 +1114,100 @@
   "Van Gogh Museum": {
    "iso": "NL",
    "country": "Niederlande"
+  },
+  "Sears-Tower": {
+   "name": "Willis Tower"
+  },
+  "Tate Gallery of Modern Art": {
+   "name": "Tate Modern"
+  },
+  "Shah Mosque": {
+   "name": "Imam-Moschee (Isfahan)",
+   "fame": 60
+  },
+  "Cave of the Crystals": {
+   "name": "Kristallhöhle von Naica"
+  },
+  "Dolina Geiserow": {
+   "name": "Tal der Geysire"
+  },
+  "Zhangjiajie National Forest Park": {
+   "name": "Zhangjiajie"
+  },
+  "Lusail Iconic Stadium": {
+   "name": "Lusail-Stadion"
+  },
+  "Heilige Moschee": {
+   "name": "Heilige Moschee von Mekka"
+  },
+  "Abradsch al-Bait": {
+   "name": "Mekka-Uhrturm"
+  },
+  "Qız Qalası": {
+   "name": "Jungfrauenturm (Baku)"
+  },
+  "Freiheitsturm": {
+   "name": "Azadi-Turm"
+  },
+  "Frauenkirche": {
+   "name": "Frauenkirche Dresden"
+  },
+  "Kulturpalast": {
+   "name": "Kulturpalast Warschau"
+  },
+  "Neuer Sommerpalast": {
+   "name": "Sommerpalast"
+  },
+  "Himeji-jō": {
+   "name": "Burg Himeji"
+  },
+  "Rajarajeswaram-Tempel": {
+   "name": "Brihadishvara-Tempel"
+  },
+  "Mutter-Heimat-Statue": {
+   "name": "Mutter Heimat (Wolgograd)"
+  },
+  "Jiǔzhàigōu": {
+   "name": "Jiuzhaigou"
+  },
+  "Thar-Wüste": {
+   "iso": "IN",
+   "country": "Indien"
+  },
+  "Kysylkum": {
+   "iso": "UZ",
+   "country": "Usbekistan"
+  },
+  "Kalahari": {
+   "iso": "BW",
+   "country": "Botswana",
+   "lat": -23.0,
+   "lon": 23.0
+  },
+  "Große Arabische Wüste": {
+   "iso": "SA",
+   "country": "Saudi-Arabien",
+   "lat": 22.5,
+   "lon": 47.0
+  },
+  "Sahara": {
+   "iso": "",
+   "country": "Nordafrika"
+  },
+  "Kaspisches Meer": {
+   "iso": "",
+   "country": "zwischen Europa und Asien"
+  },
+  "Machpela": {
+   "name": "Patriarchengräber (Hebron)",
+   "iso": "PS",
+   "country": "Palästina"
+  },
+  "Felsendom": {
+   "fame": 110
+  },
+  "Kathedrale von Florenz": {
+   "fame": 80
   }
  },
  "photos": {
@@ -929,7 +1235,21 @@
   "Sahara": "Erg Chebbi in the evening light.jpg",
   "Kaspisches Meer": "On the Caspian Sea coast, Azerbaijan.jpg",
   "Oberer See": "Shores of Lake Superior in early April.jpg",
-  "Bay of Fundy": "Bay of Fundy Low Tide.jpg"
+  "Bay of Fundy": "Bay of Fundy Low Tide.jpg",
+  "KZ Bergen-Belsen": "Bergen-Belsen concentration camp memorial - 03.jpg",
+  "KZ Mauthausen": "Eingangsgebäude mit Haupttor KZ Mauthausen 2014.jpg",
+  "Vernichtungslager Sobibor": "Sobibor holocaust memorial.JPG",
+  "Eriesee": "Lake Erie from Long Point.jpg",
+  "Michigansee": "Sailboat on Lake Michigan (photographed from Leland Public Beach in Michigan on July 5, 2011).jpg",
+  "Ontariosee": "Lake Ontario shoreline at Fort Niagara State Park, Porter, New York - 20210705.jpg",
+  "Balchaschsee": "Караойский заказник, берег Балхаша сверху (1).jpg",
+  "Sierra Nevada de Santa Marta": "Snow-capped peaks of the Sierra Nevada de Santa Marta viewed from Cuchilla de San Lorenzo.jpg",
+  "Vredefort-Krater": "Vredefort Dome in Venterskroon near Parys.jpg",
+  "Große Victoria-Wüste": "Red Earth Desert.jpg",
+  "Uruk": "Uruk ziggurat (1).jpg",
+  "Karakorum": "202408 Erdene Zuu Monastery 06.jpg",
+  "Nationalpark Kahuzi-Biéga": "Kahuzi-Biega National Park (39423247252).jpg",
+  "Big Ben": "Clock Tower - Palace of Westminster, London - May 2007.jpg"
  },
  "allow_in": {
   "historisch": [
@@ -958,82 +1278,98 @@
  },
  "exclude_in": {
   "historisch": [
-   "Kairo",
-   "Damaskus",
-   "Köln",
-   "Xi’an",
-   "Trier",
-   "Konstantinopel",
-   "Maastricht",
-   "Calais",
-   "Tyros",
-   "Sidon",
-   "Ujjain",
-   "Kamakura",
-   "Asyut",
-   "Arlon",
-   "Byzantion",
-   "Antiochia am Orontes",
-   "Región de Aysén",
-   "Alphen am Rhein",
-   "Biskra",
-   "As-Suwaida",
-   "Königsberg",
-   "Salt",
-   "Bleder See",
-   "Höhlen von Postojna",
-   "Manbidsch",
-   "Tebessa",
-   "Nikomedien",
-   "Aruad",
-   "Edessa",
-   "Tūs",
-   "Herkulesbad",
-   "Martyropolis",
-   "Le Gua",
-   "Seagoville",
-   "Poggiomarino",
-   "Platonische Akademie",
-   "Lutetia",
-   "Londinium",
-   "Lugdunum",
-   "Vindobona",
-   "Tarraco",
-   "Pataliputra",
-   "Cambaluc",
    "Aelia Capitolina",
-   "Thermopylen",
-   "Plataiai",
    "Alba Longa",
-   "Tartessos",
-   "Emmaus",
-   "Walhalla",
-   "Zwinger",
-   "Yu Yuan",
-   "Vyšehrad",
-   "Sowjetisches Ehrenmal",
-   "Silo",
-   "Migdal",
-   "Seleucia",
+   "Alphen am Rhein",
+   "Antiochia am Orontes",
    "Apollonia",
-   "Nikopolis",
-   "Salamis",
-   "Elis",
-   "Sichem",
-   "Kolossai",
-   "Khami",
-   "Le Gua",
-   "Mesa-Verde-Nationalpark",
+   "Arlon",
+   "Aruad",
+   "As-Suwaida",
+   "Asyut",
+   "Bethsaida",
+   "Biskra",
+   "Bleder See",
+   "Byzantion",
+   "Calais",
+   "Cambaluc",
+   "Chirokitia",
+   "Damaskus",
+   "Ebla",
+   "Edessa",
    "Edinburgh Castle",
-   "Tower of London",
-   "Tintagel Castle",
-   "Frankfurter Paulskirche",
    "Ehemalige Hauptkirche St. Nikolai",
-   "Velha Goa",
-   "Memphis",
-   "Theben",
+   "Ekbatana",
+   "Elis",
+   "Emmaus",
+   "Frankfurter Paulskirche",
+   "Herkulesbad",
+   "Hierakonpolis",
+   "Höhlen von Postojna",
+   "Kairo",
+   "Kamakura",
+   "Khami",
    "Kiš",
-   "Sais"
+   "Kolossai",
+   "Konstantinopel",
+   "Köln",
+   "Königsberg",
+   "Le Gua",
+   "Londinium",
+   "Lothal",
+   "Lugdunum",
+   "Lutetia",
+   "Maastricht",
+   "Manbidsch",
+   "Mari",
+   "Martyropolis",
+   "Mehrgarh",
+   "Memphis",
+   "Mesa-Verde-Nationalpark",
+   "Migdal",
+   "Napata",
+   "Nikomedien",
+   "Nikopolis",
+   "Nippur",
+   "Nisa",
+   "Pataliputra",
+   "Plataiai",
+   "Platonische Akademie",
+   "Poggiomarino",
+   "Región de Aysén",
+   "Sais",
+   "Salamis",
+   "Salt",
+   "Schahr-e Suchte",
+   "Seagoville",
+   "Seleucia",
+   "Sichem",
+   "Sidon",
+   "Silo",
+   "Sirmium",
+   "Sowjetisches Ehrenmal",
+   "Tanis",
+   "Tarraco",
+   "Tartessos",
+   "Tebessa",
+   "Theben",
+   "Thermopylen",
+   "Tintagel Castle",
+   "Tower of London",
+   "Trier",
+   "Tyros",
+   "Tūs",
+   "Ujjain",
+   "Velha Goa",
+   "Vindobona",
+   "Vyšehrad",
+   "Walhalla",
+   "Xi’an",
+   "Yu Yuan",
+   "Zwinger"
+  ],
+  "naturwunder": [
+   "Mount Rushmore"
   ]
  },
  "extreme": {
@@ -1054,8 +1390,7 @@
   "Titicacasee": "der höchstgelegene schiffbare See der Erde",
   "Mammoth-Cave-Nationalpark": "das längste Höhlensystem der Erde",
   "Amazonas-Regenwald": "der größte Regenwald der Erde",
-  "Oberer See": "der größte Süßwassersee der Erde",
-  "Okavango-Delta": "das größte Binnendelta der Erde",
+  "Oberer See": "der größte Süßwassersee der Erde (nach Fläche)",
   "Aconcagua": "der höchste Berg Amerikas",
   "Denali": "der höchste Berg Nordamerikas",
   "Elbrus": "der höchste Berg Europas",
@@ -1066,5 +1401,9 @@
   "Angkor Wat": "das größte religiöse Bauwerk der Erde",
   "Verbotene Stadt": "der größte Palastkomplex der Welt",
   "Heilige Moschee": "die größte Moschee der Welt"
+ },
+ "country_names": {
+  "Vereinigte Staaten": "USA",
+  "Volksrepublik China": "China"
  }
 }

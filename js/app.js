@@ -28,7 +28,7 @@
   const kmText = (km) => (km === 0 ? 'drin!' : km < 1 ? '< 1 km' : `${num(km)} km`);
   const pal = (i) => COLORS[i] || COLORS[0];
   const pvars = (i) => `--pc:${pal(i).hex};--pt:${pal(i).text}`;
-  const defaultName = (i, cpu) => (cpu ? `CPU ${COLORS[i].name}` : COLORS[i].name);
+  const defaultName = (i) => COLORS[i].name; // Computer erkennt man am Roboter
   const flagHtml = (iso, cls = '') => (/^[A-Z]{2}$/.test(iso) ? `<img class="flag ${cls}" src="flags/${iso.toLowerCase()}.svg" alt="" draggable="false" decoding="async">` : '');
   const CATS = window.WOIST_CATEGORIES;
   const ALL_CATS = CATS.map((c) => c.id);
@@ -82,15 +82,18 @@
     return Object.keys(here).sort()[0] || o.doc.host;
   }
   const amLeader = () => !!(S.online && S.online.doc) && leaderId() === S.online.me;
-  const mineIds = () => S.game.players.filter((p) => !p.cpu && (seatOf(p.id) === S.online.me || (seatOf(p.id) == null && amLeader()))).map((p) => p.id);
+  const seatGone = (id) => { const s = seatOf(id); return s != null && s !== S.online.me && !(S.online.present || {})[s]; };
+  const orphan = (id) => seatOf(id) == null || seatGone(id); // kein Gerät (mehr) für diese Farbe
+  const mineIds = () => S.game.players.filter((p) => !p.cpu && (seatOf(p.id) === S.online.me || (orphan(p.id) && amLeader()))).map((p) => p.id);
   /* Wer auf diesem Gerät gerade tippt (offline: wer am Zug ist, auch ein Computer) */
   function localCur() {
     const g = S.game;
     if (!g || g.round.phase !== 'guessing' || g.winners) return null;
     if (!S.online) return L.currentPlayerId(g);
     if (!S.online.doc) return null;
-    const mine = mineIds();
-    return L.pending(g).find((id) => mine.includes(id)) ?? null;
+    const mine = mineIds(), left = L.pending(g);
+    // erst die eigenen Farben, dann die, für die dieses Gerät nur einspringt
+    return left.find((id) => seatOf(id) === S.online.me) ?? left.find((id) => mine.includes(id)) ?? null;
   }
 
   /* ---------- Karte: Natural-Earth-Projektion (wie tools/build_map.py) und zurück ---------- */
@@ -388,7 +391,7 @@
       return `<button type="button" class="catchip${on ? ' on' : ''}" data-cat="${c.id}" aria-pressed="${on}"><span class="cicon" aria-hidden="true">${c.icon}</span><span class="cname2">${esc(c.name)}<small>${catCount(c.id)}</small></span></button>`;
     }).join('');
     const nPool = LM.filter((l, i) => l.cats.some((c) => d.categories.includes(c)) && inRegions(i, d.regions)).length;
-    $('catCount').textContent = nPool ? `${nPool} Sehenswürdigkeiten` : 'keine – andere Kategorie oder Kontinente wählen';
+    $('catCount').textContent = !nPool ? 'keine – andere Kategorie oder Kontinente wählen' : nPool < 20 ? `nur ${nPool} – Orte wiederholen sich` : `${nPool} Sehenswürdigkeiten`;
     $('btnStart').disabled = !nPool;
     $('btnOnline').disabled = !nPool;
     const allR = d.regions.length === L.REGIONS.length;
@@ -446,13 +449,14 @@
       else if (res && res.out) tag = '<span class="tag out">scheidet aus</span>';
       else if (res && !km) tag = `<span class="gain">${res.points ? '+' + res.points : '±0'}</span>`;
       else if (p.id === cur) tag = `<span class="now">${S.online ? 'du bist dran' : 'ist dran'}</span>`;
-      else if (done) tag = '<span class="tag done">✓ getippt</span>';
-      else if (S.online && r.phase === 'guessing' && r.order.includes(p.id)) tag = '<span class="tag">tippt …</span>';
+      else if (done) tag = r.guesses.find((x) => x.player === p.id).none ? '<span class="tag out">Zeit um</span>' : '<span class="tag done">✓ getippt</span>';
+      else if (S.online && r.phase === 'guessing' && r.order.includes(p.id)) tag = seatGone(p.id) ? '<span class="tag out">nicht verbunden</span>' : '<span class="tag">tippt …</span>';
       // Balken: Anteil am Ziel/Limit; unbegrenzt: im Vergleich zum Spitzenreiter
       const val = km ? p.km : p.score;
       const full = g.options.goal || Math.max(1, ...g.players.map((x) => (km ? x.km : x.score)));
       const score = `<span class="ps">${km ? `${num(p.km)}<small> km</small>` : `${p.score}<small>${g.options.goal ? ' / ' + g.options.goal : ' Pkt.'}</small>`}</span><span class="meter${km ? '' : ' pts'}"><i style="width:${Math.min(100, (val / full) * 100).toFixed(1)}%"></i></span>`;
-      return `<li class="pl${p.id === cur ? ' cur' : ''}${p.out ? ' is-out' : ''}${win ? ' win' : ''}" style="${pvars(p.color)}"><span class="tok" aria-hidden="true">${p.cpu ? ROBOT : pal(p.color).sym}</span><span class="pn">${esc(p.name)}</span><span class="pscore">${score}</span>${tag}</li>`;
+      const over = km && g.options.goal && p.km > g.options.goal;
+      return `<li class="pl${p.id === cur ? ' cur' : ''}${p.out ? ' is-out' : ''}${win ? ' win' : ''}${over ? ' over' : ''}" style="${pvars(p.color)}"><span class="tok" aria-hidden="true">${p.cpu ? ROBOT : pal(p.color).sym}</span><span class="pnt"><span class="pn">${esc(p.name)}</span>${tag}</span><span class="pscore">${score}</span></li>`;
     }).join('');
   }
 
@@ -464,7 +468,7 @@
     const l = lm(), q = qOf(l);
     return revealed
       ? `<div class="q revealed">${photoHtml(l, 'qimg')}<div class="qtx"><div class="qk">${q ? esc(cap1(q)) : `Runde ${S.game.round.number} · aufgelöst`}</div><div class="qn">${flagHtml(l.iso, 'qf')}<span>${esc(l.name)}</span></div><div class="qp">${esc(where(l))}</div></div></div>`
-      : `<button type="button" class="q" id="btnIntro" aria-label="Karte ${esc(q || l.name)} zeigen">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">Wo ist …</span><span class="qn${q ? ' long' : ''}">${q ? `<span>${esc(q)}<span class="qm">?</span></span>` : `<span>${esc(l.name)}</span><span class="qm">?</span>`}</span></span></button>`;
+      : `<button type="button" class="q" id="btnIntro" aria-label="Karte ${esc(q || l.name)} zeigen">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">Wo ist …</span><span class="qn${q ? ' long' : ''}">${q ? `<span>${esc(q)}<span class="qm">?</span></span>` : `<span>${esc(l.name)}<span class="qm">?</span></span>`}</span></span></button>`;
   }
 
   function renderTray() {
@@ -487,16 +491,22 @@
     if (r.phase === 'guessing' && localCur() === null) {
       // online: dieses Gerät hat getippt, die anderen noch nicht
       const wait = L.pending(g);
-      html = `${questionHtml(false)}
-        <div class="turn wait"><span class="tok" aria-hidden="true">⏳</span><div><div class="who-t">Gleich wird aufgelöst</div><div class="hint">${wait.length ? `Es fehlt noch ${esc(names(wait))}.` : 'Einen Moment …'}</div></div></div>
-        <div class="acts"><span class="muted left">${wait.length ? `noch ${wait.length} tippen` : ''}</span></div>`;
+      const seated = S.online && S.online.doc && S.online.doc.seats.includes(S.online.me);
+      const gone = S.online ? wait.filter((id) => seatGone(id)) : [];
+      html = seated || !S.online
+        ? `${questionHtml(false)}
+        <div class="turn wait"><span class="tok" aria-hidden="true">⏳</span><div><div class="who-t">Gleich wird aufgelöst</div><div class="hint">${wait.length ? `Es fehlt noch ${esc(names(wait))}.` : 'Einen Moment …'}${gone.length ? ` ${esc(names(gone))} ${gone.length > 1 ? 'sind' : 'ist'} nicht verbunden – der Gastgeber tippt mit.` : ''}</div></div></div>
+        <div class="acts"><span class="muted left">${wait.length ? `noch ${wait.length} tippen` : ''}</span></div>`
+        : `${questionHtml(false)}
+        <div class="turn wait"><span class="tok" aria-hidden="true">👀</span><div><div class="who-t">Du schaust zu</div><div class="hint">Wähle eine Farbe, um mitzutippen.</div></div></div>
+        <div class="acts"><button type="button" class="btn primary big" id="btnPickSeat">Farbe wählen</button></div>`;
     } else if (r.phase === 'guessing') {
       const id = localCur();
       const p = player(id);
       const cpu = !!p.cpu;
       const left = L.pending(g).length;
       html = `${questionHtml(false)}
-        <div class="turn" style="${pvars(p.color)}" id="turn"><span class="tok" aria-hidden="true">${cpu ? ROBOT : pal(p.color).sym}</span><div><div class="who-t">${esc(p.name)}</div>${!cpu && g.options.time ? '<div class="timer" id="timer"><i></i><b></b></div>' : ''}<div class="hint">${cpu ? 'tippt gerade …' : S.pin ? 'Nadel verschieben: noch mal tippen.' : 'Tippe auf die Karte, wo es liegt.'}</div></div></div>
+        <div class="turn" style="${pvars(p.color)}" id="turn"><span class="tok" aria-hidden="true">${cpu ? ROBOT : pal(p.color).sym}</span><div><div class="who-t">${esc(p.name)}${S.online && seatOf(id) !== S.online.me ? `<small class="for"> – ${seatGone(id) ? 'nicht verbunden' : 'noch kein Gerät'}, du tippst mit</small>` : ''}</div>${!cpu && g.options.time ? '<div class="timer" id="timer"><i></i><b></b></div>' : ''}<div class="hint">${cpu ? 'tippt gerade …' : S.pin ? 'Nadel verschieben: noch mal tippen.' : 'Tippe auf die Karte, wo es liegt.'}</div></div></div>
         <div class="acts">${cpu ? '' : `<button type="button" class="btn primary big${S.pin ? ' ready' : ''}" id="btnGuess" style="${pvars(p.color)}" ${S.pin ? '' : 'disabled'}>Tipp abgeben</button>`}<span class="muted left">${left > 1 ? `noch ${left} tippen` : 'als Letzte(r)'}</span></div>`;
     } else {
       const km = g.options.mode === 'km';
@@ -529,7 +539,7 @@
     stopTimer();
     S.timerFor = null;
     S.handover = false;
-    $('handover').hidden = true;
+    $('handover').hidden = true; $('game').classList.remove('ho');
     S.game = L.newGame(LM, { players, options });
     S.screen = 'game';
     S.pin = null;
@@ -549,12 +559,14 @@
     const p = player(id);
     $('handover').innerHTML = `<div class="ho-card" style="${pvars(p.color)}"><span class="tok" aria-hidden="true">${pal(p.color).sym}</span><b>${esc(p.name)} ist dran</b><span>${S.game.options.time} Sekunden für den Tipp</span><button type="button" class="btn primary big" id="btnGo">Los!</button></div>`;
     $('handover').hidden = false;
+    $('game').classList.add('ho');
     S.handover = true;
   }
   function startTurn() {
     if (!S.handover) return;
     S.handover = false;
     $('handover').hidden = true;
+    $('game').classList.remove('ho');
     lock();
     stopTimer();
     S.timerFor = S.game.round.number + ':' + S.game.round.guesses.length;
@@ -581,8 +593,9 @@
     if (!S.game || S.game.round.phase !== 'guessing') return;
     if (S.online) { const id = localCur(); if (id !== null) { const pin = S.pin; S.pin = null; onlineGuess(id, pin); } return; }
     if (S.pin) { S.lockUntil = 0; confirmGuess(); return; }
+    const who = player(L.currentPlayerId(S.game)).name;
     S.game = L.skipGuess(S.game);
-    say('Zeit abgelaufen.');
+    toast(`Zeit um – ${who} hat keinen Tipp.`);
     advance();
   }
 
@@ -609,7 +622,13 @@
     afterChange();
   }
 
-  const revealPts = () => { const l = lm(); return [project(l.lat, l.lon)].concat(S.game.round.results.filter((r) => !r.none).map((r) => project(r.lat, r.lon))); };
+  /* Ausschnitt beim Auflösen: Ziel und Tipps; liegt jemand ganz weit daneben, während andere nah dran sind,
+     bleibt der Ausschnitt bei den Nahen (die Linie zum fernen Tipp führt aus dem Bild) */
+  const revealPts = () => {
+    const l = lm(), res = S.game.round.results.filter((r) => !r.none);
+    const near = res.some((r) => r.km < 800) ? res.filter((r) => r.km < 3000) : res;
+    return [project(l.lat, l.lon)].concat(near.map((r) => project(r.lat, r.lon)));
+  };
   function revealRound() {
     S.game = L.reveal(S.game, LM);
     save();
@@ -651,9 +670,8 @@
     // Foto der nächsten Runde schon mal laden
     const next = S.game.deck[0] != null && LM[S.game.deck[0]];
     if (next && next.photo) new Image().src = next.photo.src;
-    clearTimeout(S.cpuT);
-    // Zeit pro Tipp ruht, solange das Bild zu sehen ist
-    if (S.timerEnd) { S.timerLeft = Math.max(0, S.timerEnd - performance.now()); clearInterval(S.timerT); S.timerEnd = 0; }
+    // Die Uhr startet erst nach der Karte („Los!“); wer die Karte mitten im Zug noch mal öffnet, dem läuft sie weiter
+    if (!S.timerEnd) clearTimeout(S.cpuT);
   }
   function hideIntro() {
     if (!S.intro) return;
@@ -685,6 +703,7 @@
     }, CPU_MS);
   }
 
+  const outRound = (g, id) => (g.history.find((h) => h.results.some((r) => r.player === id && r.out)) || {}).number || '?';
   function openEnd() {
     const g = S.game;
     S.endShown = true;
@@ -692,7 +711,11 @@
     $('endTitle').textContent = `🏆 ${names(w)} ${w.length > 1 ? 'gewinnen' : 'gewinnt'}!`;
     $('btnEndSetup').textContent = S.online ? 'Raum verlassen' : 'Neues Spiel';
     const km = g.options.mode === 'km';
-    $('final').innerHTML = L.standings(g).map((p, i) => `<li style="${pvars(p.color)}" class="${w.includes(p.id) ? 'win' : ''}"><span class="place">${i + 1}.</span><span class="tok" aria-hidden="true">${p.cpu ? ROBOT : pal(p.color).sym}</span><span class="rn">${esc(p.name)}</span><span class="rkm">${km ? `${num(p.km)} km${p.out && !w.includes(p.id) ? ' · raus' : ''}` : `${p.score} Punkte`}</span></li>`).join('');
+    const st = L.standings(g);
+    const same = (a, b) => (km ? a.out === b.out && a.km === b.km && (!a.out || outRound(g, a.id) === outRound(g, b.id)) : a.score === b.score);
+    const place = [];
+    st.forEach((p, i) => { place[i] = i > 0 && same(st[i - 1], p) ? place[i - 1] : i + 1; });
+    $('final').innerHTML = st.map((p, i) => `<li style="${pvars(p.color)}" class="${w.includes(p.id) ? 'win' : ''}"><span class="place">${place[i]}.</span><span class="tok" aria-hidden="true">${p.cpu ? ROBOT : pal(p.color).sym}</span><span class="rn">${esc(p.name)}</span><span class="rkm">${km ? `${num(p.km)} km${p.out && !w.includes(p.id) ? ` · raus in Runde ${outRound(g, p.id)}` : ''}` : `${p.score} Punkte`}</span></li>`).join('');
     openDialog('end');
   }
 
@@ -705,7 +728,8 @@
     S.review = { sel };
     renderGame();
     const hs = sel == null ? S.game.history : [S.game.history[sel]];
-    animateView(sel == null && hs.length > 1 ? fitHome() : viewFor(reviewPoints(hs)), 700);
+    const v = viewFor(reviewPoints(hs)), home = fitHome();
+    animateView(v.w >= home.w ? home : v, 700);
   }
   function closeReview() {
     S.review = null;
@@ -720,7 +744,7 @@
     clearTimeout(S.cpuT);
     stopTimer();
     S.handover = false;
-    $('handover').hidden = true;
+    $('handover').hidden = true; $('game').classList.remove('ho');
     S.game = null;
     S.pin = null;
     S.screen = 'setup';
@@ -754,7 +778,7 @@
     if (!g.history.every((h) => LM[h.landmark] && Array.isArray(h.results) && h.results.every((x) => x && player0(g, x.player) && (x.none || (typeof x.lat === 'number' && typeof x.lon === 'number'))))) return null;
     g.players.forEach((p, i) => { p.name = String(p.name).trim().slice(0, 14) || defaultName(i, p.cpu); });
     const seats = d.seats.map((x, i) => (typeof x === 'string' && CID.test(x) && !g.players[i].cpu ? x : null));
-    return { v: d.v, seq: d.seq, gid: d.gid.slice(0, 20), host: d.host, game: g, seats };
+    return { v: d.v, seq: d.seq, gid: d.gid.slice(0, 20), host: d.host, game: g, seats, by: typeof d.by === 'string' && CID.test(d.by) ? d.by : null };
   }
   const player0 = (g, id) => Number.isInteger(id) && id >= 0 && id < g.players.length;
 
@@ -762,7 +786,7 @@
   function act(fn) {
     const o = S.online;
     if (!o || !o.room) return Promise.resolve(null);
-    return o.room.act(null, (raw) => { const d = cleanDoc(raw); if (!d) return null; const nd = fn(d); return nd ? { ...nd, v: ONLINE_V } : null; })
+    return o.room.act(null, (raw) => { const d = cleanDoc(raw); if (!d) return null; const nd = fn(d); return nd ? { ...nd, v: ONLINE_V, by: o.me } : null; })
       .catch(() => { if (S.online === o) toast('Das hat nicht geklappt – keine Verbindung?', true); return null; });
   }
 
@@ -770,7 +794,7 @@
     const num = S.game.round.number, gid = S.online.doc.gid;
     // sofort selbst anzeigen (nächste eigene Farbe oder „warten“), der Raum bestätigt gleich
     try { S.game = pin ? L.placeGuess(S.game, pin.lat, pin.lon, id) : L.skipGuess(S.game, id); } catch (e) { return; }
-    if (!pin) say('Zeit abgelaufen.');
+    if (!pin) toast(`Zeit um – ${player(id).name} hat keinen Tipp.`);
     S.timerFor = null;
     renderGame();
     animateView(fitHome(), 350);
@@ -802,7 +826,8 @@
       const num = g.round.number, gid = o.doc.gid;
       S.cpuT = setTimeout(() => { if (S.online === o) onlineCpu(num, gid); }, CPU_MS * 1.5);
     }
-    if (S.intro) return;
+    // Die Uhr startet, wenn die Bildkarte zu ist – spätestens aber nach ein paar Sekunden (sonst hält ein Gerät alle auf)
+    if (S.intro && !S.introGrace) return;
     const id = localCur();
     if (id !== null && g.options.time && !S.timerEnd) {
       const key = `${o.doc.gid}:${g.round.number}:${id}`;
@@ -845,6 +870,10 @@
     if (firstShow || prevDoc.gid !== d.gid || prev.round.number !== g.round.number) {
       // neues Spiel oder neue Runde
       clearTimeout(S.cpuT);
+      clearTimeout(S.graceT);
+      S.introGrace = false;
+      if (g.options.time) S.graceT = setTimeout(() => { if (S.online === o) { S.introGrace = true; afterChange(); } }, 6000);
+      if (!firstShow && d.by && d.by !== o.me && !g.winners) toast(prevDoc.gid !== d.gid ? `${byName(d)} hat ein neues Spiel gestartet.` : `${byName(d)} hat die nächste Runde gestartet.`);
       stopTimer();
       S.timerFor = null;
       S.pin = null;
@@ -876,10 +905,16 @@
       showReveal();
       return;
     }
-    if (!prev.winners && g.winners) { renderGame(); if (!S.endShown) openEnd(); return; }
+    if (!prev.winners && g.winners) { if (d.by && d.by !== o.me && g.ended) toast(`${byName(d)} hat das Spiel beendet.`); renderGame(); if (!S.endShown) openEnd(); return; }
     if (S.pin && S.pinFor !== localCur()) S.pin = null; // Farbe wurde abgegeben oder übernommen
     renderGame();
     afterChange();
+  }
+
+  /* Wer (welches Gerät) zuletzt etwas geändert hat, als Spielername(n) */
+  function byName(d) {
+    const ids = d.seats.map((x, i) => (x === d.by ? i : -1)).filter((i) => i >= 0);
+    return ids.length ? names(ids) : 'Ein Mitspieler';
   }
 
   async function createOnline() {
@@ -942,7 +977,12 @@
   function leaveOnline(silent) {
     const o = S.online;
     if (!o) return;
-    if (o.room) o.room.leave();
+    if (o.room) {
+      // eigene Farben freigeben, damit die anderen weiterspielen können (der Gastgeber tippt sie dann mit)
+      const room = o.room, me = o.me;
+      room.act(null, (raw) => { const d = cleanDoc(raw); if (!d || !d.seats.includes(me)) return null; return { ...d, v: ONLINE_V, seats: d.seats.map((x) => (x === me ? null : x)) }; })
+        .catch(() => null).finally(() => room.leave());
+    }
     S.online = null;
     if (silent) return;
     clearTimeout(S.cpuT);
@@ -963,6 +1003,7 @@
   function renderRoomBtn() {
     const o = S.online, b = $('btnRoom');
     b.hidden = !o;
+    $('btnNew').textContent = o ? 'Verlassen' : 'Neues Spiel';
     if (o) b.innerHTML = `<span class="dot${o.conn ? '' : ' off'}" aria-hidden="true"></span>Raum ${esc(o.code)}`;
   }
   function openRoom() {
@@ -988,9 +1029,10 @@
     }).join('');
   }
   function setSeat(id, mine) {
-    const me = S.online.me;
+    const me = S.online.me, o = S.online;
     act((d) => {
       if (!player0(d.game, id) || d.game.players[id].cpu) return null;
+      if (mine && d.seats[id] && d.seats[id] !== me && (o.present || {})[d.seats[id]]) { setTimeout(() => toast(`${d.game.players[id].name} spielt schon auf einem anderen Gerät.`), 0); return null; }
       const seats = d.seats.slice();
       seats[id] = mine ? me : null;
       return { ...d, seats };
@@ -1105,12 +1147,16 @@
       if (!b) return;
       if (b.id === 'btnGuess') confirmGuess();
       else if (b.id === 'btnIntro') showIntro();
+      else if (b.id === 'btnPickSeat') openRoom();
       else if (b.id === 'btnNext') nextRound();
       else if (b.id === 'btnResult') openEnd();
       else if (b.dataset.rv != null) openReview(Number(b.dataset.rv));
       else if (b.id === 'btnRvAll') openReview(null);
       else if (b.id === 'btnRvDone') closeReview();
-      else if (b.id === 'btnFinish') { if (S.online) onlineFinish(); else { S.game = L.finish(S.game); save(); renderGame(); openEnd(); } }
+      else if (b.id === 'btnFinish') {
+        if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Wirklich beenden?'; b.classList.add('sure'); setTimeout(() => { if (b.isConnected) { b.dataset.sure = ''; b.textContent = 'Spiel beenden'; b.classList.remove('sure'); } }, 3000); return; }
+        if (S.online) onlineFinish(); else { S.game = L.finish(S.game); save(); renderGame(); openEnd(); }
+      }
     });
     $('btnRules').addEventListener('click', () => openDialog('rules'));
     $('btnNew').addEventListener('click', () => {
@@ -1143,6 +1189,7 @@
   function start() {
     const snap = load();
     const invite = new URLSearchParams(location.search).get('raum');
+    if (invite) history.replaceState(null, '', location.pathname); // beim Neuladen nicht noch mal
     S.draft = cleanDraft(snap && snap.draft);
     if (snap && snap.game && L.isValidState(snap.game, LM)) {
       S.game = snap.game;

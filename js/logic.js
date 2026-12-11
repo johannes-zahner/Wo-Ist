@@ -99,7 +99,7 @@
     var iso = l.iso || '';
     if (iso === 'AQ') return null;
     if (iso === 'RU') return l.lon > 60 ? 'as' : 'eu';
-    if (iso === 'TR') return l.lon < 29.2 ? 'eu' : 'as';
+    if (iso === 'TR') return l.lat > 40.5 && l.lon < 29.05 ? 'eu' : 'as'; // nur Ostthrakien liegt in Europa
     var r = ISO_REGION[iso];
     if (!r) return regionByCoords(l.lat, l.lon);
     // Überseegebiete europäischer Länder und der USA nach Lage
@@ -141,6 +141,7 @@
         return pl;
       }),
       deck: shuffle(pool(landmarks, options), rng),
+      first: Math.floor(rng() * n), // wer in Runde 1 anfängt (dann reihum)
       round: null,
       winners: null,
       history: []
@@ -166,7 +167,7 @@
     }
     // Reihenfolge: jede Runde fängt ein anderer an
     var ids = activeIds(state);
-    var shift = (number - 1) % ids.length;
+    var shift = (number - 1 + (state.first || 0)) % ids.length;
     state.round = {
       number: number,
       landmark: state.deck.shift(),
@@ -296,7 +297,7 @@
   /* ---------- Computer ----------
      Der Computer kennt den echten Ort und tippt mit Abweichung in zufälliger Richtung
      (Rayleigh-verteilt). Leicht = wie ein Kind, schwer = Geografie-Fan. */
-  var CPU_KM = { easy: 1400, medium: 550, hard: 180 };
+  var CPU_KM = { easy: 900, medium: 450, hard: 180 };
 
   function cpuGuess(state, landmarks, rng, id) {
     rng = rng || Math.random;
@@ -305,7 +306,7 @@
     var level = state.players[id].cpu || 'medium';
     var lm = landmarks[state.round.landmark];
     // weniger bekannte Orte (wenige Wikipedia-Sprachversionen) kennt auch der Computer schlechter
-    var sigma = CPU_KM[level] * (lm.fame >= 100 ? 1 : lm.fame >= 50 ? 1.3 : 1.7);
+    var sigma = CPU_KM[level] * (lm.fame >= 100 ? 1 : lm.fame >= 50 ? 1.6 : 2.4);
     if (rng() < (level === 'easy' ? 0.15 : 0.05)) sigma *= 3; // ab und zu ein grober Fehler
     var km = sigma * Math.sqrt(-2 * Math.log(Math.max(1e-9, rng())));
     var p = destination(lm, Math.min(km, 15000), rng() * 360);

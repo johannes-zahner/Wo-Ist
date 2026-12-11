@@ -22,7 +22,7 @@ CATEGORIES = [
     {'id': 'historisch', 'name': 'Historische Orte', 'icon': '🏺'},
     {'id': 'extremorte', 'name': 'Extremorte', 'icon': '🌡️'},
 ]
-COUNT = {'nationalparks': 150, 'gebaeude': 200, 'historisch': 150}
+COUNT = {'nationalparks': 150, 'gebaeude': 200, 'historisch': 130}
 # Höchstzahl je Wikidata-Klasse bei den Gebäuden, damit nicht WM-Stadien und Museen die Liste füllen
 CLS_CAP = {'gebaeude': {'Q483110': 12, 'Q33506': 8, 'Q207694': 8}, 'historisch': {'Q5003624': 14}}
 # Naturwunder: so viele je Art (Summe ~150)
@@ -31,6 +31,43 @@ NATURE_QUOTA = {'Berg': 30, 'Vulkan': 18, 'Wasserfall': 22, 'See': 18, 'Schlucht
                 'Wüste': 14, 'Riff': 2, 'Fjord': 6, 'Felsen': 2}
 # Bei diesen Arten zählt der nächste Rand (Fläche als Kreis angenähert)
 AREA_KINDS = {'See', 'Wüste', 'Insel', 'Gletscher', 'Riff', 'Fjord'}
+# Höchstens so viele Gebäude bzw. historische Orte im Umkreis (sonst stehen 12 Einträge in New York)
+CITY_KM, CITY_MAX = 15, 4
+# Diese Wörter machen zwei Namen noch nicht zum selben Ort
+STOP = {'nationalpark', 'national', 'mount', 'monte', 'kathedrale', 'cathedral', 'basilika', 'kirche', 'moschee', 'tempel',
+        'palast', 'schloss', 'museum', 'stadion', 'tower', 'brücke', 'bridge', 'insel', 'island', 'große', 'großer', 'großes',
+        'grand', 'sankt', 'saint', 'notre', 'heilige', 'heiliger', 'gedenkstätte', 'memorial', 'ruinen', 'pyramide', 'festung',
+        'platz', 'garten', 'gärten', 'state', 'statue', 'world', 'trade', 'center', 'westlicher', 'östlicher', 'kanada'}
+
+
+def km(a, b, c, d):
+    p1, p2, dl = math.radians(a), math.radians(c), math.radians(d - b)
+    h = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 12742 * math.asin(min(1, math.sqrt(h)))
+
+
+def words(name):
+    return {w for w in re.findall(r'[^\W\d_]+', name.lower()) if len(w) >= 5 and w not in STOP}
+
+
+def dedup(picked):
+    """Dasselbe Ziel unter zwei Namen (Gizeh/Cheops-Pyramide/Sphinx, Teide/Nationalpark Teide) zusammenlegen."""
+    order = sorted(picked, key=lambda k: (bool(picked[k].get('q')), k.startswith('de:'), picked[k]['fame']), reverse=True)
+    kept = []
+    for k in order:
+        e = picked[k]
+        if e.get('q') or e.get('line'):
+            continue
+        for f in kept:
+            d = km(e['lat'], e['lon'], f['lat'], f['lon'])
+            if d < 0.8 or (words(e['name']) & words(f['name']) and (d < 5 or d < max(e['r'], f['r']))):
+                f['cats'] += [c for c in e['cats'] if c not in f['cats']]
+                f['r'], f['fame'] = max(f['r'], e['r']), max(f['fame'], e['fame'])
+                print('  zusammengelegt:', e['name'], '→', f['name'], '(%.1f km)' % d)
+                del picked[k]
+                break
+        else:
+            kept.append(e)
 
 
 def fetch(url):
@@ -113,6 +150,16 @@ def main():
     exclude, names = set(man.get('exclude', [])), man.get('names', {})
     exclude_names = set(man.get('exclude_names', []))
     picked = {}  # Schlüssel: Wikidata-ID oder deutscher Artikel
+    manual_wiki = {m['dewiki'] for m in man['items']}
+    seeds = [m for m in man['items'] if not m.get('r')]
+
+    def crowded(r, cat):
+        if cat not in ('gebaeude', 'historisch'):
+            return False
+        n = sum(1 for m in seeds if cat in m['cats'] and m['dewiki'] != r.get('dewiki') and km(r['lat'], r['lon'], m['lat'], m['lon']) < CITY_KM)
+        n += sum(1 for e in picked.values() if cat in e['cats'] and not e['r'] and e.get('dewiki') not in manual_wiki
+                 and km(r['lat'], r['lon'], e['lat'], e['lon']) < CITY_KM)
+        return n >= CITY_MAX
 
     def add(r, cat, kind=None):
         names_ = {r.get('label'), r.get('dewiki')}
@@ -142,6 +189,8 @@ def main():
             c = r.get('cls')
             cap = CLS_CAP.get(cat, {})
             if c in cap and per.get(c, 0) >= cap[c]:
+                continue
+            if crowded(r, cat):
                 continue
             if add(r, cat):
                 n += 1
@@ -180,6 +229,11 @@ def main():
             e['file'] = man['photos'][e['name']]
         if e['name'] in man.get('lines', {}):
             e['line'], e['r'] = man['lines'][e['name']], 0
+
+    cn = man.get('country_names', {})
+    for e in picked.values():
+        e['country'] = cn.get(e.get('country'), e.get('country'))
+    dedup(picked)
 
     info = photo_info([e['file'] for e in picked.values() if e.get('file')])
     out = []

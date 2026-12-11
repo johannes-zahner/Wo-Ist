@@ -39,7 +39,7 @@
     return loading;
   }
 
-  function normCode(s) { return String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 4); }
+  function normCode(s) { return String(s || '').toUpperCase().split('').filter(function (c) { return CODE_CHARS.indexOf(c) >= 0; }).join('').slice(0, 4); }
   var validCode = function (c) { return new RegExp('^[' + CODE_CHARS + ']{4}$').test(c); };
 
   function randomCode() {
