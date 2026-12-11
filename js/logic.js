@@ -247,6 +247,8 @@
     state.round.phase = 'revealed';
     state.history.push({ number: state.round.number, landmark: state.round.landmark, results: clone(results) });
     state.winners = winnersOf(state, results);
+    // Kein Ziel erreicht, aber alle Sehenswürdigkeiten gespielt: Das Spiel endet (nichts wiederholt sich)
+    if (!state.winners && !state.deck.length) { endNow(state); state.exhausted = true; }
     return state;
   }
 
@@ -272,13 +274,16 @@
   function finish(prev) {
     if (prev.winners) return prev;
     var state = clone(prev);
+    endNow(state);
+    return state;
+  }
+  function endNow(state) {
     var best = standings(state)[0];
     var same = state.players.filter(function (p) {
       return state.options.mode === 'points' ? p.score === best.score : !p.out && p.km === best.km;
     });
     state.winners = same.map(function (p) { return p.id; });
     state.ended = true;
-    return state;
   }
 
   /* Tabelle: Punkte absteigend bzw. noch im Spiel und wenig Kilometer zuerst */

@@ -105,6 +105,7 @@
       <li><b>Reihum</b> tippt jeder auf der Weltkarte, wo sie liegt. Mit zwei Fingern zoomen, mit einem Finger schieben. Die Stecknadel lässt sich verschieben, bis man auf <b>Tipp abgeben</b> drückt. Danach ist sie für die anderen unsichtbar.</li>
       <li>Haben alle getippt, wird <b>aufgedeckt</b>: Wer am nächsten dran ist, gewinnt die Runde.</li>
       <li><b>Wertung Punkte:</b> Platz 1 bekommt 3 Punkte, Platz 2 bekommt 2, Platz 3 bekommt 1. Wer zuerst das Ziel (10, 30 oder 50 Punkte) erreicht, gewinnt. Schaffen es mehrere in derselben Runde, gewinnt, wer mehr Punkte hat.</li>
+      <li><b>Spielende:</b> Das Spiel endet, sobald das Ziel erreicht ist – oder wenn alle Sehenswürdigkeiten der gewählten Kategorien gespielt sind. Keine kommt zweimal dran. Dann gewinnt, wer vorne liegt.</li>
       <li><b>Unbegrenzt:</b> Es gibt kein Ziel und kein Limit. Ihr spielt, so lange ihr wollt; mit <b>Spiel beenden</b> gewinnt, wer vorne liegt (meiste Punkte bzw. wenigste Kilometer).</li>
       <li><b>Wertung Kilometer:</b> Die Kilometer daneben werden zusammengezählt, pro Runde höchstens 2000 km. Wer über dem Limit (2000, 5000 oder 15000 km) liegt, scheidet aus. Wer als Letzter übrig bleibt, gewinnt.</li>
       <li><b>Online:</b> Jeder tippt gleichzeitig auf seinem eigenen Gerät. Aufgedeckt wird, sobald alle getippt haben.</li>
@@ -134,6 +135,7 @@
 <div class="overlay" id="end" hidden>
   <div class="dialog end" role="dialog" aria-modal="true" aria-labelledby="endTitle">
     <h2 id="endTitle"></h2>
+    <p class="muted" id="endNote" hidden></p>
     <ol class="final" id="final"></ol>
     <div class="dialog-actions">
       <button type="button" class="btn" id="btnReview">Alle Tipps ansehen</button>

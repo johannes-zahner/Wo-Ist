@@ -415,7 +415,7 @@
       return `<button type="button" class="catchip${on ? ' on' : ''}" data-cat="${c.id}" aria-pressed="${on}"><span class="cicon" aria-hidden="true">${c.icon}</span><span class="cname2">${esc(c.name)}<small>${catCount(c.id)}</small></span></button>`;
     }).join('');
     const nPool = LM.filter((l, i) => l.cats.some((c) => d.categories.includes(c)) && inRegions(i, d.regions)).length;
-    $('catCount').textContent = !nPool ? 'keine – andere Kategorie oder Kontinente wählen' : nPool < 20 ? `nur ${nPool} – Orte wiederholen sich` : `${nPool} Sehenswürdigkeiten`;
+    $('catCount').textContent = !nPool ? 'keine – andere Kategorie oder Kontinente wählen' : nPool < 20 ? `nur ${nPool} – das Spiel endet spätestens nach ${nPool} Runden` : `${nPool} Sehenswürdigkeiten`;
     $('btnStart').disabled = !nPool;
     $('btnOnline').disabled = !nPool;
     schedulePhotos();
@@ -734,6 +734,8 @@
     S.endShown = true;
     const w = g.winners;
     $('endTitle').textContent = `🏆 ${names(w)} ${w.length > 1 ? 'gewinnen' : 'gewinnt'}!`;
+    $('endNote').hidden = !g.exhausted;
+    $('endNote').textContent = `Alle ${g.history.length} Sehenswürdigkeiten sind gespielt – das Spiel ist zu Ende.`;
     $('btnEndSetup').textContent = S.online ? 'Raum verlassen' : 'Neues Spiel';
     const km = g.options.mode === 'km';
     const st = L.standings(g);
@@ -930,7 +932,7 @@
       showReveal();
       return;
     }
-    if (!prev.winners && g.winners) { if (d.by && d.by !== o.me && g.ended) toast(`${byName(d)} hat das Spiel beendet.`); renderGame(); if (!S.endShown) openEnd(); return; }
+    if (!prev.winners && g.winners) { if (d.by && d.by !== o.me && g.ended && !g.exhausted) toast(`${byName(d)} hat das Spiel beendet.`); renderGame(); if (!S.endShown) openEnd(); return; }
     if (S.pin && S.pinFor !== localCur()) S.pin = null; // Farbe wurde abgegeben oder übernommen
     renderGame();
     afterChange();

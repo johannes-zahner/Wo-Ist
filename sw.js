@@ -1,7 +1,7 @@
 /* Wo ist …? – Service Worker (bei Änderungen VERSION hochzählen).
    Speichert beim ersten Öffnen mit Internet das ganze Spiel samt Flaggen, damit es offline läuft
    (auch als App auf dem Home-Bildschirm). */
-const VERSION = '11';
+const VERSION = '12';
 const CACHE = 'woist-' + VERSION;
 const FONTS = 'woist-fonts';
 const PHOTOS = 'woist-photos'; // Fotos von Wikimedia: die Seite lädt die der gewählten Kategorien vorab (js/app.js), alle anderen beim ersten Anzeigen
