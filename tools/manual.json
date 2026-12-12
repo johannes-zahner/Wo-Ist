@@ -328,7 +328,8 @@
   },
   {
    "cats": [
-    "naturwunder"
+    "naturwunder",
+    "lebewesen"
    ],
    "name": "Galápagos-Inseln",
    "dewiki": "Galapagosinseln",
@@ -336,7 +337,8 @@
    "country": "Ecuador",
    "lat": -0.6,
    "lon": -90.5,
-   "r": 100
+   "r": 170,
+   "q": "die Inselgruppe, auf der Charles Darwin Beobachtungen für seine Evolutionstheorie sammelte"
   },
   {
    "cats": [
@@ -423,7 +425,7 @@
    "country": "Russland (Jakutien)",
    "lat": 63.4641,
    "lon": 142.7737,
-   "q": "der kälteste bewohnte Ort der Erde",
+   "q": "die kälteste dauerhaft bewohnte Siedlung der Erde",
    "fame": 70
   },
   {
@@ -449,7 +451,7 @@
    "country": "Norwegen (Spitzbergen)",
    "lat": 78.2232,
    "lon": 15.6267,
-   "q": "die nördlichste Stadt der Welt",
+   "q": "die Stadt, die als nördlichste der Welt gilt",
    "fame": 70
   },
   {
@@ -462,7 +464,7 @@
    "country": "Argentinien",
    "lat": -54.8019,
    "lon": -68.303,
-   "q": "gilt als südlichste Stadt der Welt",
+   "q": "die Stadt, die als südlichste der Welt gilt",
    "fame": 70
   },
   {
@@ -515,7 +517,7 @@
    "country": "China (Xinjiang)",
    "lat": 46.2833,
    "lon": 86.6667,
-   "q": "der meerfernste Punkt an Land",
+   "q": "der meerfernste Punkt an Land (Eurasien)",
    "fame": 70
   },
   {
@@ -581,7 +583,7 @@
    "country": "Peru",
    "lat": -14.6308,
    "lon": -69.4456,
-   "q": "die höchstgelegene Stadt der Welt",
+   "q": "die Stadt, die als höchstgelegene Stadt der Welt gilt",
    "fame": 70
   },
   {
@@ -699,7 +701,7 @@
    "country": "USA (Kalifornien)",
    "lat": 36.5819,
    "lon": -118.7511,
-   "q": "der größte Baum der Erde",
+   "q": "der Baum mit dem größten Stammvolumen der Erde",
    "fame": 70
   },
   {
@@ -712,7 +714,7 @@
    "country": "Russland",
    "lat": 69.3964,
    "lon": 30.6086,
-   "q": "das tiefste Bohrloch der Erde",
+   "q": "das tiefste senkrecht gebohrte Loch der Erde",
    "fame": 70
   },
   {
@@ -723,11 +725,11 @@
    "dewiki": "Bay of Fundy",
    "iso": "CA",
    "country": "Kanada",
-   "lat": 45.3,
-   "lon": -64.3,
+   "lat": 45.1,
+   "lon": -65.8,
    "q": "die Bucht mit dem höchsten Tidenhub der Erde",
    "fame": 70,
-   "r": 30
+   "r": 90
   },
   {
    "cats": [
@@ -960,6 +962,741 @@
    "lat": 50.0865,
    "lon": 14.4114,
    "fame": 120
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Tschernobyl",
+   "dewiki": "Kernkraftwerk Tschernobyl",
+   "iso": "UA",
+   "country": "Ukraine",
+   "lat": 51.3894,
+   "lon": 30.0994,
+   "q": "der Ort der Reaktorkatastrophe vom 26. April 1986"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Fukushima Daiichi",
+   "dewiki": "Kernkraftwerk Fukushima Daiichi",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 37.4211,
+   "lon": 141.0328,
+   "q": "der Ort der Atomkatastrophe von 2011, ausgelöst durch ein Erdbeben und einen Tsunami"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Hiroshima",
+   "dewiki": "Hiroshima",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 34.3955,
+   "lon": 132.4536,
+   "q": "die Stadt, auf die 1945 zum ersten Mal im Krieg eine Atombombe fiel"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Nagasaki",
+   "dewiki": "Nagasaki",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 32.7742,
+   "lon": 129.8638,
+   "q": "die Stadt, auf die 1945 die zweite Atombombe fiel"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Bikini-Atoll",
+   "dewiki": "Bikini-Atoll",
+   "iso": "MH",
+   "country": "Marshallinseln",
+   "lat": 11.5833,
+   "lon": 165.3833,
+   "q": "das Atoll im Pazifik, auf dem die USA nach dem Zweiten Weltkrieg Atombomben testeten",
+   "reg": "oz"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Trinity Site",
+   "dewiki": "Trinity-Test",
+   "iso": "US",
+   "country": "USA",
+   "lat": 33.6773,
+   "lon": -106.4754,
+   "q": "der Ort der ersten Atombombenzündung der Geschichte (16. Juli 1945)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Titanic-Wrackstelle",
+   "dewiki": "Titanic (Schiff)",
+   "iso": "",
+   "country": "Nordatlantik",
+   "lat": 41.7325,
+   "lon": -49.9469,
+   "q": "die Stelle im Nordatlantik, an der das Wrack der „Titanic“ liegt",
+   "reg": "na"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Pompeji",
+   "dewiki": "Pompeji",
+   "iso": "IT",
+   "country": "Italien",
+   "lat": 40.7509,
+   "lon": 14.4869,
+   "q": "die römische Stadt, die 79 n. Chr. beim Ausbruch des Vesuvs unter Asche begraben wurde"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Roswell",
+   "dewiki": "Roswell (New Mexico)",
+   "iso": "US",
+   "country": "USA",
+   "lat": 33.3943,
+   "lon": -104.523,
+   "q": "die Stadt in New Mexico, um die sich seit 1947 die Legende vom abgestürzten UFO rankt"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Waterloo",
+   "dewiki": "Schlacht bei Waterloo",
+   "iso": "BE",
+   "country": "Belgien",
+   "lat": 50.6805,
+   "lon": 4.4118,
+   "q": "der Ort der Schlacht von 1815, die Napoleons Herrschaft endgültig beendete"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Verdun",
+   "dewiki": "Schlacht um Verdun",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 49.1597,
+   "lon": 5.388,
+   "q": "die Stadt der längsten Schlacht des Ersten Weltkriegs (1916)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Gettysburg",
+   "dewiki": "Schlacht von Gettysburg",
+   "iso": "US",
+   "country": "USA",
+   "lat": 39.8309,
+   "lon": -77.2311,
+   "q": "der Ort der Schlacht von 1863, die zum Wendepunkt des Amerikanischen Bürgerkriegs wurde"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Stalingrad",
+   "dewiki": "Schlacht von Stalingrad",
+   "iso": "RU",
+   "country": "Russland",
+   "lat": 48.708,
+   "lon": 44.5133,
+   "q": "die Stadt, in der 1942/43 die Wende im Zweiten Weltkrieg an der Ostfront fiel"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Omaha Beach",
+   "dewiki": "Omaha Beach",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 49.3697,
+   "lon": -0.8731,
+   "q": "der Strand in der Normandie, an dem US-Truppen am D-Day 1944 die schwersten Verluste erlitten"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Schlacht bei Hastings",
+   "dewiki": "Schlacht bei Hastings",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 50.9145,
+   "lon": 0.4873,
+   "q": "der Ort, an dem 1066 Wilhelm der Eroberer die englische Krone gewann"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Thermopylen",
+   "dewiki": "Thermopylen",
+   "iso": "GR",
+   "country": "Griechenland",
+   "lat": 38.7967,
+   "lon": 22.5367,
+   "q": "der Engpass, an dem 480 v. Chr. 300 Spartaner ein riesiges Perserheer aufhielten"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Berliner Mauer",
+   "dewiki": "Berliner Mauer",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 52.5351,
+   "lon": 13.3902,
+   "q": "die Mauer, die von 1961 bis 1989 eine Stadt teilte"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Kitty Hawk",
+   "dewiki": "Wright Brothers National Memorial",
+   "iso": "US",
+   "country": "USA",
+   "lat": 36.0147,
+   "lon": -75.6678,
+   "q": "der Ort, an dem die Brüder Wright 1903 den ersten gesteuerten Motorflug schafften"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Dealey Plaza",
+   "dewiki": "Dealey Plaza",
+   "iso": "US",
+   "country": "USA",
+   "lat": 32.7787,
+   "lon": -96.8083,
+   "q": "der Platz in Dallas, an dem 1963 Präsident Kennedy erschossen wurde"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Ground Zero",
+   "dewiki": "World Trade Center",
+   "iso": "US",
+   "country": "USA",
+   "lat": 40.7115,
+   "lon": -74.0134,
+   "q": "der Ort in New York, an dem am 11. September 2001 die Zwillingstürme des World Trade Center einstürzten"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Lutherstadt Wittenberg",
+   "dewiki": "Lutherstadt Wittenberg",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 51.8667,
+   "lon": 12.65,
+   "q": "die Stadt, in der Martin Luther 1517 der Überlieferung nach seine 95 Thesen anschlug"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Sarajevo",
+   "dewiki": "Sarajevo",
+   "iso": "BA",
+   "country": "Bosnien und Herzegowina",
+   "lat": 43.8576,
+   "lon": 18.4296,
+   "q": "die Stadt, in der 1914 die Schüsse fielen, die den Ersten Weltkrieg auslösten"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Nürnberg",
+   "dewiki": "Nürnberger Prozesse",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 49.4521,
+   "lon": 11.0767,
+   "q": "die Stadt der Prozesse gegen die Hauptkriegsverbrecher der Nationalsozialisten (1945/46)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Pearl Harbor",
+   "dewiki": "Angriff auf Pearl Harbor",
+   "iso": "US",
+   "country": "USA",
+   "lat": 21.3649,
+   "lon": -157.95,
+   "q": "der Hafen auf Hawaii, dessen Angriff 1941 die USA in den Zweiten Weltkrieg führte",
+   "reg": "oz"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Jebel Irhoud",
+   "dewiki": "Djebel Irhoud",
+   "iso": "MA",
+   "country": "Marokko",
+   "lat": 31.8548,
+   "lon": -8.8728,
+   "q": "der Fundort der ältesten bekannten Fossilien, die dem Homo sapiens zugeordnet werden (rund 300.000 Jahre alt)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Hadar (Lucy)",
+   "dewiki": "Australopithecus afarensis",
+   "iso": "ET",
+   "country": "Äthiopien",
+   "lat": 11.1333,
+   "lon": 40.5833,
+   "q": "der Fundort von „Lucy“, einem 3,2 Millionen Jahre alten Vorfahren des Menschen"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Toros-Menalla (Toumaï)",
+   "dewiki": "Sahelanthropus",
+   "iso": "TD",
+   "country": "Tschad",
+   "lat": 16.2,
+   "lon": 17.5,
+   "q": "der Fundort des vielleicht ältesten Vorfahren des Menschen: Toumaï (rund 7 Millionen Jahre)",
+   "r": 80
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Neandertal",
+   "dewiki": "Neandertal",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 51.2253,
+   "lon": 6.9514,
+   "q": "das Tal bei Düsseldorf, in dem 1856 die ersten als solche erkannten Knochen eines Neandertalers gefunden wurden"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Hell-Creek-Formation (Purgatorius)",
+   "dewiki": "Purgatorius",
+   "iso": "US",
+   "country": "USA",
+   "lat": 47.5,
+   "lon": -107.0,
+   "q": "die Gegend in Montana, in der Purgatorius, der wohl älteste bekannte Verwandte der Primaten (rund 65 Mio. Jahre), gefunden wurde",
+   "r": 60
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Göbekli Tepe",
+   "dewiki": "Göbekli Tepe",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 37.2231,
+   "lon": 38.9225,
+   "q": "die wohl älteste bekannte Tempelanlage der Welt (rund 11.000 Jahre alt)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Stufenpyramide von Sakkara",
+   "dewiki": "Djoser-Pyramide",
+   "iso": "EG",
+   "country": "Ägypten",
+   "lat": 29.8713,
+   "lon": 31.2164,
+   "q": "die älteste Pyramide Ägyptens und das erste große Steinbauwerk des Landes (um 2650 v. Chr.)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Uruk",
+   "dewiki": "Uruk",
+   "iso": "IQ",
+   "country": "Irak",
+   "lat": 31.3259,
+   "lon": 45.6374,
+   "q": "die Stadt, aus der die ältesten bekannten Schrifttafeln stammen (um 3300 v. Chr.)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Rosette (Raschid)",
+   "dewiki": "Rosette (Ägypten)",
+   "iso": "EG",
+   "country": "Ägypten",
+   "lat": 31.4044,
+   "lon": 30.4167,
+   "q": "die Stadt, in der 1799 der Stein gefunden wurde, mit dem man die Hieroglyphen entziffern konnte"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Qumran",
+   "dewiki": "Qumran",
+   "iso": "PS",
+   "country": "Palästina",
+   "lat": 31.7415,
+   "lon": 35.459,
+   "q": "der Fundort der Schriftrollen vom Toten Meer, der ältesten erhaltenen Bibelhandschriften"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Sardes",
+   "dewiki": "Sardes",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 38.4881,
+   "lon": 28.0403,
+   "q": "die Hauptstadt des Lyderreichs, in deren Reich um 600 v. Chr. die ersten Münzen der Welt geprägt wurden"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Chengdu",
+   "dewiki": "Chengdu",
+   "iso": "CN",
+   "country": "China",
+   "lat": 30.6586,
+   "lon": 104.0647,
+   "q": "die Stadt, in der um das Jahr 1000 das erste Papiergeld der Welt in Umlauf kam"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Siena",
+   "dewiki": "Siena",
+   "iso": "IT",
+   "country": "Italien",
+   "lat": 43.3188,
+   "lon": 11.3308,
+   "q": "die Stadt der Bank, die als älteste noch bestehende Bank der Welt gilt (gegründet 1472)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Amsterdam",
+   "dewiki": "Amsterdam",
+   "iso": "NL",
+   "country": "Niederlande",
+   "lat": 52.3676,
+   "lon": 4.9041,
+   "q": "die Stadt der ersten Aktienbörse der Welt, an der man frei Aktien kaufen und verkaufen konnte (1602)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Mainz",
+   "dewiki": "Mainz",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 49.9929,
+   "lon": 8.2473,
+   "q": "die Stadt, in der Johannes Gutenberg um 1450 in Europa den Buchdruck mit beweglichen Buchstaben erfand"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Bologna",
+   "dewiki": "Bologna",
+   "iso": "IT",
+   "country": "Italien",
+   "lat": 44.4949,
+   "lon": 11.3426,
+   "q": "die Stadt der ältesten Universität Europas (gegründet 1088)"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Chauvet-Höhle",
+   "dewiki": "Chauvet-Höhle",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 44.3878,
+   "lon": 4.4153,
+   "q": "die Höhle in Frankreich mit mehr als 30.000 Jahre alten Wandmalereien"
+  },
+  {
+   "cats": [
+    "geschichte"
+   ],
+   "name": "Olympia",
+   "dewiki": "Olympia (Griechenland)",
+   "iso": "GR",
+   "country": "Griechenland",
+   "lat": 37.6385,
+   "lon": 21.63,
+   "q": "die Stätte in Griechenland, an der ab 776 v. Chr. die ersten Olympischen Spiele stattfanden"
+  },
+  {
+   "cats": [
+    "superstaedte"
+   ],
+   "name": "Tokio",
+   "dewiki": "Tokio",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 35.6895,
+   "lon": 139.6917,
+   "q": "die lange Zeit größte Metropolregion der Welt"
+  },
+  {
+   "cats": [
+    "superstaedte"
+   ],
+   "name": "Manila",
+   "dewiki": "Manila",
+   "iso": "PH",
+   "country": "Philippinen",
+   "lat": 14.5995,
+   "lon": 120.9842,
+   "q": "die am dichtesten besiedelte Großstadt der Welt (Kernstadt)"
+  },
+  {
+   "cats": [
+    "superstaedte"
+   ],
+   "name": "Damaskus",
+   "dewiki": "Damaskus",
+   "iso": "SY",
+   "country": "Syrien",
+   "lat": 33.5138,
+   "lon": 36.3065,
+   "q": "die Hauptstadt, die als älteste durchgehend bewohnte Hauptstadt der Welt gilt"
+  },
+  {
+   "cats": [
+    "superstaedte"
+   ],
+   "name": "Plowdiw",
+   "dewiki": "Plowdiw",
+   "iso": "BG",
+   "country": "Bulgarien",
+   "lat": 42.15,
+   "lon": 24.75,
+   "q": "die Stadt, die als eine der ältesten durchgehend bewohnten Städte Europas gilt"
+  },
+  {
+   "cats": [
+    "superstaedte"
+   ],
+   "name": "Istanbul",
+   "dewiki": "Istanbul",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 41.0082,
+   "lon": 28.9784,
+   "q": "die größte Stadt, die auf zwei Kontinenten liegt"
+  },
+  {
+   "cats": [
+    "superstaedte"
+   ],
+   "name": "Ulaanbaatar",
+   "dewiki": "Ulaanbaatar",
+   "iso": "MN",
+   "country": "Mongolei",
+   "lat": 47.8864,
+   "lon": 106.9057,
+   "q": "die kälteste Hauptstadt der Welt"
+  },
+  {
+   "cats": [
+    "superstaedte"
+   ],
+   "name": "Brasília",
+   "dewiki": "Brasília",
+   "iso": "BR",
+   "country": "Brasilien",
+   "lat": -15.7939,
+   "lon": -47.8828,
+   "q": "die Hauptstadt, die 1956 bis 1960 in nur gut drei Jahren auf dem Reißbrett aus dem Nichts gebaut wurde"
+  },
+  {
+   "cats": [
+    "superstaedte"
+   ],
+   "name": "Kiruna",
+   "dewiki": "Kiruna",
+   "iso": "SE",
+   "country": "Schweden",
+   "lat": 67.8558,
+   "lon": 20.2253,
+   "q": "die Stadt, die wegen eines Bergwerks Stück für Stück umziehen muss"
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Methusalem (Langlebige Kiefer)",
+   "dewiki": "Langlebige Kiefer",
+   "iso": "US",
+   "country": "USA",
+   "lat": 37.3789,
+   "lon": -118.1664,
+   "q": "der Standort des ältesten bestätigten nicht-klonalen Baumes der Erde (rund 4800 Jahre)",
+   "r": 15
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Pando",
+   "dewiki": "Pando (Baum)",
+   "iso": "US",
+   "country": "USA",
+   "lat": 38.5249,
+   "lon": -111.7507,
+   "q": "das schwerste bekannte Lebewesen der Erde: ein Zitterpappel-Wald, der eigentlich ein einziger Baum ist"
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Zavodovski",
+   "dewiki": "Zavodovski Island",
+   "iso": "GS",
+   "country": "Südliche Sandwichinseln (Vereinigtes Königreich)",
+   "lat": -56.2972,
+   "lon": -27.5667,
+   "q": "die Vulkaninsel mit einer der größten Zügelpinguin-Kolonien der Erde",
+   "reg": "sa",
+   "r": 3
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Madagaskar",
+   "dewiki": "Madagaskar",
+   "iso": "MG",
+   "country": "Madagaskar",
+   "lat": -19.0,
+   "lon": 46.7,
+   "q": "die Insel, auf der Lemuren von Natur aus zu Hause sind",
+   "r": 400
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Komodo",
+   "dewiki": "Nationalpark Komodo",
+   "iso": "ID",
+   "country": "Indonesien",
+   "lat": -8.5833,
+   "lon": 119.4833,
+   "q": "die Heimat der größten lebenden Echse der Erde, des Komodowarans",
+   "r": 40
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Białowieża",
+   "dewiki": "Białowieża-Nationalpark",
+   "iso": "PL",
+   "country": "Polen",
+   "lat": 52.75,
+   "lon": 23.85,
+   "q": "der letzte große Urwald im Tiefland Europas, Heimat der Wisente",
+   "r": 20
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Monarchfalter-Reservat",
+   "dewiki": "Mariposa Monarca",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 19.5667,
+   "lon": -100.2833,
+   "q": "der Ort in Mexiko, an dem Millionen Monarchfalter überwintern",
+   "r": 30
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Daintree-Regenwald",
+   "dewiki": "Daintree-Regenwald",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -16.17,
+   "lon": 145.4167,
+   "q": "der Regenwald, der zu den ältesten der Erde zählt",
+   "r": 30
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Wolong",
+   "dewiki": "Wolong-Naturreservat",
+   "iso": "CN",
+   "country": "China",
+   "lat": 31.05,
+   "lon": 103.17,
+   "q": "das Reservat in China, das für den Schutz der Großen Pandas berühmt ist",
+   "r": 40
+  },
+  {
+   "cats": [
+    "lebewesen"
+   ],
+   "name": "Redwood-Nationalpark",
+   "dewiki": "Redwood-Nationalpark",
+   "iso": "US",
+   "country": "USA",
+   "lat": 41.45,
+   "lon": -124.05,
+   "q": "der Nationalpark mit dem höchsten bekannten Baum der Erde",
+   "r": 30
   }
  ],
  "lines": {
@@ -1104,7 +1841,9 @@
   "Wikipedia-Denkmal",
   "World Trade Center",
   "Ölberg",
-  "İçəri Şəhər"
+  "İçəri Şəhər",
+  "Friedensdenkmal in Hiroshima",
+  "Sakkara"
  ],
  "patch": {
   "Mount Erebus": {
@@ -1208,6 +1947,21 @@
   },
   "Kathedrale von Florenz": {
    "fame": 80
+  },
+  "Bay of Fundy": {
+   "lat": 45.1,
+   "lon": -65.8,
+   "r": 90
+  },
+  "Carstensz-Pyramide": {
+   "reg": "oz"
+  },
+  "Fukushima": {
+   "name": "Fukushima Daiichi"
+  },
+  "Serengeti-Nationalpark": {
+   "q": "der Ort der berühmtesten Landwanderung von Säugetieren: Millionen Gnus, Zebras und Gazellen ziehen im Kreis",
+   "r": 100
   }
  },
  "photos": {
@@ -1216,7 +1970,7 @@
   "Cliffs of Moher": "Ireland cliffs of moher3 Pumbaa80.jpg",
   "Totes Meer": "Dead Sea sunrise.jpg",
   "Great Barrier Reef": "Aerial View of Great Barrier Reef (Ank Kumar) 04.jpg",
-  "Galápagos-Inseln": "Bartolome Island, Galapagos (50122421803).jpg",
+  "Galápagos-Inseln": "Lobo_marino_(Zalophus_californianus_wollebaeki),_Punta_Pitt,_isla_de_San_Cristóbal,_islas_Galápagos,_Ecuador,_2015-07-24,_DD_11.JPG",
   "Kalahari": "Sand dune in the Kalahari Desert (Namibia).jpg",
   "Atacamawüste": "Atacama Desert Landscape (iced moment 870-CC).jpg",
   "Belize Barrier Reef": "Belize Barrier Reef - 55445964364.jpg",
@@ -1249,7 +2003,67 @@
   "Uruk": "Uruk ziggurat (1).jpg",
   "Karakorum": "202408 Erdene Zuu Monastery 06.jpg",
   "Nationalpark Kahuzi-Biéga": "Kahuzi-Biega National Park (39423247252).jpg",
-  "Big Ben": "Clock Tower - Palace of Westminster, London - May 2007.jpg"
+  "Big Ben": "Clock Tower - Palace of Westminster, London - May 2007.jpg",
+  "Tschernobyl": "Chernobyl_NPP_Site_Panorama_with_NSC_Construction_-_June_2013.jpg",
+  "Fukushima": "Fukushima_Daiichi_04780015_(8388174045).jpg",
+  "Hiroshima": "Genbaku_Dome04-r.JPG",
+  "Nagasaki": "Nagasaki_(4696131594).jpg",
+  "Bikini-Atoll": "Bikini_Atoll_2001-01-14,_Landsat_7_ETM+,_bands_3-2-1-8.png",
+  "Trinity Site": "Trinity_shot_color.jpg",
+  "Titanic-Wrackstelle": "Titanic_wreck_bow.jpg",
+  "Pompeji": "Aerial_image_of_Pompeii_and_Mount_Vesuvius_(view_from_the_southeast).jpg",
+  "Roswell": "RoswellNM.jpg",
+  "Waterloo": "Domaine_du_champ_de_bataille_de_Waterloo_13_02.jpg",
+  "Verdun": "Beinhaus_von_Douaumont_-_Ossuaire_de_Douaumont.jpg",
+  "Gettysburg": "15-23-0291,_artillery_on_seminary_ridge_-_panoramio.jpg",
+  "Stalingrad": "Volgograd panorama museum.JPG",
+  "Omaha Beach": "Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "Schlacht bei Hastings": "Battleabbey-wyrdlight-0170.jpg",
+  "Thermopylen": "Helmed_Hoplite_Sparta.JPG",
+  "Berliner Mauer": "Mauer-Gedenkstätte.jpg",
+  "Kitty Hawk": "On_this_hill.jpg",
+  "Dealey Plaza": "Dealey_Plaza_2003.jpg",
+  "Ground Zero": "9-11_Memorial_and_Museum_(28815276064).jpg",
+  "Lutherstadt Wittenberg": "Wittenberg Schlosskirche.JPG",
+  "Sarajevo": "Latin_Bridge_02_(22757259615).jpg",
+  "Nürnberg": "Nuremberg_Aerial_Justizpalast.JPG",
+  "Pearl Harbor": "USS_Arizona_Memorial_(aerial_view).jpg",
+  "Jebel Irhoud": "Homo_sapiens_from_Jebel_Irhoud.jpg",
+  "Hadar (Lucy)": "Lucy Skeleton cropped.jpg",
+  "Toros-Menalla (Toumaï)": "Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg",
+  "Neandertal": "Neanderthaler-Skulptur, Neandertal-Museum 2015.jpg",
+  "Hell-Creek-Formation (Purgatorius)": "Purgatorius_PNAS.jpg",
+  "Göbekli Tepe": "Göbekli2012-16.jpg",
+  "Stufenpyramide von Sakkara": "Sakkara_01.jpg",
+  "Rosette (Raschid)": "Rosetta Stone.JPG",
+  "Qumran": "Dead Sea Scroll, Pesher Isaiah, from Qumran Cave 4. The Jordan Museum, Amman.jpg",
+  "Sardes": "Temple of Artemis Sardis Turkey.jpg",
+  "Chengdu": "Jiao zi.jpg",
+  "Siena": "PiazzadelCampoSiena.jpg",
+  "Amsterdam": "Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands.jpg",
+  "Mainz": "Mainz Gutenbergdenkmal BW 2012-08-18 17-22-22.JPG",
+  "Bologna": "Archiginnasio Bologna Portici.jpg",
+  "Chauvet-Höhle": "Chauvet´s_cave_horses.jpg",
+  "Olympia": "Ancient Olympia Stadium in Greece (51224128585).jpg",
+  "Tokio": "Skyscrapers_of_Shinjuku_2009_January.jpg",
+  "Manila": "Cityscape_of_Manila,_2025_(01).jpg",
+  "Damaskus": "Umayyad Mosque, Damascus.jpg",
+  "Plowdiw": "Пловдив.jpg",
+  "Istanbul": "Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+  "Ulaanbaatar": "UB_downtown.jpg",
+  "Brasília": "Planalto_Central_(cropped).jpg",
+  "Kiruna": "Kiruna kyrka September 2017 04.jpg",
+  "Pando": "Pando_Land_Mass_Outline.jpg",
+  "Zavodovski": "Zavodovski_Island_ISS016.jpg",
+  "Madagaskar": "Ring-tailed_lemur_(Lemur_catta).jpg",
+  "Komodo": "202306_Varanus_komodoensis.jpg",
+  "Białowieża": "Bialowieza_National_Park_in_Poland0029.JPG",
+  "Monarchfalter-Reservat": "Monarchs of México.jpg",
+  "Daintree-Regenwald": "Daintree_Rainforest,_Queensland_(483855)_(9440811465).jpg",
+  "Wolong": "Pandas!! (GIANT PANDA-WOLONG-SICHUAN-CHINA) (2150600169).jpg",
+  "Redwood-Nationalpark": "Redwood_National_Park,_fog_in_the_forest.jpg",
+  "La Paz": "La Paz panorama December 1 2008.jpg",
+  "Methusalem (Langlebige Kiefer)": "Methuselah Tree.jpg"
  },
  "allow_in": {
   "historisch": [
@@ -1391,16 +2205,17 @@
   "Mammoth-Cave-Nationalpark": "das längste Höhlensystem der Erde",
   "Amazonas-Regenwald": "der größte Regenwald der Erde",
   "Oberer See": "der größte Süßwassersee der Erde (nach Fläche)",
-  "Aconcagua": "der höchste Berg Amerikas",
+  "Aconcagua": "der höchste Berg Südamerikas",
   "Denali": "der höchste Berg Nordamerikas",
-  "Elbrus": "der höchste Berg Europas",
+  "Elbrus": "der höchste Berg Europas (Grenze am Kaukasus-Hauptkamm)",
   "Carstensz-Pyramide": "der höchste Berg Ozeaniens",
-  "Mount Kosciuszko": "der höchste Berg Australiens",
+  "Mount Kosciuszko": "der höchste Berg des australischen Festlands",
   "Victoriasee": "der größte See Afrikas",
   "Chinesische Mauer": "das längste Bauwerk der Erde",
   "Angkor Wat": "das größte religiöse Bauwerk der Erde",
   "Verbotene Stadt": "der größte Palastkomplex der Welt",
-  "Heilige Moschee": "die größte Moschee der Welt"
+  "Heilige Moschee": "die größte Moschee der Welt",
+  "Kontinentaler Pol der Unzugänglichkeit": "der meerfernste Punkt an Land (Eurasien)"
  },
  "country_names": {
   "Vereinigte Staaten": "USA",
@@ -1408,9 +2223,9 @@
  },
  "facts": {
   "Chinesische Mauer": "Alle Abschnitte zusammen sind nach einer chinesischen Vermessung von 2012 rund 21.000 km lang – mehr als halb so lang wie der Äquator.",
-  "Mount Everest": "8849 m hoch (Vermessung 2020). Der Gipfel liegt genau auf der Grenze zwischen Nepal und China.",
+  "Mount Everest": "8849 m über dem Meeresspiegel (Vermessung 2020). Der Gipfel liegt genau auf der Grenze zwischen Nepal und China.",
   "Sahara": "Mit über 9 Millionen km² ist sie fast so groß wie die USA. Nur die Eiswüsten der Antarktis und der Arktis sind größer.",
-  "Kaspisches Meer": "Rund 371.000 km² groß – größer als Deutschland. Weil sein Wasser leicht salzig ist, heißt es „Meer“.",
+  "Kaspisches Meer": "Rund 371.000 km² groß – größer als Deutschland. Wegen seiner riesigen Größe heißt es „Meer“, obwohl es ein See ist (sein Wasser ist leicht salzig).",
   "Vatikanstadt": "Nur 0,44 km² groß und mit weniger als 1000 Einwohnern. Ein Spaziergang einmal außen herum dauert keine Stunde.",
   "Baikalsee": "Bis zu 1642 m tief und rund 25 Millionen Jahre alt. Er enthält etwa ein Fünftel des flüssigen Süßwassers der Erde.",
   "Victoriasee": "Rund 68.000 km² groß; Uganda, Kenia und Tansania teilen ihn sich. Hier beginnt der Weiße Nil.",
@@ -1419,7 +2234,7 @@
   "Angkor Wat": "Die Tempelanlage aus dem 12. Jahrhundert bedeckt rund 1,6 km². Sie ist sogar auf der Flagge Kambodschas abgebildet.",
   "Titicacasee": "Er liegt auf 3812 m Höhe zwischen Peru und Bolivien – auf ihm fahren sogar Passagierschiffe.",
   "Great Barrier Reef": "Über 2300 km lang und aus rund 2900 einzelnen Riffen – das größte von Lebewesen gebaute Gebilde der Erde.",
-  "Totes Meer": "Sein Ufer liegt rund 430 m unter dem Meeresspiegel. Das Wasser ist so salzig, dass man darin nicht untergehen kann.",
+  "Totes Meer": "Sein Ufer liegt heute rund 438 m unter dem Meeresspiegel. Das Wasser ist so salzig, dass man darin nicht untergehen kann. Es sinkt jedes Jahr weiter.",
   "Salar de Uyuni": "Rund 10.000 km² Salzkruste auf 3650 m Höhe – so flach, dass Satelliten mit ihm ihre Höhenmessung prüfen.",
   "Amazonas-Regenwald": "Rund 5,5 Millionen km² groß und auf neun Länder verteilt. Hier lebt etwa jede zehnte bekannte Tier- und Pflanzenart.",
   "Aconcagua": "6961 m hoch – der höchste Berg außerhalb Asiens.",
@@ -1430,7 +2245,7 @@
   "Atacamawüste": "An manchen Stellen hat es seit Jahrzehnten nicht geregnet. Die NASA testet hier Geräte für den Mars.",
   "Denali": "6190 m hoch. Von seinem Fuß bis zum Gipfel steigt er rund 5500 m auf – mehr als der Mount Everest.",
   "Salto Ángel": "979 m hoch, davon 807 m im freien Fall – fast 20-mal so hoch wie die Niagarafälle.",
-  "Mauna Kea": "Über dem Meer nur 4207 m hoch, vom Meeresboden aus gemessen aber über 10.000 m – höher als der Mount Everest.",
+  "Mauna Kea": "Über dem Meer nur rund 4200 m hoch, vom Meeresboden aus gemessen aber über 10.000 m – höher als der Mount Everest.",
   "Mount Kosciuszko": "Nur 2228 m hoch – der Gipfel ist zu Fuß gut erreichbar.",
   "Chimborazo": "6263 m hoch. Weil die Erde am Äquator dicker ist, ist sein Gipfel rund 2 km weiter vom Erdmittelpunkt entfernt als der des Mount Everest.",
   "Sơn-Đoòng-Höhle": "Die Haupthöhle ist stellenweise rund 200 m hoch – darin wächst ein eigener Dschungel, und es bilden sich Wolken. Erst 2009 wurde sie erforscht.",
@@ -1439,27 +2254,127 @@
   "Challengertief": "Rund 10.900 m tief im Marianengraben. Der Mount Everest würde darin verschwinden – mit 2 km Wasser darüber.",
   "Oimjakon": "Hier wurden −67,7 °C gemessen. Im Winter bleiben Autos oft den ganzen Tag laufen, weil sie sonst nicht mehr anspringen.",
   "Mawsynram": "Im Mittel fallen fast 12.000 mm Regen im Jahr – rund 15-mal so viel wie in Deutschland.",
-  "Longyearbyen": "Auf 78° Nord. Von Ende Oktober bis Mitte Februar geht die Sonne nicht auf. In der Nähe liegt der Saatgut-Tresor der Welt.",
+  "Longyearbyen": "Auf 78° Nord. Von Mitte November bis Ende Januar bleibt die Sonne ganz unter dem Horizont (Polarnacht). In der Nähe liegt der Saatgut-Tresor der Welt.",
   "Ushuaia": "Auf 55° Süd in Feuerland. Von hier legen die meisten Schiffe in die Antarktis ab.",
-  "Tristan da Cunha": "Rund 250 Einwohner, kein Flughafen. Bis zum nächsten bewohnten Ort, St. Helena, sind es rund 2400 km.",
+  "Tristan da Cunha": "Rund 220 Einwohner, kein Flughafen. Bis zum nächsten bewohnten Ort, St. Helena, sind es rund 2400 km.",
   "Bouvetinsel": "Unbewohnt und fast ganz von Eis bedeckt. Das nächste Land, die Antarktis, ist rund 1700 km entfernt.",
   "Point Nemo": "Rund 2700 km bis zur nächsten Küste. Oft sind die Astronauten der Raumstation ISS die nächsten Menschen – ausgediente Raumstationen werden hier versenkt.",
-  "Kontinentaler Pol der Unzugänglichkeit": "Im Nordwesten Chinas, rund 2500 km vom nächsten Meer entfernt.",
+  "Kontinentaler Pol der Unzugänglichkeit": "Im Nordwesten Chinas, rund 2650 km vom nächsten Meer entfernt.",
   "Grönland": "Rund 2,2 Millionen km² groß und zu etwa 80 % von Eis bedeckt; es leben dort nur rund 57.000 Menschen.",
   "La Paz": "Auf rund 3600 m Höhe. Hauptstadt laut Verfassung ist zwar Sucre, Regierung und Parlament sitzen aber in La Paz.",
   "Reykjavík": "Auf 64° Nord. Im Sommer wird es nachts kaum dunkel, im Winter ist es nur rund vier Stunden hell.",
   "Wellington": "Auf 41° Süd an der Cookstraße – und wegen der Winde dort als „Windy Wellington“ bekannt.",
-  "La Rinconada": "Eine Goldgräberstadt auf rund 5100 m Höhe in den Anden – höher als jeder Berg in Europa.",
+  "La Rinconada": "Eine Goldgräberstadt auf rund 5100 m Höhe in den Anden – höher als der Mont Blanc (4806 m).",
   "Werjowkina-Höhle": "Über 2200 m tief. Höhlenforscher brauchen mehrere Tage, um bis zum Grund zu kommen.",
   "Ojos del Salado": "6893 m hoch, an der Grenze von Chile und Argentinien – mitten in der Atacamawüste.",
   "Dallol": "Im Jahresmittel rund 35 °C. Salz und heiße Säurequellen färben den Boden gelb, grün und orange.",
   "Kap Hoorn": "Hier treffen Atlantik und Pazifik aufeinander. Die Umrundung galt lange als eine der gefährlichsten Seerouten.",
   "Kap Agulhas": "Nicht das Kap der Guten Hoffnung ist Afrikas Südspitze, sondern Kap Agulhas. Hier grenzen Atlantik und Indischer Ozean aneinander.",
   "Vredefort-Krater": "Vor rund zwei Milliarden Jahren schlug hier ein Asteroid ein. Der Krater war ursprünglich rund 250 km breit.",
-  "Catatumbo-Gewitter": "An rund 260 Nächten im Jahr blitzt es über der Mündung des Catatumbo in den Maracaibo-See – oft stundenlang ohne Pause.",
-  "General Sherman Tree": "Ein Riesenmammutbaum, 84 m hoch und rund 2000 Jahre alt. Nach Holzmenge ist er der größte Baum der Erde.",
+  "Catatumbo-Gewitter": "An mehr als 140 Nächten im Jahr blitzt es über der Mündung des Catatumbo in den Maracaibo-See – oft stundenlang ohne Pause.",
+  "General Sherman Tree": "Ein Riesenmammutbaum, 84 m hoch und rund 2200 Jahre alt (Schätzung). Nach Holzmenge ist er der größte Baum der Erde.",
   "Kola-Bohrung": "12.262 m tief, gebohrt bis 1989 – das Loch ist nur 23 cm breit.",
   "Bay of Fundy": "Zwischen Ebbe und Flut steigt das Wasser hier um bis zu 16 m – so hoch wie ein fünfstöckiges Haus.",
-  "Mammoth-Cave-Nationalpark": "Über 680 km Gänge sind schon vermessen, und es werden immer noch neue gefunden."
+  "Mammoth-Cave-Nationalpark": "Über 680 km Gänge sind schon vermessen, und es werden immer noch neue gefunden.",
+  "Tschernobyl": "Am 26. April 1986 explodierte hier Reaktor 4. Die rund 2600 km² große Sperrzone ist bis heute kaum besiedelt – dafür leben dort Wölfe und Wildpferde.",
+  "Hiroshima": "Die Bombe explodierte am 6. August 1945 um 8:15 Uhr. Die Ruine der Industriehalle, die „Atombombenkuppel“, steht als Mahnmal da und ist UNESCO-Welterbe.",
+  "Nagasaki": "Am 9. August 1945, drei Tage nach Hiroshima. Eigentliches Ziel war die Stadt Kokura; wegen schlechter Sicht wurde Nagasaki getroffen.",
+  "Bikini-Atoll": "Von 1946 bis 1958 gab es hier 23 Atomtests; die Bewohner mussten die Inseln verlassen. Nach dem Atoll ist auch der zweiteilige Badeanzug benannt.",
+  "Trinity Site": "Mitten in der Wüste von New Mexico zündeten die USA am 16. Juli 1945 die erste Atombombe. Das Gelände ist nur an wenigen Tagen im Jahr für Besucher offen.",
+  "Titanic-Wrackstelle": "Die Titanic sank am 15. April 1912 auf ihrer Jungfernfahrt. Das Wrack liegt in rund 3800 m Tiefe, etwa 650 km südlich von Neufundland.",
+  "Pompeji": "Die Asche hat Häuser, Wandbilder und sogar Brot in den Backöfen erhalten. Die Ausgrabungen begannen im 18. Jahrhundert und dauern bis heute an.",
+  "Roswell": "1947 fand ein Farmer bei Roswell seltsame Trümmer. Das Militär sprach zunächst von einer „Fliegenden Untertasse“, dann von einem Wetterballon; später hieß es, es sei ein geheimer Forschungsballon gewesen. Heute gibt es in Roswell ein UFO-Museum.",
+  "Waterloo": "Am 18. Juni 1815 besiegten Briten, Niederländer und Preußen Napoleon. Danach wurde er auf die Insel St. Helena verbannt.",
+  "Verdun": "Von Februar bis Dezember 1916 starben hier rund 300.000 Soldaten, die Front verschob sich kaum. 1984 reichten sich hier Mitterrand und Kohl die Hände.",
+  "Gettysburg": "Hier hielt Präsident Lincoln im November 1863 seine berühmte „Gettysburg Address“ – sie dauerte nur etwa zwei Minuten.",
+  "Stalingrad": "Die Schlacht dauerte von August 1942 bis Februar 1943. Die Stadt heißt seit 1961 Wolgograd.",
+  "Omaha Beach": "Der D-Day war die größte Landung vom Meer aus, die es je gab: Rund 156.000 alliierte Soldaten erreichten am ersten Tag die Normandie – über das Meer und aus der Luft.",
+  "Schlacht bei Hastings": "Die Normannen siegten am 14. Oktober 1066. Die Schlacht ist auf dem rund 70 m langen Teppich von Bayeux abgebildet.",
+  "Thermopylen": "Der Name bedeutet „heiße Tore“ – nach den warmen Quellen dort. König Leonidas und seine Männer hielten das persische Heer einige Tage auf.",
+  "Berliner Mauer": "Die Mauer um West-Berlin war rund 155 km lang. Am 9. November 1989 öffnete sich die Grenze.",
+  "Kitty Hawk": "Der erste Flug am 17. Dezember 1903 dauerte 12 Sekunden und führte 37 m weit. Heute steht dort ein Denkmal.",
+  "Dealey Plaza": "Am 22. November 1963 wurde John F. Kennedy hier in seinem Wagen getroffen. Der Fall regt bis heute Verschwörungstheorien an.",
+  "Ground Zero": "Hier standen die Zwillingstürme des World Trade Center. Heute erinnern zwei Wasserbecken mit den Namen der Opfer an sie.",
+  "Lutherstadt Wittenberg": "Der Thesenanschlag gilt als Beginn der Reformation. Die Schlosskirche gehört zum UNESCO-Welterbe.",
+  "Sarajevo": "Am 28. Juni 1914 wurde hier der österreichische Thronfolger Franz Ferdinand erschossen. Wenige Wochen später begann der Krieg.",
+  "Nürnberg": "Der Prozess fand im Schwurgerichtssaal 600 des Justizpalastes statt. Er gilt als Meilenstein des Völkerstrafrechts.",
+  "Pearl Harbor": "Am 7. Dezember 1941 griffen japanische Flugzeuge die US-Flotte an. Über dem versunkenen Schlachtschiff „Arizona“ steht heute ein Mahnmal.",
+  "Jebel Irhoud": "Die Fundstelle wurde 1960 beim Abbau von Gestein entdeckt. Eine neue Datierung ergab 2017 rund 300.000 Jahre – bis dahin galten Funde aus Äthiopien (etwa 200.000 Jahre) als die ältesten.",
+  "Hadar (Lucy)": "Das Skelett wurde 1974 im Afar-Dreieck gefunden. Es heißt Lucy nach dem Beatles-Lied „Lucy in the Sky with Diamonds“, das abends im Lager lief.",
+  "Toros-Menalla (Toumaï)": "Der Schädel wurde 2001 in der Djurab-Wüste gefunden. Ob Toumaï schon aufrecht ging und wirklich zu unseren Vorfahren zählt, diskutieren Forscher bis heute.",
+  "Neandertal": "Der Lehrer Johann Carl Fuhlrott erkannte die 1856 gefundenen Knochen als Überreste einer eigenen Menschenform. Das Tal heißt nach dem Dichter Joachim Neander.",
+  "Hell-Creek-Formation (Purgatorius)": "Purgatorius war ein kleines, mausähnliches Tier und lebte kurz nach dem Aussterben der Dinosaurier. Ob es schon ein echter Primat war, ist unter Forschern umstritten.",
+  "Göbekli Tepe": "Die Steinpfeiler wurden von Jägern und Sammlern aufgestellt – lange vor Töpferei und Rad und etwa zu der Zeit, als der Ackerbau gerade erst begann.",
+  "Stufenpyramide von Sakkara": "Der Baumeister Imhotep stapelte sechs Stufen aus Stein übereinander. Die Pyramide ist rund 62 m hoch.",
+  "Uruk": "Die ersten Tontafeln hielten Zählungen und Vorräte fest – die Schrift entstand also für die Buchhaltung.",
+  "Rosette (Raschid)": "Der Stein trägt denselben Text in drei Schriften. Jean-François Champollion entzifferte damit 1822 die Hieroglyphen.",
+  "Qumran": "Ein Hirtenjunge fand 1947 die ersten Rollen in einer Höhle. Sie sind rund 2000 Jahre alt.",
+  "Sardes": "Die ersten Münzen bestanden aus Elektron, einer natürlichen Gold-Silber-Mischung. Der Lyderkönig Krösus war sprichwörtlich reich.",
+  "Chengdu": "Händler in Sichuan nutzten zuerst Schuldscheine, ab etwa 1024 gab der Staat Papiergeld heraus: das „Jiaozi“.",
+  "Siena": "Die Bank Monte dei Paschi di Siena wurde 1472 gegründet und gibt es bis heute.",
+  "Amsterdam": "Die Niederländische Ostindien-Kompanie gab 1602 die ersten Aktien aus, die man frei handeln konnte.",
+  "Mainz": "Die berühmte Gutenberg-Bibel entstand um 1455. Das Gutenberg-Museum in Mainz bekommt gerade ein neues Haus; bis dahin gibt es eine Ausstellung im Naturhistorischen Museum.",
+  "Bologna": "Die Universität von Bologna gilt seit 1088 als gegründet und hat bis heute nie geschlossen.",
+  "Chauvet-Höhle": "Sie wurde erst 1994 entdeckt und ist so gut erhalten, weil ein Felssturz den Eingang verschloss. Besucher dürfen nicht hinein; es gibt eine Nachbildung.",
+  "Olympia": "Hier wird bis heute die olympische Flamme für die modernen Spiele entzündet.",
+  "Tokio": "Im Großraum Tokio leben je nach Abgrenzung 33 bis 37 Millionen Menschen – ungefähr so viele wie in ganz Polen.",
+  "Manila": "Im Stadtgebiet leben rund 43.000 Menschen auf einem Quadratkilometer – in Berlin sind es rund 4000.",
+  "Damaskus": "Menschen leben hier seit vielen Jahrtausenden. Die Altstadt ist UNESCO-Welterbe.",
+  "Plowdiw": "Spuren einer Besiedlung sind rund 8000 Jahre alt. 2019 war Plowdiw Europäische Kulturhauptstadt.",
+  "Istanbul": "Der Bosporus trennt den europäischen vom asiatischen Teil. Früher hieß die Stadt Byzanz und Konstantinopel.",
+  "Ulaanbaatar": "Die Jahresmitteltemperatur liegt knapp unter 0 °C; im Winter fällt es oft unter −30 °C.",
+  "Brasília": "Die Stadt wurde 1960 eingeweiht; ihr Grundriss erinnert an ein Flugzeug. Sie ist UNESCO-Welterbe.",
+  "Kiruna": "Unter der Stadt wird Eisenerz abgebaut, deshalb sackt der Boden ab. Sogar die große rote Holzkirche wurde 2025 an einen neuen Ort gebracht.",
+  "Pando": "Alle rund 47.000 Stämme hängen an einem gemeinsamen Wurzelsystem und sind genetisch identisch. Das Gewicht wird auf etwa 6000 Tonnen geschätzt.",
+  "Zavodovski": "2011 brüteten hier noch rund 540.000 Paare Zügelpinguine, 2025 waren es nur noch etwa 200.000 – im wärmeren Meer gibt es weniger Krill. Die Pinguine brüten auf einem aktiven Vulkan.",
+  "Galápagos-Inseln": "Darwin besuchte die Inseln 1835. Hier leben Galápagos-Riesenschildkröten, Meeresleguane und Darwinfinken, die es sonst nirgends gibt.",
+  "Madagaskar": "Mehr als 80 % der Pflanzen- und Tierarten gibt es nirgendwo sonst auf der Welt.",
+  "Komodo": "Komodowarane werden bis zu 3 m lang und über 70 kg schwer. Sie leben nur auf wenigen indonesischen Inseln.",
+  "Białowieża": "Der Wald liegt an der Grenze von Polen und Belarus. Der Wisent, Europas schwerstes Landtier, war in freier Wildbahn ausgerottet und wurde hier wieder angesiedelt.",
+  "Monarchfalter-Reservat": "Jeden Herbst fliegen die Falter bis zu 4000 km aus Kanada und den USA hierher. Für den Rückweg nach Norden brauchen sie mehrere Generationen.",
+  "Daintree-Regenwald": "Der Regenwald reicht bis ans Meer und liegt direkt neben dem Great Barrier Reef.",
+  "Wolong": "Rund 1800 Große Pandas leben noch wild – die meisten in der Provinz Sichuan.",
+  "Redwood-Nationalpark": "Der Küstenmammutbaum „Hyperion“ ist rund 116 m hoch. Wo er genau steht, wird geheim gehalten.",
+  "Fukushima Daiichi": "Am 11. März 2011 löste ein Seebeben einen Tsunami aus, der die Kühlung des Kraftwerks ausfallen ließ. Über 100.000 Menschen mussten zeitweise ihre Häuser verlassen.",
+  "Methusalem (Langlebige Kiefer)": "Eine Langlebige Kiefer in den White Mountains, über 4800 Jahre alt. Wo sie genau steht, verrät die Forstbehörde nicht, damit sie nicht beschädigt wird.",
+  "Serengeti-Nationalpark": "Rund 1,5 Millionen Gnus und hunderttausende Zebras und Gazellen wandern jedes Jahr durch Tansania und Kenia."
+ },
+ "also": {
+  "Longyearbyen": "superstaedte",
+  "Ushuaia": "superstaedte",
+  "La Paz": "superstaedte",
+  "Reykjavík": "superstaedte",
+  "Wellington": "superstaedte",
+  "La Rinconada": "superstaedte",
+  "General Sherman Tree": "lebewesen",
+  "Amazonas-Regenwald": "lebewesen",
+  "Great Barrier Reef": "lebewesen",
+  "Serengeti-Nationalpark": "lebewesen"
+ },
+ "info_fix": {
+  "Bay of Fundy": [
+   [
+    "21 Metern",
+    "16 Metern"
+   ]
+  ],
+  "Totes Meer": [
+   [
+    "mehr als 440 m",
+    "rund 438 m"
+   ]
+  ],
+  "Tokio": [
+   [
+    "bevölkerungsreichste Metropole des Landes Sitz",
+    "bevölkerungsreichste Metropole des Landes, Sitz"
+   ]
+  ],
+  "Neandertal": [
+   [
+    " (bis Anfang des 20. Jahrhunderts Neanderthal und bis in das frühe 19. Jahrhundert überwiegend als das Gesteins bezeichnet)",
+    ""
+   ]
+  ]
  }
 }

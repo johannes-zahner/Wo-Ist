@@ -20,7 +20,10 @@ CATEGORIES = [
     {'id': 'naturwunder', 'name': 'Naturwunder', 'icon': '🏔️'},
     {'id': 'gebaeude', 'name': 'Bedeutende Gebäude', 'icon': '🏰'},
     {'id': 'historisch', 'name': 'Historische Orte', 'icon': '🏺'},
-    {'id': 'extremorte', 'name': 'Extremorte', 'icon': '🌡️'},
+    {'id': 'extremorte', 'name': 'Extremorte', 'icon': '🌡️', 'riddle': True},
+    {'id': 'geschichte', 'name': 'Schauplätze der Geschichte', 'icon': '📜', 'riddle': True},
+    {'id': 'superstaedte', 'name': 'Superlativ-Städte', 'icon': '🏙️', 'riddle': True},
+    {'id': 'lebewesen', 'name': 'Tiere und Pflanzen', 'icon': '🐧', 'riddle': True},
 ]
 COUNT = {'nationalparks': 150, 'gebaeude': 200, 'historisch': 130}
 # Höchstzahl je Wikidata-Klasse bei den Gebäuden, damit nicht WM-Stadien und Museen die Liste füllen
@@ -164,7 +167,10 @@ def clean_extract(t):
             out_t += ch
     t = out_t
     t = re.sub(r'\s*\[[^\]]*\]', '', t)  # Aussprache in eckigen Klammern
+    t = re.sub(r'\s*\(\s*\)', '', t)  # leere Klammern nach entfernter Aussprache
+    t = re.sub(r'[\u200b\u200e\u200f\ufeff]', '', t)
     t = re.sub(r'\s+', ' ', t).replace(' ,', ',').strip()
+    t = re.sub(r'^(?:i\d)+i?\d*\s+|^f\s+', '', t)  # Reste von Wikipedia-Vorlagen („i3i6 Der …“)
     if re.search(r'steht für|Begriffsklärung|folgende|enthält\.?$', t[:200]):  # Seite ist nur eine Auswahl, kein Artikel
         return ''
     # Abkürzungen und Initialen („St. Lawrence“, „z. B.“) enden keinen Satz
@@ -266,7 +272,10 @@ def main():
             e['name'], e['lat'], e['lon'] = m['name'], m['lat'], m['lon']
             if m.get('line'):
                 e['line'] = m['line']
-            e['fame'] = max(e['fame'], 300)
+            e['fame'] = max(e['fame'], m['fame'] if 'fame' in m else 300 if {'wunder_neu', 'wunder_alt'} & set(m['cats']) else 0)
+            for key in ('q', 'reg'):
+                if m.get(key):
+                    e[key] = m[key]
             continue
         picked['de:' + m['name']] = dict(m, fame=m.get('fame', 300 if 'wunder_neu' in m['cats'] or 'wunder_alt' in m['cats'] else 120), r=m.get('r', 0), file=m.get('file') or imgs.get(m['dewiki']))
     # Extremorte: bekannte Orte bekommen die Kategorie und die Rätselfrage („der höchste Berg der Erde“)
@@ -275,6 +284,10 @@ def main():
         if e['name'] in ext:
             e['cats'] = e['cats'] + ['extremorte']
             e['q'] = ext[e['name']]
+    also = man.get('also', {})  # Extremorte, die auch in einer anderen Rätsel-Kategorie mitspielen
+    for e in picked.values():
+        if e['name'] in also and also[e['name']] not in e['cats']:
+            e['cats'] = e['cats'] + [also[e['name']]]
     missing = set(ext) - {e['name'] for e in picked.values()}
     if missing:
         print('Extremorte nicht gefunden:', missing)
@@ -310,6 +323,8 @@ def main():
         if tx and tx['text']:
             item['wiki'] = tx['title']
             item['info'] = clean_extract(tx['text'])
+            for a, b in man.get('info_fix', {}).get(e['name'], []):
+                item['info'] = item['info'].replace(a, b)
         if e['name'] in man.get('facts', {}):
             item['fact'] = man['facts'][e['name']]
         p = info.get(e.get('file') or '') or info.get((e.get('file') or '').replace('_', ' '))
