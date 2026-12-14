@@ -320,6 +320,7 @@ def main():
             item['kind'] = e['kind']
         if e.get('q'):
             item['q'] = e['q']
+        item['cats'] = list(dict.fromkeys(item['cats']))
         if e.get('reg'):
             item['reg'] = e['reg']
         if e.get('poly'):
