@@ -142,14 +142,16 @@
   },
   {
    "cats": [
-    "wunder_neu"
+    "wunder_neu",
+    "filmorte"
    ],
    "name": "Petra",
    "dewiki": "Petra (Jordanien)",
    "iso": "JO",
    "country": "Jordanien",
    "lat": 30.3285,
-   "lon": 35.4444
+   "lon": 35.4444,
+   "q": "die Felsenstadt, deren Fassade in „Indiana Jones und der letzte Kreuzzug“ den Tempel des Heiligen Grals spielt"
   },
   {
    "cats": [
@@ -1697,6 +1699,239 @@
    "lon": -124.05,
    "q": "der Nationalpark mit dem höchsten bekannten Baum der Erde",
    "r": 30
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Hobbiton",
+   "iso": "NZ",
+   "country": "Neuseeland",
+   "lat": -37.8722,
+   "lon": 175.6811,
+   "q": "das gebaute Dorf der Hobbits aus „Der Herr der Ringe“",
+   "dewiki": "Matamata (Neuseeland)"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Glenfinnan-Viadukt",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 56.8761,
+   "lon": -5.4317,
+   "q": "die Eisenbahnbrücke, über die der Hogwarts-Express in den Harry-Potter-Filmen fährt",
+   "dewiki": "Glenfinnan-Viadukt"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Dubrovnik",
+   "iso": "HR",
+   "country": "Kroatien",
+   "lat": 42.6407,
+   "lon": 18.1077,
+   "q": "die Stadt, die in „Game of Thrones“ als Königsmund diente",
+   "dewiki": "Dubrovnik"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Skellig Michael",
+   "iso": "IE",
+   "country": "Irland",
+   "lat": 51.7714,
+   "lon": -10.5386,
+   "q": "die Felseninsel, auf der in „Star Wars“ Luke Skywalker lebt",
+   "dewiki": "Skellig Michael"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Matmata",
+   "iso": "TN",
+   "country": "Tunesien",
+   "lat": 33.5446,
+   "lon": 9.9686,
+   "q": "das Dorf mit Wohnhöhlen, in dem das Zuhause von Luke Skywalker für „Star Wars“ gedreht wurde",
+   "dewiki": "Matmata"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Kauaʻi",
+   "iso": "US",
+   "country": "USA (Hawaii)",
+   "lat": 22.05,
+   "lon": -159.5,
+   "q": "die Hawaii-Insel, auf der viele Szenen von „Jurassic Park“ gedreht wurden",
+   "dewiki": "Kauaʻi",
+   "reg": "oz",
+   "r": 30
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Maienfeld",
+   "iso": "CH",
+   "country": "Schweiz",
+   "lat": 47.0,
+   "lon": 9.52,
+   "q": "das Städtchen, in dessen Nähe die Geschichte von Heidi spielt",
+   "dewiki": "Maienfeld"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Studio Babelsberg",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 52.387,
+   "lon": 13.119,
+   "q": "eines der ältesten großen Filmstudios der Welt, in dem „Metropolis“ gedreht wurde",
+   "dewiki": "Studio Babelsberg"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Hollywood",
+   "iso": "US",
+   "country": "USA (Kalifornien)",
+   "lat": 34.0983,
+   "lon": -118.3267,
+   "q": "der Stadtteil von Los Angeles, der als Heimat der amerikanischen Filmindustrie gilt",
+   "dewiki": "Hollywood"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Cannes",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 43.5513,
+   "lon": 7.0128,
+   "q": "die Stadt der berühmten Filmfestspiele mit der Goldenen Palme",
+   "dewiki": "Internationale Filmfestspiele von Cannes"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Alnwick Castle",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 55.4155,
+   "lon": -1.706,
+   "q": "die Burg, die in den ersten Harry-Potter-Filmen als Kulisse für Hogwarts diente",
+   "dewiki": "Alnwick Castle"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Skopelos",
+   "iso": "GR",
+   "country": "Griechenland",
+   "lat": 39.1167,
+   "lon": 23.7167,
+   "q": "die griechische Insel, auf der große Teile von „Mamma Mia!“ gedreht wurden",
+   "dewiki": "Skopelos",
+   "r": 15
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Ouarzazate",
+   "iso": "MA",
+   "country": "Marokko",
+   "lat": 30.9189,
+   "lon": -6.8934,
+   "q": "die marokkanische Stadt mit riesigen Filmstudios, die „Hollywood der Wüste“ genannt wird",
+   "dewiki": "Ouarzazate"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Wadi Rum",
+   "iso": "JO",
+   "country": "Jordanien",
+   "lat": 29.575,
+   "lon": 35.42,
+   "q": "die Wüste in Jordanien, die im Film „Der Marsianer“ den Mars spielt",
+   "dewiki": "Wadi Rum",
+   "r": 20
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Tongariro-Nationalpark",
+   "iso": "NZ",
+   "country": "Neuseeland",
+   "lat": -39.2,
+   "lon": 175.58,
+   "q": "der Nationalpark mit dem Vulkan, der in „Der Herr der Ringe“ der Schicksalsberg ist",
+   "dewiki": "Tongariro-Nationalpark",
+   "r": 20
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Cinecittà",
+   "iso": "IT",
+   "country": "Italien",
+   "lat": 41.857,
+   "lon": 12.57,
+   "q": "das berühmte Filmstudio in Rom, dessen Name „Filmstadt“ bedeutet",
+   "dewiki": "Cinecittà"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "King’s Cross Station",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 51.5309,
+   "lon": -0.1233,
+   "q": "der Londoner Bahnhof, an dem in „Harry Potter“ das Gleis 9¾ liegt",
+   "dewiki": "King’s Cross Station"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Pinewood Studios",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 51.5483,
+   "lon": -0.5272,
+   "q": "das englische Filmstudio, in dem viele James-Bond-Filme entstanden",
+   "dewiki": "Pinewood Studios"
+  },
+  {
+   "cats": [
+    "filmorte"
+   ],
+   "name": "Tikal",
+   "iso": "GT",
+   "country": "Guatemala",
+   "lat": 17.222,
+   "lon": -89.6236,
+   "q": "die Maya-Stadt im Dschungel, die in „Star Wars“ als Rebellenbasis diente",
+   "dewiki": "Tikal"
   }
  ],
  "lines": {
@@ -2063,7 +2298,14 @@
   "Wolong": "Pandas!! (GIANT PANDA-WOLONG-SICHUAN-CHINA) (2150600169).jpg",
   "Redwood-Nationalpark": "Redwood_National_Park,_fog_in_the_forest.jpg",
   "La Paz": "La Paz panorama December 1 2008.jpg",
-  "Methusalem (Langlebige Kiefer)": "Methuselah Tree.jpg"
+  "Methusalem (Langlebige Kiefer)": "Methuselah Tree.jpg",
+  "Hobbiton": "Garden and Hobbit Holes --Hobbiton Movie Set, Matamata, New Zealand 2016 (50797357806).jpg",
+  "Dubrovnik": "Dubrovnik, Croatia Panorama.JPG",
+  "Kauaʻi": "Na Pali coast Kauai 2.jpg",
+  "Studio Babelsberg": "Studio Babelsberg Haupteingang 2015.jpg",
+  "Hollywood": "Hollywood Sign.jpg",
+  "Cannes": "Cannes Palais des Festivals et des Congrès.jpg",
+  "Skopelos": "1008 Chapel of Agios Ioannis in Skopelos Photo by Giles Laurent.jpg"
  },
  "allow_in": {
   "historisch": [
@@ -2337,7 +2579,27 @@
   "Redwood-Nationalpark": "Der Küstenmammutbaum „Hyperion“ ist rund 116 m hoch. Wo er genau steht, wird geheim gehalten.",
   "Fukushima Daiichi": "Am 11. März 2011 löste ein Seebeben einen Tsunami aus, der die Kühlung des Kraftwerks ausfallen ließ. Über 100.000 Menschen mussten zeitweise ihre Häuser verlassen.",
   "Methusalem (Langlebige Kiefer)": "Eine Langlebige Kiefer in den White Mountains, über 4800 Jahre alt. Wo sie genau steht, verrät die Forstbehörde nicht, damit sie nicht beschädigt wird.",
-  "Serengeti-Nationalpark": "Rund 1,5 Millionen Gnus und hunderttausende Zebras und Gazellen wandern jedes Jahr durch Tansania und Kenia."
+  "Serengeti-Nationalpark": "Rund 1,5 Millionen Gnus und hunderttausende Zebras und Gazellen wandern jedes Jahr durch Tansania und Kenia.",
+  "Hobbiton": "Für den Film wurde das Dorf auf einer Schaffarm gebaut. Heute kann man die Hobbit-Höhlen besuchen.",
+  "Glenfinnan-Viadukt": "Der Viadukt ist rund 380 m lang und hat 21 Bögen. Heute fährt hier ein Dampfzug mit Touristen.",
+  "Dubrovnik": "Die Stadtmauer ist knapp 2 km lang, die Altstadt ist UNESCO-Welterbe.",
+  "Skellig Michael": "Auf dem Felsen im Atlantik steht ein Kloster aus dem Mittelalter. Die Insel ist UNESCO-Welterbe.",
+  "Matmata": "Die Menschen wohnen hier in Höhlen unter der Erde. Ein Höhlenhotel diente in „Star Wars“ als Haus von Luke Skywalkers Familie.",
+  "Kauaʻi": "Berge und Küsten der Insel kennt man aus „Jurassic Park“. Wegen ihrer grünen Landschaft heißt Kauaʻi die „Garteninsel“.",
+  "Maienfeld": "Die Geschichte von Heidi und ihrem Großvater (Johanna Spyri, 1880) spielt in den Bergen über Maienfeld. Dort gibt es ein Heididorf.",
+  "Studio Babelsberg": "Das Studio bei Potsdam wurde 1912 gegründet. Hier entstanden auch „Der blaue Engel“ und viele Filme bis heute.",
+  "Hollywood": "Das berühmte Schild stand 1923 zuerst für eine Wohnsiedlung und lautete „Hollywoodland“.",
+  "Cannes": "Die Filmfestspiele finden seit 1946 jedes Jahr im Mai statt. Der beste Film bekommt die Goldene Palme.",
+  "Alnwick Castle": "Hier wurde unter anderem die erste Flugstunde der Schüler gedreht.",
+  "Skopelos": "Die kleine weiße Kapelle Agios Ioannis auf einem Felsen kennt man aus dem Film.",
+  "Ouarzazate": "Hier und in der Umgebung wurden unter anderem „Gladiator“ und „Game of Thrones“ gedreht.",
+  "Wadi Rum": "Die rote Sandwüste mit ihren Felstürmen ist UNESCO-Welterbe.",
+  "Tongariro-Nationalpark": "Der Vulkan Ngauruhoe spielt im Film den Schicksalsberg. Der Park ist UNESCO-Welterbe.",
+  "Cinecittà": "Das Studio wurde 1937 eröffnet. Hier entstanden unter anderem „Ben Hur“ (1959) und Filme von Federico Fellini.",
+  "King’s Cross Station": "In der Bahnhofshalle steckt ein halber Gepäckwagen in der Wand – das „Gleis 9¾“ für Fotos.",
+  "Pinewood Studios": "Auf dem Gelände steht die „007 Stage“, eine der größten Filmbühnen der Welt.",
+  "Tikal": "Die hohen Tempel ragen aus dem Regenwald. In „Star Wars“ (1977) spielt sie die Basis auf dem Mond Yavin 4.",
+  "Petra": "Die berühmte Fassade, das „Schatzhaus“, kennt man aus „Indiana Jones und der letzte Kreuzzug“."
  },
  "also": {
   "Longyearbyen": "superstaedte",
@@ -2375,6 +2637,653 @@
     " (bis Anfang des 20. Jahrhunderts Neanderthal und bis in das frühe 19. Jahrhundert überwiegend als das Gesteins bezeichnet)",
     ""
    ]
+  ],
+  "Maienfeld": [
+   [
+    "Fuss",
+    "Fuß"
+   ],
+   [
+    "Im Roman Heidi von Johanna Spyri ist es der Ankunftsort der Protagonistin in der Schweiz.",
+    "Johanna Spyris Roman „Heidi“ beginnt auf dem Weg von Maienfeld hinauf in die Berge."
+   ]
+  ],
+  "Kauaʻi": [
+   [
+    "die älteste Insel des Archipels",
+    "die älteste der Hauptinseln"
+   ]
   ]
+ },
+ "polys": {
+  "Sahara": [
+   [
+    21,
+    -17
+   ],
+   [
+    23.7,
+    -16.0
+   ],
+   [
+    26.1,
+    -14.6
+   ],
+   [
+    27.7,
+    -13.2
+   ],
+   [
+    28.5,
+    -10.5
+   ],
+   [
+    31,
+    -8
+   ],
+   [
+    32.5,
+    -1.5
+   ],
+   [
+    34.2,
+    2
+   ],
+   [
+    34.5,
+    8
+   ],
+   [
+    33.9,
+    10.2
+   ],
+   [
+    33.2,
+    11.3
+   ],
+   [
+    32.8,
+    13
+   ],
+   [
+    31.2,
+    16.5
+   ],
+   [
+    30.3,
+    19
+   ],
+   [
+    31,
+    22
+   ],
+   [
+    31.5,
+    25
+   ],
+   [
+    31.2,
+    29
+   ],
+   [
+    30.5,
+    32.3
+   ],
+   [
+    27.3,
+    33.8
+   ],
+   [
+    25.1,
+    34.9
+   ],
+   [
+    22,
+    36.9
+   ],
+   [
+    19.6,
+    37.2
+   ],
+   [
+    17.5,
+    38.5
+   ],
+   [
+    16,
+    38.2
+   ],
+   [
+    15.5,
+    36
+   ],
+   [
+    15.5,
+    33
+   ],
+   [
+    14.5,
+    28
+   ],
+   [
+    14,
+    22
+   ],
+   [
+    13.7,
+    15
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    15.5,
+    0
+   ],
+   [
+    16.5,
+    -6
+   ],
+   [
+    16.5,
+    -12
+   ],
+   [
+    16,
+    -16.5
+   ]
+  ],
+  "Grönland": [
+   [
+    59.8,
+    -43.9
+   ],
+   [
+    60.5,
+    -48
+   ],
+   [
+    62,
+    -50
+   ],
+   [
+    64.2,
+    -52
+   ],
+   [
+    66.9,
+    -54
+   ],
+   [
+    69.2,
+    -53.5
+   ],
+   [
+    72.8,
+    -56
+   ],
+   [
+    76,
+    -65
+   ],
+   [
+    76.5,
+    -69.5
+   ],
+   [
+    77.5,
+    -71
+   ],
+   [
+    79,
+    -73
+   ],
+   [
+    81.5,
+    -62
+   ],
+   [
+    83.6,
+    -33
+   ],
+   [
+    81.5,
+    -12
+   ],
+   [
+    77,
+    -18
+   ],
+   [
+    73.5,
+    -20.5
+   ],
+   [
+    70.5,
+    -22
+   ],
+   [
+    68,
+    -31
+   ],
+   [
+    65.6,
+    -37.5
+   ],
+   [
+    63.5,
+    -41
+   ]
+  ],
+  "Amazonas-Regenwald": [
+   [
+    1,
+    -78
+   ],
+   [
+    -5.5,
+    -78
+   ],
+   [
+    -11,
+    -75.5
+   ],
+   [
+    -13,
+    -70
+   ],
+   [
+    -13,
+    -64
+   ],
+   [
+    -12,
+    -57
+   ],
+   [
+    -10,
+    -50
+   ],
+   [
+    -6,
+    -47
+   ],
+   [
+    -2,
+    -44.5
+   ],
+   [
+    0.5,
+    -48.5
+   ],
+   [
+    3,
+    -51.5
+   ],
+   [
+    5.5,
+    -54
+   ],
+   [
+    5.5,
+    -60
+   ],
+   [
+    3,
+    -64
+   ],
+   [
+    1.5,
+    -69
+   ],
+   [
+    2,
+    -73
+   ]
+  ],
+  "Kaspisches Meer": [
+   [
+    47,
+    53
+   ],
+   [
+    46.5,
+    49.5
+   ],
+   [
+    45.5,
+    47.5
+   ],
+   [
+    44.5,
+    47.5
+   ],
+   [
+    43,
+    47.4
+   ],
+   [
+    40.6,
+    49.9
+   ],
+   [
+    38.6,
+    48.8
+   ],
+   [
+    37,
+    49.3
+   ],
+   [
+    36.7,
+    51
+   ],
+   [
+    36.8,
+    53.9
+   ],
+   [
+    38,
+    53.9
+   ],
+   [
+    39.5,
+    53.2
+   ],
+   [
+    41,
+    52.8
+   ],
+   [
+    42.3,
+    52.8
+   ],
+   [
+    43.5,
+    51.2
+   ],
+   [
+    44.7,
+    50.3
+   ],
+   [
+    45.5,
+    52.5
+   ],
+   [
+    46.3,
+    53.6
+   ]
+  ],
+  "Baikalsee": [
+   [
+    51.5,
+    103.7
+   ],
+   [
+    51.7,
+    105.8
+   ],
+   [
+    52.2,
+    106.3
+   ],
+   [
+    52.5,
+    106.9
+   ],
+   [
+    52.8,
+    107.9
+   ],
+   [
+    53.05,
+    108.35
+   ],
+   [
+    53.3,
+    108.75
+   ],
+   [
+    53.45,
+    109.05
+   ],
+   [
+    53.8,
+    108.9
+   ],
+   [
+    54.5,
+    109.6
+   ],
+   [
+    55.8,
+    109.9
+   ],
+   [
+    55.7,
+    109.3
+   ],
+   [
+    54.6,
+    108.7
+   ],
+   [
+    53.8,
+    108.0
+   ],
+   [
+    53.2,
+    107.2
+   ],
+   [
+    53.0,
+    106.85
+   ],
+   [
+    52.5,
+    106.05
+   ],
+   [
+    51.9,
+    104.7
+   ],
+   [
+    51.7,
+    103.65
+   ]
+  ],
+  "Atacamawüste": [
+   [
+    -18.3,
+    -70.35
+   ],
+   [
+    -22,
+    -70.2
+   ],
+   [
+    -26,
+    -70.65
+   ],
+   [
+    -27.5,
+    -70.9
+   ],
+   [
+    -27.5,
+    -69.2
+   ],
+   [
+    -25,
+    -68.5
+   ],
+   [
+    -23.5,
+    -67.9
+   ],
+   [
+    -22.3,
+    -68.0
+   ],
+   [
+    -19.5,
+    -68.9
+   ],
+   [
+    -18.3,
+    -69.8
+   ]
+  ],
+  "Malawisee": [
+   [
+    -9.4,
+    34.0
+   ],
+   [
+    -9.6,
+    34.3
+   ],
+   [
+    -11,
+    34.6
+   ],
+   [
+    -12.5,
+    35.0
+   ],
+   [
+    -14.4,
+    35.3
+   ],
+   [
+    -14.4,
+    34.8
+   ],
+   [
+    -13,
+    34.3
+   ],
+   [
+    -11.5,
+    34.2
+   ],
+   [
+    -10,
+    33.9
+   ]
+  ],
+  "Tanganjikasee": [
+   [
+    -3.3,
+    29.35
+   ],
+   [
+    -4.5,
+    29.1
+   ],
+   [
+    -6,
+    29.15
+   ],
+   [
+    -7,
+    29.75
+   ],
+   [
+    -7.5,
+    30.2
+   ],
+   [
+    -8.8,
+    31.1
+   ],
+   [
+    -8.0,
+    31.2
+   ],
+   [
+    -6.5,
+    30.2
+   ],
+   [
+    -5,
+    29.9
+   ],
+   [
+    -3.8,
+    29.6
+   ]
+  ],
+  "Bay of Fundy": [
+   [
+    45.45,
+    -63.5
+   ],
+   [
+    45.25,
+    -63.5
+   ],
+   [
+    45.05,
+    -64.3
+   ],
+   [
+    45.33,
+    -64.5
+   ],
+   [
+    45.25,
+    -64.8
+   ],
+   [
+    45.03,
+    -65.1
+   ],
+   [
+    44.9,
+    -65.9
+   ],
+   [
+    44.4,
+    -66.4
+   ],
+   [
+    44.7,
+    -66.6
+   ],
+   [
+    45.2,
+    -66.0
+   ],
+   [
+    45.6,
+    -64.95
+   ],
+   [
+    45.9,
+    -64.6
+   ],
+   [
+    45.85,
+    -64.4
+   ],
+   [
+    45.6,
+    -64.55
+   ],
+   [
+    45.35,
+    -64.9
+   ],
+   [
+    45.38,
+    -64.3
+   ]
+  ]
+ },
+ "info_text": {
+  "Hobbiton": "Hobbiton ist ein Filmset auf einer Schaffarm bei Matamata auf der Nordinsel Neuseelands. Hier wurden Szenen für „Der Herr der Ringe“ und „Der Hobbit“ gedreht. Heute kann man das Auenland mit seinen runden Hobbit-Türen besichtigen."
  }
 }

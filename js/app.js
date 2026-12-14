@@ -304,6 +304,7 @@
   /* Große Gebiete (Kreis mit Radius r) und Linien (z. B. Chinesische Mauer) blass einzeichnen */
   function areaSvg(l) {
     if (l.line) return `<polyline class="area-line" points="${l.line.map(([la, lo]) => project(la, lo).map((v) => v.toFixed(2)).join(',')).join(' ')}"/>`;
+    if (l.poly) return `<polygon class="area" points="${l.poly.map(([la, lo]) => project(la, lo).map((v) => v.toFixed(2)).join(',')).join(' ')}"/>`;
     if (!l.r) return '';
     const pts = [];
     for (let b = 0; b < 360; b += 8) pts.push(project(...Object.values(L.destination(l, l.r, b))).map((v) => v.toFixed(2)).join(','));
@@ -486,7 +487,7 @@
   }
 
   /* Extremorte werden als Rätsel gefragt („Wo ist … der höchste Berg der Erde?“), der Name kommt erst beim Auflösen.
-     Nur wenn eine Rätsel-Kategorie (Extremorte, Schauplätze der Geschichte, Superlativ-Städte, Tiere und Pflanzen) mitspielt, zu der der Ort gehört;
+     Nur wenn eine Rätsel-Kategorie (Extremorte, Schauplätze der Geschichte, Superlativ-Städte, Tiere und Pflanzen, Filmschauplätze) mitspielt, zu der der Ort gehört;
      sonst heißt Mount Everest einfach Mount Everest. */
   const RIDDLE = new Set(CATS.filter((c) => c.riddle).map((c) => c.id));
   const qOf = (l) => (l.q && S.game && l.cats.some((c) => RIDDLE.has(c) && S.game.options.categories.includes(c)) ? l.q : null);

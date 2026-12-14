@@ -24,6 +24,7 @@ CATEGORIES = [
     {'id': 'geschichte', 'name': 'Schauplätze der Geschichte', 'icon': '📜', 'riddle': True},
     {'id': 'superstaedte', 'name': 'Superlativ-Städte', 'icon': '🏙️', 'riddle': True},
     {'id': 'lebewesen', 'name': 'Tiere und Pflanzen', 'icon': '🐧', 'riddle': True},
+    {'id': 'filmorte', 'name': 'Filmschauplätze', 'icon': '🎬', 'riddle': True},
 ]
 COUNT = {'nationalparks': 150, 'gebaeude': 200, 'historisch': 130}
 # Höchstzahl je Wikidata-Klasse bei den Gebäuden, damit nicht WM-Stadien und Museen die Liste füllen
@@ -297,6 +298,8 @@ def main():
             e['file'] = man['photos'][e['name']]
         if e['name'] in man.get('lines', {}):
             e['line'], e['r'] = man['lines'][e['name']], 0
+        if e['name'] in man.get('polys', {}):  # lange oder schmale Gebiete: Umriss statt Kreis (innen 0 km)
+            e['poly'] = man['polys'][e['name']]
 
     cn = man.get('country_names', {})
     for e in picked.values():
@@ -319,12 +322,17 @@ def main():
             item['q'] = e['q']
         if e.get('reg'):
             item['reg'] = e['reg']
+        if e.get('poly'):
+            item['poly'] = e['poly']
         tx = texts.get(e.get('dewiki') or '')
         if tx and tx['text']:
             item['wiki'] = tx['title']
             item['info'] = clean_extract(tx['text'])
             for a, b in man.get('info_fix', {}).get(e['name'], []):
                 item['info'] = item['info'].replace(a, b)
+        if e['name'] in man.get('info_text', {}):  # eigener Text, wenn es keinen passenden Artikel gibt
+            item['info'] = man['info_text'][e['name']]
+            item.pop('wiki', None)
         if e['name'] in man.get('facts', {}):
             item['fact'] = man['facts'][e['name']]
         p = info.get(e.get('file') or '') or info.get((e.get('file') or '').replace('_', ' '))

@@ -56,7 +56,7 @@
   }
 
   /* Entfernung eines Tipps zur Sehenswürdigkeit. Große Gebiete (r = Radius in km): zum Rand, drinnen 0.
-     Linien (z. B. Chinesische Mauer): zum nächsten Punkt der Linie. */
+     Linien (z. B. Chinesische Mauer): zum nächsten Punkt der Linie. Umrisse (poly): innen 0 km, sonst zum Rand. */
   function targetKm(g, lm) {
     if (lm.line && lm.line.length > 1) {
       var best = Infinity;
@@ -69,7 +69,28 @@
       }
       return best;
     }
+    if (lm.poly && lm.poly.length > 2) return polyKm(g, lm.poly);
     return Math.max(0, distanceKm(g, lm) - (lm.r || 0));
+  }
+
+  /* Umriss (Liste von [lat, lon]): innen 0 km, sonst Entfernung zum nächsten Randpunkt. */
+  function polyKm(g, P) {
+    var inside = false;
+    for (var i = 0, j = P.length - 1; i < P.length; j = i++) {
+      var yi = P[i][0], xi = P[i][1], yj = P[j][0], xj = P[j][1];
+      if ((yi > g.lat) !== (yj > g.lat) && g.lon < ((xj - xi) * (g.lat - yi)) / (yj - yi) + xi) inside = !inside;
+    }
+    if (inside) return 0;
+    var best = Infinity;
+    for (var k = 0; k < P.length; k++) {
+      var a = P[k], b = P[(k + 1) % P.length];
+      var n = Math.max(1, Math.ceil(distanceKm({ lat: a[0], lon: a[1] }, { lat: b[0], lon: b[1] }) / 5)); // Stützpunkte etwa alle 5 km
+      for (var t = 0; t <= n; t++) {
+        var f = t / n;
+        best = Math.min(best, distanceKm(g, { lat: a[0] + (b[0] - a[0]) * f, lon: a[1] + (b[1] - a[1]) * f }));
+      }
+    }
+    return best;
   }
 
   /* ---------- Kontinente ----------
