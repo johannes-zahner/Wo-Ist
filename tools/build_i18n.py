@@ -65,6 +65,7 @@ ABBR = r'St|Mt|Dr|Mr|Mrs|No|Jr|Sr|Prof|ca|c|vs|approx|Ft|Lt|Gen|Col|Sta|Sto|Av|L
 
 
 def clean_extract(t, lang=''):
+    t = t.replace('\u2011', '-')  # geschützter Bindestrich (z. B. „north\u2011west“) wird in manchen Schriften zum Kästchen
     if lang == 'pt':  # „X (português brasileiro) ou Y (português europeu)“ -> die brasilianische Form
         t = re.sub(r'(?:[^,.()]*? ou )?([^,.()]+?) \(português brasileiro\) ou [^()]*?\(português europeu\)', r'\1', t)
         t = re.sub(r'(?:[^,.()]*? ou )?[^()]*? \(português europeu\) ou ([^,.()]+?) \(português brasileiro\)', r'\1', t)
@@ -238,7 +239,10 @@ def main():
                 e['f'] = mm['fact'][nm]
             if not e.get('w') and outs.get('en', {}).get(nm, {}).get('w'):  # kein Artikel in dieser Sprache: Link zum englischen
                 e['w'] = outs['en'][nm]['w']
-                e['wl'] = 'en'
+                e['wl'] = outs['en'][nm].get('wl', 'en')
+            if not e.get('w') and nm in mm.get('wiki_de', []) and l.get('wiki'):  # nur der deutsche Artikel existiert
+                e['w'] = l['wiki']
+                e['wl'] = 'de'
             out[nm] = e
         outs[lang] = out
         js = '/* Generiert von tools/build_i18n.py – nicht von Hand bearbeiten (Handarbeit: tools/i18n_manual.json). */\n' \

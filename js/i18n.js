@@ -19,7 +19,7 @@
     'cpu.easy': 'leicht', 'cpu.medium': 'mittel', 'cpu.hard': 'schwer',
     'cat.wunder_neu': 'Neue Weltwunder', 'cat.wunder_alt': 'Antike Weltwunder', 'cat.nationalparks': 'Nationalparks', 'cat.naturwunder': 'Naturwunder',
     'cat.gebaeude': 'Bedeutende Gebäude', 'cat.historisch': 'Historische Orte', 'cat.extremorte': 'Extremorte', 'cat.geschichte': 'Schauplätze der Geschichte',
-    'cat.superstaedte': 'Superlativ-Städte', 'cat.lebewesen': 'Tiere und Pflanzen', 'cat.filmorte': 'Filmschauplätze',
+    'cat.superstaedte': 'Superlativ-Städte', 'cat.lebewesen': 'Tiere und Pflanzen', 'cat.filmorte': 'Filmschauplätze', 'cat.erfindungen': 'Erfindungen',
     'reg.eu': 'Europa', 'reg.as': 'Asien', 'reg.af': 'Afrika', 'reg.na': 'Nordamerika', 'reg.sa': 'Südamerika', 'reg.oz': 'Ozeanien',
     'zoom.world': 'Welt', 'zoom.overview': 'Übersicht',
     'km.in': 'drin!', 'km.lt1': '< 1 km', 'and': 'und',
@@ -88,7 +88,7 @@
     'cpu.easy': 'easy', 'cpu.medium': 'medium', 'cpu.hard': 'hard',
     'cat.wunder_neu': 'New Wonders of the World', 'cat.wunder_alt': 'Ancient Wonders', 'cat.nationalparks': 'National Parks', 'cat.naturwunder': 'Natural Wonders',
     'cat.gebaeude': 'Notable Buildings', 'cat.historisch': 'Historic Sites', 'cat.extremorte': 'Extreme Places', 'cat.geschichte': 'Scenes of History',
-    'cat.superstaedte': 'Superlative Cities', 'cat.lebewesen': 'Animals and Plants', 'cat.filmorte': 'Film Locations',
+    'cat.superstaedte': 'Superlative Cities', 'cat.lebewesen': 'Animals and Plants', 'cat.filmorte': 'Film Locations', 'cat.erfindungen': 'Inventions',
     'reg.eu': 'Europe', 'reg.as': 'Asia', 'reg.af': 'Africa', 'reg.na': 'North America', 'reg.sa': 'South America', 'reg.oz': 'Oceania',
     'zoom.world': 'World', 'zoom.overview': 'Overview',
     'km.in': 'inside!', 'km.lt1': '< 1 km', 'and': 'and',
@@ -165,7 +165,7 @@
     'rules.7': '<b>Scoring – kilometres:</b> The kilometres you are off are added up, at most 2000 km per round. Anyone over the limit (2000, 5000 or 15000 km) is out. The last one left wins.',
     'rules.8': '<b>Online:</b> Everyone guesses at the same time on their own device. The answer is revealed as soon as everyone has guessed.',
     'rules.9': '<b>Time per guess</b> (10 or 30 seconds): Before each turn you hand over the iPad and press <b>Go!</b>. When time is up, the pin you have placed counts. If you have not placed one, you finish last in the round (0 points or 2000 km).',
-    'rules.10': '<b>Riddle categories</b> (Extreme Places, Scenes of History, Superlative Cities, Animals and Plants, Film Locations) are asked as a question, e.g. “Where is … the coldest inhabited place on Earth?” or “… the site where the oldest Homo sapiens was found?”. The name is only revealed with the answer.',
+    'rules.10': '<b>Riddle categories</b> (Extreme Places, Scenes of History, Superlative Cities, Animals and Plants, Film Locations, Inventions) are asked as a question, e.g. “Where is … the coldest inhabited place on Earth?” or “… the site where the oldest Homo sapiens was found?”. The name is only revealed with the answer.',
     'rules.11': '<b>Continents:</b> If you choose only one or a few continents, you only get places from there; the map then shows that area.',
     'rules.12': 'After the reveal, <b>ⓘ Learn more</b> shows the photo, interesting facts and, for extreme places, the record.',
     'rules.13': 'Distances are measured along the shortest path over the globe – on the flat map it is curved and runs across the edge of the map when that is closer.',
@@ -186,7 +186,7 @@
     'cpu.easy': 'fácil', 'cpu.medium': 'médio', 'cpu.hard': 'difícil',
     'cat.wunder_neu': 'Novas Maravilhas do Mundo', 'cat.wunder_alt': 'Maravilhas do Mundo Antigo', 'cat.nationalparks': 'Parques Nacionais', 'cat.naturwunder': 'Maravilhas Naturais',
     'cat.gebaeude': 'Edifícios Notáveis', 'cat.historisch': 'Lugares Históricos', 'cat.extremorte': 'Lugares Extremos', 'cat.geschichte': 'Cenários da História',
-    'cat.superstaedte': 'Cidades Superlativas', 'cat.lebewesen': 'Animais e Plantas', 'cat.filmorte': 'Locações de Filmes',
+    'cat.superstaedte': 'Cidades Superlativas', 'cat.lebewesen': 'Animais e Plantas', 'cat.filmorte': 'Locações de Filmes', 'cat.erfindungen': 'Invenções',
     'reg.eu': 'Europa', 'reg.as': 'Ásia', 'reg.af': 'África', 'reg.na': 'América do Norte', 'reg.sa': 'América do Sul', 'reg.oz': 'Oceania',
     'zoom.world': 'Mundo', 'zoom.overview': 'Visão geral',
     'km.in': 'dentro!', 'km.lt1': '< 1 km', 'and': 'e',
@@ -262,7 +262,7 @@
     'rules.7': '<b>Pontuação por quilômetros:</b> os quilômetros de erro são somados, no máximo 2000 km por rodada. Quem passar do limite (2000, 5000 ou 15000 km) está fora. Vence o último que restar.',
     'rules.8': '<b>Online:</b> todos palpitam ao mesmo tempo, cada um no seu aparelho. A resposta é revelada assim que todos tiverem palpitado.',
     'rules.9': '<b>Tempo por palpite</b> (10 ou 30 segundos): antes de cada vez, passe o iPad adiante e aperte <b>Começar!</b>. Quando o tempo acaba, vale o pino que foi colocado. Quem não colocou nenhum fica em último na rodada (0 pontos ou 2000 km).',
-    'rules.10': '<b>Categorias de adivinhação</b> (Lugares Extremos, Cenários da História, Cidades Superlativas, Animais e Plantas, Locações de Filmes) são apresentadas como pergunta, por exemplo “Onde fica … o lugar habitado mais frio da Terra?” ou “… o local onde foi achado o Homo sapiens mais antigo?”. O nome só aparece na resposta.',
+    'rules.10': '<b>Categorias de adivinhação</b> (Lugares Extremos, Cenários da História, Cidades Superlativas, Animais e Plantas, Locações de Filmes, Invenções) são apresentadas como pergunta, por exemplo “Onde fica … o lugar habitado mais frio da Terra?” ou “… o local onde foi achado o Homo sapiens mais antigo?”. O nome só aparece na resposta.',
     'rules.11': '<b>Continentes:</b> quem escolher só um ou alguns continentes recebe apenas lugares de lá; o mapa então mostra essa região.',
     'rules.12': 'Depois da revelação, em <b>ⓘ Saiba mais</b> há a foto, curiosidades e, nos lugares extremos, o recorde.',
     'rules.13': 'A distância é medida pelo caminho mais curto sobre o globo – no mapa plano ele fica curvo e passa pela borda do mapa quando for mais perto.',
@@ -340,7 +340,7 @@
   function applyData(LM) {
     var d = lang === 'de' ? null : DATA[lang];
     LM.forEach(function (l) {
-      var src = l.src || (l.src = { name: l.name, country: l.country, q: l.q, fact: l.fact, info: l.info, wiki: l.wiki });
+      var src = l.src || (l.src = { name: l.name, country: l.country, q: l.q, fact: l.fact, info: l.info, wiki: l.wiki, wikiLang: l.wikiLang || 'de' });
       var o = d && d[src.name];
       l.name = (o && o.n) || src.name;
       l.country = (o && o.c) || src.country;
@@ -348,7 +348,7 @@
       l.fact = (o && o.f) || src.fact;
       l.info = o ? o.i : src.info;
       l.wiki = o && o.w ? o.w : o ? '' : src.wiki;
-      l.wikiLang = o && o.w ? o.wl || lang : o ? '' : 'de'; // wl: Artikel gibt es nur in einer anderen Sprache
+      l.wikiLang = o && o.w ? o.wl || lang : o ? '' : src.wikiLang; // wl: Artikel gibt es nur in einer anderen Sprache
     });
   }
 

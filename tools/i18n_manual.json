@@ -105,7 +105,33 @@
    "Semeru": "Mount Semeru",
    "Mayon": "Mayon Volcano",
    "Namib-Skelettküste-Nationalpark": "Namib-Skeleton Coast National Park",
-   "Cahokia Mounds": "Cahokia Mounds"
+   "Cahokia Mounds": "Cahokia Mounds",
+   "Menlo Park (New Jersey)": "Menlo Park (New Jersey)",
+   "CERN": "CERN",
+   "Meißen": "Meissen",
+   "Berkeley (Gloucestershire)": "Berkeley (Gloucestershire)",
+   "St Mary’s Hospital": "St Mary’s Hospital (London)",
+   "Röntgen-Gedächtnisstätte": "Röntgen Memorial Site (Würzburg)",
+   "Friedrichshafen": "Friedrichshafen",
+   "Augsburg": "Augsburg",
+   "Mannheim": "Mannheim",
+   "Institut Lumière": "Institut Lumière",
+   "Straßburg": "Strasbourg",
+   "Chicago Pile-1": "Chicago Pile-1",
+   "Manchester": "Manchester",
+   "Roslin-Institut": "Roslin Institute",
+   "Billund": "Billund",
+   "Giengen an der Brenz": "Giengen",
+   "Bonn": "Bonn",
+   "Annonay": "Annonay",
+   "Villa Griffone": "Villa Griffone",
+   "Saint-Loup-de-Varennes": "Saint-Loup-de-Varennes",
+   "Groote Schuur Hospital": "Groote Schuur Hospital",
+   "Iron Bridge": "Iron Bridge",
+   "Ikeda (Osaka)": "Ikeda (Osaka)",
+   "Antikythera": "Antikythera",
+   "Bell Labs": "Bell Labs",
+   "Kawarau-Brücke": "Kawarau Bridge"
   },
   "titles": {
    "Tempel der Artemis": "Temple of Artemis",
@@ -123,7 +149,8 @@
    "Terrakotta-Armee": "Terracotta Army",
    "Hell-Creek-Formation (Purgatorius)": "Hell Creek Formation",
    "Hadar (Lucy)": "Lucy (hominid)",
-   "Namib-Skelettküste-Nationalpark": "Skeleton Coast National Park"
+   "Namib-Skelettküste-Nationalpark": "Skeleton Coast National Park",
+   "Kawarau-Brücke": "Kawarau Gorge Suspension Bridge"
   },
   "countries": {
    "Indien": "India",
@@ -375,7 +402,7 @@
    "Serengeti-Nationalpark": "the site of the most famous land migration of mammals: millions of wildebeest, zebras and gazelles travel in a great loop",
    "Carstensz-Pyramide": "the highest mountain in Oceania",
    "Tikal": "the Maya city in the jungle that served as the rebel base in “Star Wars”",
-   "Uruk": "the city from which the oldest known writing tablets come (around 3300 BC)",
+   "Uruk": "the city from which some of the oldest known writing tablets come (around 3300 BC)",
    "Challengertief": "the deepest point of the oceans",
    "Oimjakon": "the coldest permanently inhabited settlement on Earth",
    "Mawsynram": "the wettest place on Earth",
@@ -400,13 +427,40 @@
    "General Sherman Tree": "the tree with the largest trunk volume on Earth",
    "Kola-Bohrung": "the deepest vertically drilled hole on Earth",
    "Bay of Fundy": "the bay with the highest tidal range on Earth",
-   "Sardes": "the capital of the Lydian kingdom, in whose realm the world's first coins were minted around 600 BC",
+   "Sardes": "the capital of the Lydian kingdom, where some of the world’s first coins were minted around 600 BC",
    "Stufenpyramide von Sakkara": "the oldest pyramid in Egypt and the country's first large stone building (around 2650 BC)",
    "Mammoth-Cave-Nationalpark": "the longest cave system on Earth",
    "Qumran": "the site where the Dead Sea Scrolls, the oldest surviving manuscripts of the Hebrew Bible, were found",
    "Tongariro-Nationalpark": "the national park with the volcano that is Mount Doom in “The Lord of the Rings”",
    "Białowieża": "the last great primeval forest in the European lowlands, home of the European bison",
-   "Redwood-Nationalpark": "the national park with the tallest known tree on Earth"
+   "Redwood-Nationalpark": "the national park with the tallest known tree on Earth",
+   "Menlo Park (New Jersey)": "the research lab where Thomas Edison made the light bulb practical in 1879",
+   "CERN": "the research centre near Geneva where Tim Berners-Lee invented the World Wide Web in 1989",
+   "Meißen": "the town where the first European factory for true porcelain was founded in 1710",
+   "Berkeley (Gloucestershire)": "the place in England where Edward Jenner carried out the first scientifically tested smallpox vaccination in 1796",
+   "St Mary’s Hospital": "the hospital in London where Alexander Fleming discovered penicillin in 1928",
+   "Röntgen-Gedächtnisstätte": "the place where, in 1895, Wilhelm Conrad Röntgen discovered the rays later named after him",
+   "Friedrichshafen": "the town on Lake Constance where the first Zeppelin took off in 1900",
+   "Augsburg": "the city where Rudolf Diesel developed the engine named after him in the 1890s",
+   "Mannheim": "the city where Carl Benz applied in 1886 for a patent on his motor car, regarded as the first car in the world",
+   "Institut Lumière": "the place in Lyon where the Lumière brothers developed a film camera and projector in one device in 1895",
+   "Straßburg": "the city where the oldest known printed newspaper in the world appeared in 1605",
+   "Chicago Pile-1": "the place where the world’s first nuclear reactor went into operation in 1942",
+   "Manchester": "the city where the first computer that kept its program in its own memory ran in 1948",
+   "Roslin-Institut": "the research institute near Edinburgh where Dolly the cloned sheep was born in 1996",
+   "Billund": "the small Danish town where today’s LEGO brick was created in 1958",
+   "Giengen an der Brenz": "the town where the company Steiff designed the first teddy bear with jointed arms and legs in 1902",
+   "Bonn": "the city where Hans Riegel invented the gummy bear in 1922 with his “Dancing Bear”",
+   "Annonay": "the small French town where the Montgolfier brothers demonstrated their hot-air balloon in 1783",
+   "Villa Griffone": "the country house near Bologna where Guglielmo Marconi made his first successful radio experiments in 1895",
+   "Saint-Loup-de-Varennes": "the village in Burgundy where Nicéphore Niépce took the oldest surviving photograph in 1826 or 1827",
+   "Groote Schuur Hospital": "the hospital in Cape Town where the first human-to-human heart transplant succeeded in 1967",
+   "Iron Bridge": "the bridge over the Severn that was built in 1779 as the world’s first large bridge made of cast iron",
+   "Gyeongbokgung": "the palace in Seoul where the Korean script Hangul was developed under King Sejong in the 15th century",
+   "Ikeda (Osaka)": "the Japanese city near Osaka where Momofuku Ando invented instant noodles in 1958",
+   "Antikythera": "the island off which sponge divers found, in 1900, a shipwreck with a 2,000-year-old gear-driven calculating device",
+   "Bell Labs": "the research lab in New Jersey where the transistor was invented in 1947",
+   "Kawarau-Brücke": "the bridge in New Zealand where the world’s first permanent commercial bungee jumping site opened in 1988"
   },
   "fact": {
    "Petra": "The famous façade, the “Treasury”, is known from “Indiana Jones and the Last Crusade”.",
@@ -443,7 +497,7 @@
    "Schlacht bei Hastings": "The Normans won on 14 October 1066. The battle is depicted on the Bayeux Tapestry, which is about 70 m long.",
    "Thermopylen": "The name means “hot gates” – after the warm springs there. King Leonidas and his men held up the Persian army for several days.",
    "Berliner Mauer": "The wall around West Berlin was about 155 km long. On 9 November 1989 the border opened.",
-   "Kitty Hawk": "The first flight on 17 December 1903 lasted 12 seconds and covered 37 m. Today a memorial stands there.",
+   "Kitty Hawk": "The first flight on 17 December 1903 lasted 12 seconds and covered 37 m. It took off in what is now Kill Devil Hills, about 6 km south of Kitty Hawk; a memorial stands there.",
    "Dealey Plaza": "On 22 November 1963 John F. Kennedy was hit here in his car. The case still fuels conspiracy theories today.",
    "Ground Zero": "The Twin Towers of the World Trade Center stood here. Today two reflecting pools with the names of the victims commemorate them.",
    "Lutherstadt Wittenberg": "The posting of the theses is regarded as the beginning of the Reformation. The Castle Church is a UNESCO World Heritage Site.",
@@ -460,7 +514,7 @@
    "Chengdu": "Merchants in Sichuan first used promissory notes; from about 1024 the state issued paper money: the “jiaozi”.",
    "Siena": "The bank Monte dei Paschi di Siena was founded in 1472 and still exists today.",
    "Amsterdam": "The Dutch East India Company issued the first freely tradable shares in 1602.",
-   "Mainz": "The famous Gutenberg Bible was produced around 1455. The Gutenberg Museum in Mainz is getting a new home at the moment; until then there is an exhibition in the Natural History Museum.",
+   "Mainz": "The famous Gutenberg Bible was produced around 1455. The Gutenberg Museum in Mainz is closed because of a planned new building; until then an exhibition in the Natural History Museum shows its most important pieces.",
    "Bologna": "The University of Bologna is considered to have been founded in 1088 and has never closed since.",
    "Chauvet-Höhle": "It was only discovered in 1994 and is so well preserved because a rockfall sealed the entrance. Visitors are not allowed in; there is a replica.",
    "Olympia": "The Olympic flame for the modern Games is still lit here today.",
@@ -513,7 +567,7 @@
    "Serengeti-Nationalpark": "About 1.5 million wildebeest and hundreds of thousands of zebras and gazelles migrate through Tanzania and Kenya every year.",
    "Carstensz-Pyramide": "4,884 m high, on the island of New Guinea – with small glaciers, almost on the equator.",
    "Tikal": "The tall temples rise out of the rainforest. In “Star Wars” (1977) it plays the base on the moon Yavin 4.",
-   "Uruk": "The first clay tablets recorded counts and supplies – so writing came about for bookkeeping.",
+   "Uruk": "The earliest clay tablets recorded counts and supplies – so writing probably came about for bookkeeping.",
    "Challengertief": "About 10,900 m deep in the Mariana Trench. Mount Everest would disappear in it – with 2 km of water above it.",
    "Oimjakon": "−67.7 °C was measured here. In winter cars often stay running all day, because otherwise they would not start again.",
    "Mawsynram": "On average almost 12,000 mm of rain falls per year – about 15 times as much as in Germany.",
@@ -538,13 +592,40 @@
    "General Sherman Tree": "A giant sequoia, 84 m tall and about 2,200 years old (estimate). By volume of wood it is the largest tree on Earth.",
    "Kola-Bohrung": "12,262 m deep, drilled until 1989 – the hole is only 23 cm wide.",
    "Bay of Fundy": "Between low and high tide the water rises by up to 16 m – as high as a five-storey house.",
-   "Sardes": "The first coins were made of electrum, a natural gold-silver alloy. The Lydian king Croesus was proverbially rich.",
+   "Sardes": "The earliest coins were made of electrum, a natural gold-silver alloy. The Lydian king Croesus was proverbially rich.",
    "Stufenpyramide von Sakkara": "The architect Imhotep stacked six steps of stone on top of each other. The pyramid is about 62 m high.",
    "Mammoth-Cave-Nationalpark": "Over 680 km of passages have already been surveyed, and new ones are still being found.",
    "Qumran": "A shepherd boy found the first scrolls in a cave in 1947. They are about 2,000 years old.",
    "Tongariro-Nationalpark": "The volcano Ngauruhoe plays Mount Doom in the film. The park is a UNESCO World Heritage Site.",
    "Białowieża": "The forest lies on the border between Poland and Belarus. The European bison, Europe's heaviest land animal, had been wiped out in the wild and was reintroduced here.",
-   "Redwood-Nationalpark": "The coast redwood “Hyperion” is about 116 m tall. Exactly where it stands is kept secret."
+   "Redwood-Nationalpark": "The coast redwood “Hyperion” is about 116 m tall. Exactly where it stands is kept secret.",
+   "Menlo Park (New Jersey)": "Edison called his lab an “invention factory”. In October 1879 a lamp with a carbon filament burned here for more than 13 hours straight. As early as 1877 he had built the phonograph here – the first device that could record sound and play it back.",
+   "CERN": "The first web server was a computer with a note on it: “This machine is a server. DO NOT POWER IT DOWN!” In 1993 CERN made the technology free for everyone. Today it is also home to the world’s largest particle accelerator.",
+   "Meißen": "Before that, true porcelain was only known from Asia. The alchemist Johann Friedrich Böttger was supposed to make gold and instead found, together with Ehrenfried Walther von Tschirnhaus, the recipe for European porcelain (1708). In 1710 the factory was founded in the Albrechtsburg castle in Meissen. The trademark is a pair of crossed blue swords.",
+   "Berkeley (Gloucestershire)": "Jenner vaccinated eight-year-old James Phipps with cowpox and so protected him from the dangerous real smallpox. The word “vaccine” comes from the Latin “vacca”, meaning cow. In 1980 the WHO declared smallpox eradicated.",
+   "St Mary’s Hospital": "Fleming found a mould on a forgotten culture of bacteria that killed the bacteria all around it. That became penicillin – one of the world’s most important antibiotics. In 1945 he shared the Nobel Prize in Medicine for it with Howard Florey and Ernst Chain.",
+   "Röntgen-Gedächtnisstätte": "Röntgen called them “X-rays” because he did not know what they were. His first X-ray picture showed the hand of his wife Bertha with her wedding ring. In 1901 he received the first Nobel Prize in Physics.",
+   "Friedrichshafen": "The first Zeppelin, “LZ 1”, was 128 m long and flew for about 18 minutes over Lake Constance on 2 July 1900. Later, Zeppelins even carried passengers across the Atlantic.",
+   "Augsburg": "Diesel’s first test engine was built in 1893 at the Augsburg machine works, which later became MAN. At the 1900 World’s Fair in Paris, a diesel engine even ran on peanut oil.",
+   "Mannheim": "In 1888 Bertha Benz, without her husband’s knowledge, drove with her two sons from Mannheim to Pforzheim – about 100 km, the first long-distance trip in a car. She bought the fuel at a pharmacy in Wiesloch.",
+   "Institut Lumière": "Their first film shows workers leaving the Lumière factory and lasts less than a minute. On 28 December 1895 they showed their films to paying guests in a Paris café – a famous starting point for cinema.",
+   "Straßburg": "The printer Johann Carolus had previously sold handwritten newsletters. With his printed “Relation” this became faster and cheaper. In 2005 the World Association of Newspapers recognised it as the world’s first newspaper.",
+   "Chicago Pile-1": "On 2 December 1942 Enrico Fermi achieved the first self-sustaining chain reaction here. The reactor stood under the grandstand of a sports field and was made of graphite blocks and uranium.",
+   "Manchester": "The “Manchester Baby” filled a whole room. Its first program spent 52 minutes searching for the largest divisor of 262,144 (other than the number itself) – for today’s computers that would be over in the blink of an eye.",
+   "Roslin-Institut": "Dolly was the first mammal cloned from a body cell of an adult animal. She lived until 2003; today she is on display, stuffed, in the National Museum of Scotland in Edinburgh. In 2011 the institute moved to a new building on the Easter Bush campus.",
+   "Billund": "The name LEGO comes from the Danish “leg godt” – “play well”. Bricks from 1958 still fit the newest ones today. Billund is also home to the first Legoland (1968).",
+   "Giengen an der Brenz": "The name “Teddy” goes back to US President Theodore “Teddy” Roosevelt. Steiff animals can be recognised by the “button in the ear”. Margarete Steiff founded the company in 1880 – at first she sewed clothing.",
+   "Bonn": "The name Haribo stands for “HAns RIegel BOnn”. The first Dancing Bear was bigger and softer than today’s Goldbears, which have had that name since 1960.",
+   "Annonay": "The balloon, made of linen and paper, rose for about ten minutes on 4 June 1783. In September 1783 a sheep, a duck and a rooster were the first passengers, and soon afterwards the first humans flew in Paris.",
+   "Villa Griffone": "The 21-year-old Marconi transmitted here over more than a kilometre, even over a hill. In 1901 he sent a signal across the Atlantic, and in 1909 he received the Nobel Prize in Physics.",
+   "Saint-Loup-de-Varennes": "The picture shows the view from a window of Niépce’s country house onto roofs and a courtyard. The exposure took many hours. Today the original is in Texas (USA).",
+   "Groote Schuur Hospital": "Surgeon Christiaan Barnard transplanted the heart of a young woman who had died in an accident into the patient Louis Washkansky. Washkansky lived another 18 days.",
+   "Iron Bridge": "It is made of about 380 tonnes of cast iron and gave the village of Ironbridge its name. The area is regarded as the cradle of industrialisation and is a UNESCO World Heritage Site.",
+   "Gyeongbokgung": "Here the script Hangul was developed around 1443 under King Sejong. It has only 24 basic letters; the shapes of the basic consonants imitate the position of the tongue, mouth, teeth and throat when speaking. Hangul Day on 9 October is a public holiday in South Korea.",
+   "Ikeda (Osaka)": "Ando tinkered in a shed behind his house: the noodles are fried and dried, so hot water is all that is needed. In 1971 he invented “Cup Noodles” in a cup. Ikeda has its own museum about it.",
+   "Antikythera": "The “Antikythera mechanism” has bronze gears and calculated the movements of the Sun and Moon as well as eclipses. Nothing so complicated appears again until centuries later, in mechanical clocks. Today it is in the National Archaeological Museum in Athens.",
+   "Bell Labs": "The transistor is the tiny switch in every computer and phone. Today a single chip holds billions of them. In 1956 Bardeen, Brattain and Shockley received the Nobel Prize in Physics for it.",
+   "Kawarau-Brücke": "The New Zealander A. J. Hackett turned bungee jumping into a business after jumping off the Eiffel Tower in 1987. The bridge is about 43 m high."
   },
   "info": {
    "Mount Rushmore": "The Mount Rushmore National Memorial is a monument completed in 1941, made up of monumental portrait heads of the four US presidents regarded, up to the time it was made, as the most important and symbolic. Each portrait is 18 metres high.",
@@ -554,7 +635,9 @@
    "Point Nemo": "Point Nemo is the oceanic pole of inaccessibility: the point in the ocean farthest from any land. It lies in the South Pacific at about 48°52′ S, 123°23′ W.",
    "Kontinentaler Pol der Unzugänglichkeit": "The Eurasian pole of inaccessibility is the point on land farthest from any ocean. It lies in the Dzungarian Basin of Xinjiang in north-west China.",
    "Namib-Skelettküste-Nationalpark": "The Namib-Skeleton Coast National Park is the largest protected area in Namibia and the eighth largest in the world. It was created in 2010 by merging the Skeleton Coast, Namib-Naukluft, Sperrgebiet and Dorob national parks, the Fish River Canyon and the Meob-Chamais marine protected area, and it is part of the transboundary Iona-Skeleton Coast park.",
-   "Nationalpark Coiba": "Coiba National Park is a national park off the Pacific coast of Panama, in the Gulf of Chiriquí. It is named after Coiba, the largest island in Central America (494 km²), which forms part of the park."
+   "Nationalpark Coiba": "Coiba National Park is a national park off the Pacific coast of Panama, in the Gulf of Chiriquí. It is named after Coiba, the largest island in Central America (494 km²), which forms part of the park.",
+   "Kawarau-Brücke": "The Kawarau Bridge is an old suspension bridge over the Kawarau River near Queenstown on the South Island of New Zealand. It was built in 1880. In 1988 the world’s first permanent commercial bungee jumping site opened here.",
+   "Villa Griffone": "Villa Griffone is a country estate in Emilia-Romagna, in the small village of Pontecchio Marconi between Bologna and Sasso Marconi. It gained importance as the family home of the Italian radio pioneer Guglielmo Marconi. From the upper floor of the house, Guglielmo and his brother Alfonso carried out the first experiments with radio waves from 1895."
   },
   "edits": {
    "Kauaʻi": [
@@ -698,8 +781,39 @@
      "third tallest volcano mountain",
      "third-tallest volcano"
     ]
+   ],
+   "Annonay": [
+    [
+     " Other communes in the Ardèche department are Aubenas, Guilherand-Granges, and Tournon-sur-Rhône.",
+     " The Montgolfier brothers demonstrated their hot-air balloon here in 1783."
+    ]
+   ],
+   "Kitty Hawk": [
+    [
+     "commemorates Wright Flyer; the first successful",
+     "commemorates the first successful"
+    ]
+   ],
+   "Giengen an der Brenz": [
+    [
+     "Margarete Steiff corporation, who invented the teddy bear.",
+     "Margarete Steiff company, famous for its teddy bears."
+    ]
+   ],
+   "Ikeda (Osaka)": [
+    [
+     "49723 households",
+     "49,723 households"
+    ],
+    [
+     "4700 persons per km2",
+     "4,700 persons per km²"
+    ]
    ]
-  }
+  },
+  "wiki_de": [
+   "Villa Griffone"
+  ]
  },
  "pt": {
   "names": {
@@ -871,7 +985,33 @@
    "Nationalpark Band-e-Amir": "Parque Nacional Band-e Amir",
    "Nationalpark Unterirdischer Fluss bei Puerto-Princesa": "Parque Nacional do Rio Subterrâneo de Puerto Princesa",
    "Madagaskar": "Madagascar",
-   "Taktshang": "Mosteiro de Taktsang"
+   "Taktshang": "Mosteiro de Taktsang",
+   "Menlo Park (New Jersey)": "Menlo Park (Nova Jersey)",
+   "CERN": "CERN",
+   "Meißen": "Meissen",
+   "Berkeley (Gloucestershire)": "Berkeley (Gloucestershire)",
+   "St Mary’s Hospital": "St Mary’s Hospital (Londres)",
+   "Röntgen-Gedächtnisstätte": "Memorial Röntgen (Würzburg)",
+   "Friedrichshafen": "Friedrichshafen",
+   "Augsburg": "Augsburgo",
+   "Mannheim": "Mannheim",
+   "Institut Lumière": "Instituto Lumière",
+   "Straßburg": "Estrasburgo",
+   "Chicago Pile-1": "Chicago Pile-1",
+   "Manchester": "Manchester",
+   "Roslin-Institut": "Instituto Roslin",
+   "Billund": "Billund",
+   "Giengen an der Brenz": "Giengen",
+   "Bonn": "Bonn",
+   "Annonay": "Annonay",
+   "Villa Griffone": "Villa Griffone",
+   "Saint-Loup-de-Varennes": "Saint-Loup-de-Varennes",
+   "Groote Schuur Hospital": "Hospital Groote Schuur",
+   "Iron Bridge": "Iron Bridge",
+   "Ikeda (Osaka)": "Ikeda (Osaka)",
+   "Antikythera": "Anticítera",
+   "Bell Labs": "Bell Labs",
+   "Kawarau-Brücke": "Ponte Kawarau"
   },
   "titles": {
    "Nürnberg": "Julgamentos de Nuremberga",
@@ -1130,7 +1270,7 @@
    "Serengeti-Nationalpark": "o local da mais famosa migração terrestre de mamíferos: milhões de gnus, zebras e gazelas se deslocam em círculo",
    "Carstensz-Pyramide": "a montanha mais alta da Oceania",
    "Tikal": "a cidade maia na selva que serviu de base rebelde em “Star Wars”",
-   "Uruk": "a cidade de onde vêm as mais antigas tábuas de escrita conhecidas (por volta de 3300 a.C.)",
+   "Uruk": "a cidade de onde vêm algumas das mais antigas tábuas de escrita conhecidas (por volta de 3300 a.C.)",
    "Challengertief": "o ponto mais profundo dos oceanos",
    "Oimjakon": "o povoado permanentemente habitado mais frio da Terra",
    "Mawsynram": "o lugar mais chuvoso da Terra",
@@ -1155,13 +1295,40 @@
    "General Sherman Tree": "a árvore com o maior volume de tronco da Terra",
    "Kola-Bohrung": "o furo vertical mais profundo da Terra",
    "Bay of Fundy": "a baía com a maior amplitude de maré da Terra",
-   "Sardes": "a capital do reino da Lídia, em cujo território foram cunhadas as primeiras moedas do mundo por volta de 600 a.C.",
+   "Sardes": "a capital do reino da Lídia, onde foram cunhadas, por volta de 600 a.C., algumas das primeiras moedas do mundo",
    "Stufenpyramide von Sakkara": "a mais antiga pirâmide do Egito e a primeira grande construção de pedra do país (por volta de 2650 a.C.)",
    "Mammoth-Cave-Nationalpark": "o maior sistema de cavernas da Terra",
    "Qumran": "o local onde foram achados os Manuscritos do Mar Morto, os mais antigos textos bíblicos conservados",
    "Tongariro-Nationalpark": "o parque nacional com o vulcão que é a Montanha da Perdição em “O Senhor dos Anéis”",
    "Białowieża": "a última grande floresta primitiva da planície europeia, lar dos bisões-europeus",
-   "Redwood-Nationalpark": "o parque nacional com a árvore mais alta conhecida da Terra"
+   "Redwood-Nationalpark": "o parque nacional com a árvore mais alta conhecida da Terra",
+   "Menlo Park (New Jersey)": "o laboratório de pesquisa onde Thomas Edison tornou a lâmpada elétrica viável para o uso diário, em 1879",
+   "CERN": "o centro de pesquisa perto de Genebra onde Tim Berners-Lee inventou a World Wide Web, em 1989",
+   "Meißen": "a cidade onde foi fundada, em 1710, a primeira manufatura da Europa de porcelana verdadeira",
+   "Berkeley (Gloucestershire)": "o lugar na Inglaterra onde Edward Jenner aplicou, em 1796, a primeira vacina contra a varíola testada cientificamente",
+   "St Mary’s Hospital": "o hospital em Londres onde Alexander Fleming descobriu a penicilina, em 1928",
+   "Röntgen-Gedächtnisstätte": "o lugar onde Wilhelm Conrad Röntgen descobriu, em 1895, os raios que mais tarde receberam o nome dele",
+   "Friedrichshafen": "a cidade às margens do Lago de Constança onde o primeiro zepelim decolou, em 1900",
+   "Augsburg": "a cidade onde Rudolf Diesel desenvolveu, na década de 1890, o motor que leva seu nome",
+   "Mannheim": "a cidade onde Carl Benz pediu, em 1886, a patente de seu veículo motorizado, considerado o primeiro automóvel do mundo",
+   "Institut Lumière": "o lugar em Lyon onde os irmãos Lumière desenvolveram, em 1895, câmera e projetor de cinema num só aparelho",
+   "Straßburg": "a cidade onde foi publicado, em 1605, o jornal impresso mais antigo que se conhece",
+   "Chicago Pile-1": "o lugar onde entrou em operação, em 1942, o primeiro reator nuclear do mundo",
+   "Manchester": "a cidade onde, em 1948, funcionou o primeiro computador que guardava o programa na própria memória",
+   "Roslin-Institut": "o instituto de pesquisa perto de Edimburgo onde nasceu, em 1996, a ovelha clonada Dolly",
+   "Billund": "a pequena cidade dinamarquesa onde nasceu, em 1958, a peça de LEGO de hoje",
+   "Giengen an der Brenz": "a cidade onde a empresa Steiff projetou, em 1902, o primeiro ursinho de pelúcia com braços e pernas articulados",
+   "Bonn": "a cidade onde Hans Riegel inventou, em 1922, o ursinho de goma com o “Urso Dançarino”",
+   "Annonay": "a pequena cidade francesa onde os irmãos Montgolfier demonstraram, em 1783, seu balão de ar quente",
+   "Villa Griffone": "a casa de campo perto de Bolonha onde Guglielmo Marconi fez, em 1895, seus primeiros testes de rádio bem-sucedidos",
+   "Saint-Loup-de-Varennes": "o vilarejo na Borgonha onde Nicéphore Niépce fez, em 1826 ou 1827, a fotografia mais antiga que se conservou",
+   "Groote Schuur Hospital": "o hospital na Cidade do Cabo onde foi feito com sucesso, em 1967, o primeiro transplante de coração entre seres humanos",
+   "Iron Bridge": "a ponte sobre o rio Severn que foi construída em 1779 como a primeira grande ponte de ferro fundido do mundo",
+   "Gyeongbokgung": "o palácio em Seul onde foi desenvolvida, no século XV, sob o rei Sejong, a escrita coreana hangul",
+   "Ikeda (Osaka)": "a cidade japonesa perto de Osaka onde Momofuku Ando inventou o macarrão instantâneo, em 1958",
+   "Antikythera": "a ilha ao largo da qual mergulhadores de esponjas encontraram, em 1900, um naufrágio com um aparelho de cálculo de 2 mil anos, com engrenagens",
+   "Bell Labs": "o laboratório de pesquisa em Nova Jersey onde o transistor foi inventado, em 1947",
+   "Kawarau-Brücke": "a ponte na Nova Zelândia onde, em 1988, começou a funcionar o primeiro local de bungee jump comercial permanente do mundo"
   },
   "fact": {
    "Petra": "A famosa fachada, o “Tesouro”, aparece em “Indiana Jones e a Última Cruzada”.",
@@ -1198,7 +1365,7 @@
    "Schlacht bei Hastings": "Os normandos venceram em 14 de outubro de 1066. A batalha aparece na Tapeçaria de Bayeux, que tem cerca de 70 m de comprimento.",
    "Thermopylen": "O nome significa “portas quentes” – por causa das fontes termais do local. O rei Leônidas e seus homens seguraram o exército persa por alguns dias.",
    "Berliner Mauer": "O muro em volta de Berlim Ocidental tinha cerca de 155 km. Em 9 de novembro de 1989, a fronteira foi aberta.",
-   "Kitty Hawk": "O primeiro voo, em 17 de dezembro de 1903, durou 12 segundos e cobriu 37 m. Hoje há um monumento no local.",
+   "Kitty Hawk": "O primeiro voo, em 17 de dezembro de 1903, durou 12 segundos e percorreu 37 m. A decolagem foi no atual Kill Devil Hills, cerca de 6 km ao sul de Kitty Hawk; lá há um monumento.",
    "Dealey Plaza": "Em 22 de novembro de 1963, John F. Kennedy foi atingido aqui, dentro do seu carro. O caso alimenta teorias da conspiração até hoje.",
    "Ground Zero": "Aqui ficavam as Torres Gêmeas do World Trade Center. Hoje dois espelhos d’água com os nomes das vítimas as recordam.",
    "Lutherstadt Wittenberg": "A afixação das teses é considerada o início da Reforma. A Igreja do Castelo é Patrimônio Mundial da UNESCO.",
@@ -1215,7 +1382,7 @@
    "Chengdu": "Comerciantes de Sichuan usavam primeiro promissórias; a partir de cerca de 1024, o Estado emitiu papel-moeda: o “jiaozi”.",
    "Siena": "O banco Monte dei Paschi di Siena foi fundado em 1472 e existe até hoje.",
    "Amsterdam": "A Companhia Holandesa das Índias Orientais emitiu em 1602 as primeiras ações que podiam ser negociadas livremente.",
-   "Mainz": "A famosa Bíblia de Gutenberg surgiu por volta de 1455. O Museu Gutenberg de Mainz está ganhando um novo prédio; até lá há uma exposição no Museu de História Natural.",
+   "Mainz": "A famosa Bíblia de Gutenberg surgiu por volta de 1455. O Museu Gutenberg de Mainz está fechado por causa de um novo prédio planejado; até lá, uma exposição no Museu de História Natural mostra suas peças mais importantes.",
    "Bologna": "A Universidade de Bolonha é considerada fundada em 1088 e nunca fechou desde então.",
    "Chauvet-Höhle": "Foi descoberta só em 1994 e é tão bem conservada porque um desabamento de rochas selou a entrada. Visitantes não podem entrar; existe uma réplica.",
    "Olympia": "É aqui que, até hoje, se acende a chama olímpica para os Jogos modernos.",
@@ -1268,7 +1435,7 @@
    "Serengeti-Nationalpark": "Cerca de 1,5 milhão de gnus e centenas de milhares de zebras e gazelas migram todo ano pela Tanzânia e pelo Quênia.",
    "Carstensz-Pyramide": "4.884 m de altura, na ilha da Nova Guiné – com pequenas geleiras, quase no equador.",
    "Tikal": "Os altos templos se erguem acima da floresta. Em “Star Wars” (1977) ela faz o papel da base na lua Yavin 4.",
-   "Uruk": "As primeiras tábuas de argila registravam contagens e estoques – ou seja, a escrita surgiu para a contabilidade.",
+   "Uruk": "As tábuas de argila mais antigas registravam contagens e estoques – ou seja, a escrita provavelmente surgiu para a contabilidade.",
    "Challengertief": "Cerca de 10.900 m de profundidade, na Fossa das Marianas. O Monte Everest sumiria nela – com 2 km de água por cima.",
    "Oimjakon": "Aqui foram medidos −67,7 °C. No inverno, os carros costumam ficar ligados o dia todo, porque senão não pegam mais.",
    "Mawsynram": "Em média caem quase 12.000 mm de chuva por ano – cerca de 15 vezes mais do que na Alemanha.",
@@ -1293,13 +1460,40 @@
    "General Sherman Tree": "Uma sequoia-gigante, com 84 m de altura e cerca de 2.200 anos (estimativa). Em volume de madeira, é a maior árvore da Terra.",
    "Kola-Bohrung": "12.262 m de profundidade, perfurado até 1989 – o furo tem só 23 cm de largura.",
    "Bay of Fundy": "Entre a maré baixa e a alta, a água sobe até 16 m – a altura de um prédio de cinco andares.",
-   "Sardes": "As primeiras moedas eram de eletro, uma liga natural de ouro e prata. O rei lídio Creso era proverbialmente rico.",
+   "Sardes": "As moedas mais antigas eram de eletro, uma liga natural de ouro e prata. O rei lídio Creso era proverbialmente rico.",
    "Stufenpyramide von Sakkara": "O arquiteto Imhotep empilhou seis degraus de pedra. A pirâmide tem cerca de 62 m de altura.",
    "Mammoth-Cave-Nationalpark": "Mais de 680 km de galerias já foram mapeados, e novas ainda são encontradas.",
    "Qumran": "Um menino pastor achou os primeiros rolos numa caverna em 1947. Eles têm cerca de 2.000 anos.",
    "Tongariro-Nationalpark": "O vulcão Ngauruhoe faz o papel da Montanha da Perdição no filme. O parque é Patrimônio Mundial da UNESCO.",
    "Białowieża": "A floresta fica na fronteira entre a Polônia e a Bielorrússia. O bisão-europeu, o maior animal terrestre da Europa, estava extinto na natureza e foi reintroduzido aqui.",
-   "Redwood-Nationalpark": "A sequoia-vermelha “Hyperion” tem cerca de 116 m de altura. Onde exatamente ela fica é mantido em segredo."
+   "Redwood-Nationalpark": "A sequoia-vermelha “Hyperion” tem cerca de 116 m de altura. Onde exatamente ela fica é mantido em segredo.",
+   "Menlo Park (New Jersey)": "Edison chamava seu laboratório de “fábrica de invenções”. Em outubro de 1879, uma lâmpada com filamento de carbono ficou acesa aqui por mais de 13 horas seguidas. Já em 1877 ele havia construído aqui o fonógrafo – o primeiro aparelho capaz de gravar sons e reproduzi-los.",
+   "CERN": "O primeiro servidor web era um computador com um bilhete: “Esta máquina é um servidor. NÃO DESLIGUE!” Em 1993, o CERN liberou a tecnologia para todos. Hoje também fica lá o maior acelerador de partículas do mundo.",
+   "Meißen": "Antes disso, só se conhecia a verdadeira porcelana vinda da Ásia. O alquimista Johann Friedrich Böttger deveria fazer ouro e, em vez disso, descobriu com Ehrenfried Walther von Tschirnhaus a receita da porcelana europeia (1708). Em 1710, a manufatura foi fundada no castelo Albrechtsburg, em Meissen. A marca registrada são as espadas azuis cruzadas.",
+   "Berkeley (Gloucestershire)": "Jenner vacinou o menino James Phipps, de oito anos, com varíola bovina e o protegeu assim da perigosa varíola humana. A palavra “vacina” vem do latim “vacca”, que significa vaca. Em 1980, a OMS declarou a varíola erradicada.",
+   "St Mary’s Hospital": "Fleming encontrou, numa cultura de bactérias esquecida, um bolor que matava as bactérias ao redor. Disso surgiu a penicilina – um dos antibióticos mais importantes do mundo. Por isso ele recebeu, em 1945, com Howard Florey e Ernst Chain, o Prêmio Nobel de Medicina.",
+   "Röntgen-Gedächtnisstätte": "Röntgen os chamou de “raios X” porque não sabia o que eram. Sua primeira radiografia mostrou a mão de sua esposa Bertha com a aliança. Em 1901 ele recebeu o primeiro Prêmio Nobel de Física.",
+   "Friedrichshafen": "O primeiro zepelim, o “LZ 1”, tinha 128 m de comprimento e voou cerca de 18 minutos sobre o Lago de Constança, em 2 de julho de 1900. Mais tarde, zepelins chegaram a levar passageiros através do Atlântico.",
+   "Augsburg": "O primeiro motor de testes de Diesel foi construído em 1893 na fábrica de máquinas de Augsburgo, que mais tarde virou a MAN. Na Exposição Universal de 1900, em Paris, um motor a diesel funcionou até com óleo de amendoim.",
+   "Mannheim": "Em 1888, Bertha Benz, sem o marido saber, foi de automóvel com os dois filhos de Mannheim a Pforzheim – cerca de 100 km, a primeira viagem longa de automóvel. O combustível ela comprou numa farmácia em Wiesloch.",
+   "Institut Lumière": "O primeiro filme deles mostra operários saindo da fábrica Lumière e dura menos de um minuto. Em 28 de dezembro de 1895, eles exibiram seus filmes para convidados pagantes num café de Paris – um famoso marco inicial do cinema.",
+   "Straßburg": "O impressor Johann Carolus antes vendia cartas de notícias manuscritas. Com sua “Relation” impressa, isso ficou mais rápido e barato. Em 2005, a Associação Mundial de Jornais a reconheceu como o primeiro jornal do mundo.",
+   "Chicago Pile-1": "Em 2 de dezembro de 1942, Enrico Fermi realizou aqui a primeira reação em cadeia autossustentada. O reator ficava sob a arquibancada de um campo esportivo e era feito de blocos de grafite e urânio.",
+   "Manchester": "O “Manchester Baby” ocupava uma sala inteira. Seu primeiro programa procurou por 52 minutos o maior divisor de 262.144 (sem contar o próprio número) – para os computadores de hoje, isso seria um instante.",
+   "Roslin-Institut": "Dolly foi o primeiro mamífero clonado a partir de uma célula do corpo de um animal adulto. Ela viveu até 2003; hoje está empalhada no Museu Nacional da Escócia, em Edimburgo. Em 2011, o instituto se mudou para um prédio novo no campus Easter Bush.",
+   "Billund": "O nome LEGO vem do dinamarquês “leg godt” – “brinque bem”. Peças de 1958 ainda se encaixam nas mais novas. Em Billund fica também a primeira Legoland (1968).",
+   "Giengen an der Brenz": "O nome “Teddy” vem do presidente americano Theodore “Teddy” Roosevelt. Os bichos da Steiff são reconhecidos pelo “botão na orelha”. A empresa foi fundada por Margarete Steiff em 1880 – no começo, ela costurava roupas.",
+   "Bonn": "O nome Haribo vem de “HAns RIegel BOnn”. O primeiro Urso Dançarino era maior e mais macio do que os ursinhos de ouro (Goldbären) de hoje, que têm esse nome desde 1960.",
+   "Annonay": "O balão de linho e papel subiu por cerca de dez minutos em 4 de junho de 1783. Em setembro de 1783, uma ovelha, um pato e um galo foram os primeiros passageiros, e logo depois voaram em Paris as primeiras pessoas.",
+   "Villa Griffone": "O jovem Marconi, de 21 anos, transmitiu aqui a uma distância de mais de um quilômetro, até por cima de uma colina. Em 1901 enviou um sinal através do Atlântico, e em 1909 recebeu o Prêmio Nobel de Física.",
+   "Saint-Loup-de-Varennes": "A imagem mostra a vista de uma janela da casa de campo de Niépce, com telhados e um pátio. A exposição durou muitas horas. Hoje o original está no Texas (EUA).",
+   "Groote Schuur Hospital": "O cirurgião Christiaan Barnard implantou no paciente Louis Washkansky o coração de uma jovem que morrera num acidente. Washkansky viveu mais 18 dias.",
+   "Iron Bridge": "Ela é feita de cerca de 380 toneladas de ferro fundido e deu nome à vila de Ironbridge. A região é considerada o berço da industrialização e é Patrimônio Mundial da UNESCO.",
+   "Gyeongbokgung": "Aqui foi desenvolvida, por volta de 1443, sob o rei Sejong, a escrita hangul. Ela tem apenas 24 letras básicas; as formas das consoantes básicas imitam a posição da língua, da boca, dos dentes e da garganta ao falar. O Dia do Hangul, 9 de outubro, é feriado na Coreia do Sul.",
+   "Ikeda (Osaka)": "Ando fez experiências num galpão atrás de sua casa: o macarrão é frito e secado, e basta água quente para prepará-lo. Em 1971 ele inventou o “Cup Noodles”, no copinho. Em Ikeda há um museu só sobre isso.",
+   "Antikythera": "O “Mecanismo de Anticítera” tem engrenagens de bronze e calculava o movimento do Sol e da Lua, além de eclipses. Algo tão complicado só voltou a aparecer séculos depois: nos relógios mecânicos. Hoje ele está no Museu Arqueológico Nacional de Atenas.",
+   "Bell Labs": "O transistor é o minúsculo interruptor de todo computador e celular. Hoje, um único chip tem bilhões deles. Em 1956, Bardeen, Brattain e Shockley receberam por isso o Prêmio Nobel de Física.",
+   "Kawarau-Brücke": "O neozelandês A. J. Hackett transformou o bungee jump em negócio depois de saltar da Torre Eiffel, em 1987. A ponte tem cerca de 43 m de altura."
   },
   "info": {
    "Pyramiden von Gizeh": "As Pirâmides de Gizé, no Egito, estão entre as construções mais conhecidas e mais antigas preservadas da humanidade. Ficam na borda oeste do vale do Nilo, a cerca de oito quilômetros a sudoeste da cidade de Gizé, a uns 15 km do centro do Cairo, e são a única das sete maravilhas do mundo antigo que ainda existe. Desde 1979 fazem parte do Patrimônio Mundial.",
@@ -1361,7 +1555,22 @@
    "Kontinentaler Pol der Unzugänglichkeit": "O polo eurasiático de inacessibilidade é o ponto em terra firme mais distante de qualquer oceano. Fica na Bacia da Dzungária, na região de Xinjiang, no noroeste da China.",
    "Bagan": "Bagan, antiga Pagã, foi a capital do Reino de Pagã, no atual Mianmar (Birmânia). Entre os séculos XI e XIII foram erguidos ali mais de dez mil templos e pagodes; mais de dois mil ainda existem, espalhados por uma planície árida na margem oriental do rio Irauádi, a cerca de 145 km a sudoeste de Mandalay. Desde 2019, Bagan é Patrimônio Mundial da UNESCO.",
    "Amazonas-Regenwald": "A Floresta Amazônica, ou Amazônia, é uma floresta tropical úmida que cobre a maior parte da Bacia Amazônica, na América do Sul.",
-   "Chan Chan": "Chan Chan foi a capital do reino chimu, na costa norte do Peru. Planejada como uma cidade de barro, abrigava cerca de 50 mil habitantes há 600 anos e hoje é um dos mais preciosos sítios arqueológicos do mundo."
+   "Chan Chan": "Chan Chan foi a capital do reino chimu, na costa norte do Peru. Planejada como uma cidade de barro, abrigava cerca de 50 mil habitantes há 600 anos e hoje é um dos mais preciosos sítios arqueológicos do mundo.",
+   "Kawarau-Brücke": "A Ponte Kawarau é uma antiga ponte pênsil sobre o rio Kawarau, perto de Queenstown, na Ilha Sul da Nova Zelândia. Foi construída em 1880. Em 1988, começou a funcionar aqui o primeiro local de bungee jump comercial permanente do mundo.",
+   "Meißen": "Meissen é a sede do distrito de mesmo nome, no estado livre da Saxônia, e tem quase 29 mil habitantes. A cidade é famosa no mundo todo pela fabricação da porcelana de Meissen, a primeira porcelana europeia.",
+   "Friedrichshafen": "Friedrichshafen é uma cidade de médio porte na margem norte do Lago de Constança e sede do distrito do Lago de Constança. É a maior cidade do distrito e, depois de Constança, a segunda maior do Lago de Constança.",
+   "Berkeley (Gloucestershire)": "Berkeley é uma pequena cidade no condado de Gloucestershire, na Inglaterra, às margens do rio Severn, a 27 km ao norte-nordeste de Bristol. É o local de nascimento de Thomas de Berkeley e de Edward Jenner. No Castelo de Berkeley, o rei Eduardo II foi assassinado em 1327.",
+   "Annonay": "Annonay é uma cidade no sul da França, no departamento de Ardèche, na região de Auvérnia-Ródano-Alpes. Com cerca de 17 mil habitantes, é a maior cidade do departamento, mas não a sua capital, que é a bem menor Privas. Em Annonay, os irmãos Montgolfier demonstraram seu balão de ar quente em 1783.",
+   "Saint-Loup-de-Varennes": "Saint-Loup-de-Varennes é uma comuna francesa na região da Borgonha-Franco-Condado, no departamento de Saône-et-Loire. Foi aqui que se fez, por volta de 1826/27, a fotografia mais antiga que se conservou: “Vista da janela em Le Gras”, de Nicéphore Niépce.",
+   "Menlo Park (New Jersey)": "O Thomas Alva Edison Memorial Tower é um monumento em homenagem a Thomas Alva Edison na antiga área de desenvolvimento urbano de Menlo Park, hoje Edison State Park, em Edison, no estado americano de Nova Jersey. Nessa área, hoje administrada pelo estado, Edison teve, de 1876 a 1884, seu primeiro laboratório e realizou trabalhos importantes para a invenção da lâmpada elétrica.",
+   "Billund": "Billund fica no sudoeste da Jutlândia e é a segunda maior cidade do município de Billund, na Dinamarca. É conhecida como sede do fabricante dinamarquês de brinquedos LEGO, pelo parque Legoland, inaugurado em 1968, e pela “LEGO House”, um centro de brincadeiras, experiências e exposições aberto em 2017.",
+   "Röntgen-Gedächtnisstätte": "O Memorial Röntgen, em Würzburg, homenageia a obra do físico alemão Wilhelm Conrad Röntgen (1845–1923) e sua descoberta dos raios X, que lhe valeu o primeiro Prêmio Nobel de Física, com uma exposição de instrumentos e aparelhos históricos e documentos originais.",
+   "Institut Lumière": "O Instituto Lumière é uma organização francesa, sediada em Lyon, dedicada à difusão e à preservação do patrimônio cinematográfico. É também um museu em homenagem aos irmãos Auguste e Louis Lumière, inventores do cinematógrafo. Foi fundado em 1982.",
+   "Roslin-Institut": "O Instituto Roslin é um instituto de pesquisa em ciência animal perto de Roslin, na Escócia, ligado à Universidade de Edimburgo. É mais conhecido por ter criado, em 1996, a ovelha Dolly, o primeiro mamífero clonado a partir de uma célula adulta.",
+   "Groote Schuur Hospital": "O Hospital Groote Schuur é um hospital universitário público na Cidade do Cabo, na África do Sul. Fundado em 1938, ficou famoso porque aqui, em 3 de dezembro de 1967, o cirurgião Christiaan Barnard realizou o primeiro transplante de coração entre seres humanos, no paciente Louis Washkansky.",
+   "Iron Bridge": "Ironbridge é uma vila às margens do rio Severn, em Shropshire, na Inglaterra. Ela surgiu ao lado da Iron Bridge, uma ponte de ferro fundido com cerca de 30 m de vão, construída em 1779, e dela tirou o nome.",
+   "St Mary’s Hospital": "O St Mary’s Hospital é um hospital universitário em Paddington, Londres, fundado em 1845. Até 1988 tinha sua própria faculdade de medicina, depois incorporada ao Imperial College London.",
+   "Villa Griffone": "A Villa Griffone é uma propriedade rural na Emília-Romanha, no pequeno povoado de Pontecchio Marconi, entre Bolonha e Sasso Marconi. Ganhou importância como casa da família do pioneiro do rádio Guglielmo Marconi. Do andar de cima da casa, Guglielmo e seu irmão Alfonso fizeram, a partir de 1895, os primeiros experimentos com ondas de rádio."
   },
   "edits": {
    "Kauaʻi": [
@@ -1760,6 +1969,10 @@
     [
      "derivado de Uruque",
      "derivado de Uruk"
+    ],
+    [
+     "é derivado de Uruk",
+     "provavelmente deriva de Uruk"
     ]
    ],
    "Taklamakan": [
@@ -2405,7 +2618,134 @@
      "Mesquita de Uqueba ibne Nafi (Oqba ibn Nafi), Mesquita de Uqueba ibne Nafi ou",
      "Mesquita de Uqueba ibne Nafi (Oqba ibn Nafi) ou"
     ]
+   ],
+   "Giengen an der Brenz": [
+    [
+     " Pertencem à Giengen an der Brenz os seguintes subdistritutos: Burgberg, Hohenmemmingen, Hürben e Sachsenhausen.",
+     ""
+    ]
+   ],
+   "Bonn": [
+    [
+     "cerca de 30 km a sul de Colônia",
+     "cerca de 30 km ao sul de Colônia"
+    ],
+    [
+     "cerca de 60 km a norte de Coblença",
+     "cerca de 60 km ao norte de Coblença"
+    ],
+    [
+     "Bona é uma cidade independente",
+     "Bonn é uma cidade independente"
+    ],
+    [
+     "(Kreisfreie Städte)",
+     "(kreisfreie Stadt)"
+    ],
+    [
+     "(kreis)",
+     "(Kreis)"
+    ]
+   ],
+   "CERN": [
+    [
+     " tem 23 Estados-membros, incluindo Portugal que aderiu em 1986.",
+     " tem 25 Estados-membros."
+    ],
+    [
+     "Organização Europeia para a Investigação Nuclear",
+     "Organização Europeia para a Pesquisa Nuclear"
+    ],
+    [
+     "acrônimo para Conseil",
+     "acrônimo de Conseil"
+    ],
+    [
+     "Nucléaire) é o maior",
+     "Nucléaire), é o maior"
+    ],
+    [
+     "fronteira Franco-Suíça. Criada em 1954 a organização",
+     "fronteira franco-suíça. Criada em 1954, a organização"
+    ]
+   ],
+   "Bell Labs": [
+    [
+     "Nova Jérsei",
+     "Nova Jersey"
+    ],
+    [
+     "empresa estadunidense de pesquisa",
+     "empresa americana de pesquisa"
+    ]
+   ],
+   "Gyeongbokgung": [
+    [
+     "Construído originalmente em 1395",
+     "Foi construído originalmente em 1395"
+    ],
+    [
+     "Era o principal e maior palácio entre os \"Cinco Grandes Palácios\" construídos pela Dinastia Joseon.",
+     "Era o principal e maior dos “Cinco Grandes Palácios” construídos pela dinastia Joseon."
+    ]
+   ],
+   "Ikeda (Osaka)": [
+    [
+     "província de Osaka",
+     "prefeitura de Osaka"
+    ],
+    [
+     "h/km²",
+     "hab./km²"
+    ],
+    [
+     "a 29 de abril de 1939",
+     "em 29 de abril de 1939"
+    ]
+   ],
+   "Chicago Pile-1": [
+    [
+     "uma sala de jogos com raquetes, sob o estádio de futebol americano abandonado Alonzo Stagg na Universidade de Chicago",
+     "uma quadra de squash, sob a arquibancada do abandonado estádio de futebol americano Stagg Field, na Universidade de Chicago"
+    ]
+   ],
+   "Antikythera": [
+    [
+     "Máquina de Anticítera",
+     "Mecanismo de Anticítera"
+    ]
+   ],
+   "Augsburg": [
+    [
+     "Augsburgo ou Ausburgo é",
+     "Augsburgo é"
+    ],
+    [
+     "cerca de 270.000 habitantes",
+     "cerca de 300 mil habitantes"
+    ]
+   ],
+   "Straßburg": [
+    [
+     "Rio Reno",
+     "rio Reno"
+    ]
+   ],
+   "Berkeley (Gloucestershire)": [
+    [
+     "o rei Eduardo II foi assassinado em 1327",
+     "o rei Eduardo II teria sido assassinado em 1327"
+    ]
+   ],
+   "Menlo Park (New Jersey)": [
+    [
+     "de 1876 a 1884, seu primeiro laboratório",
+     "a partir de 1876, seu famoso laboratório de pesquisa"
+    ]
    ]
-  }
+  },
+  "wiki_de": [
+   "Villa Griffone"
+  ]
  }
 }

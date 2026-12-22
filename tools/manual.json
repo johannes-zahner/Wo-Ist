@@ -1173,7 +1173,8 @@
   },
   {
    "cats": [
-    "geschichte"
+    "geschichte",
+    "erfindungen"
    ],
    "name": "Kitty Hawk",
    "dewiki": "Wright Brothers National Memorial",
@@ -1344,7 +1345,8 @@
   },
   {
    "cats": [
-    "geschichte"
+    "geschichte",
+    "erfindungen"
    ],
    "name": "Uruk",
    "dewiki": "Uruk",
@@ -1352,7 +1354,7 @@
    "country": "Irak",
    "lat": 31.3259,
    "lon": 45.6374,
-   "q": "die Stadt, aus der die ältesten bekannten Schrifttafeln stammen (um 3300 v. Chr.)"
+   "q": "die Stadt, aus der einige der ältesten bekannten Schrifttafeln stammen (um 3300 v. Chr.)"
   },
   {
    "cats": [
@@ -1380,7 +1382,8 @@
   },
   {
    "cats": [
-    "geschichte"
+    "geschichte",
+    "erfindungen"
    ],
    "name": "Sardes",
    "dewiki": "Sardes",
@@ -1388,7 +1391,7 @@
    "country": "Türkei",
    "lat": 38.4881,
    "lon": 28.0403,
-   "q": "die Hauptstadt des Lyderreichs, in deren Reich um 600 v. Chr. die ersten Münzen der Welt geprägt wurden"
+   "q": "die Hauptstadt des Lyderreichs, in dem um 600 v. Chr. einige der ersten Münzen der Welt geprägt wurden"
   },
   {
    "cats": [
@@ -1428,7 +1431,8 @@
   },
   {
    "cats": [
-    "geschichte"
+    "geschichte",
+    "erfindungen"
    ],
    "name": "Mainz",
    "dewiki": "Mainz",
@@ -1932,6 +1936,344 @@
    "lon": -89.6236,
    "q": "die Maya-Stadt im Dschungel, die in „Star Wars“ als Rebellenbasis diente",
    "dewiki": "Tikal"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Menlo Park (New Jersey)",
+   "dewiki": "Thomas Alva Edison Memorial Tower",
+   "iso": "US",
+   "country": "USA",
+   "lat": 40.5631,
+   "lon": -74.3394,
+   "fame": 100,
+   "q": "das Forschungslabor, in dem Thomas Edison 1879 die Glühlampe alltagstauglich machte"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "CERN",
+   "dewiki": "CERN",
+   "iso": "CH",
+   "country": "Schweiz",
+   "lat": 46.2333,
+   "lon": 6.055,
+   "fame": 120,
+   "q": "die Forschungseinrichtung bei Genf, an der Tim Berners-Lee 1989 das World Wide Web erfand"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Meißen",
+   "dewiki": "Meißen",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 51.1639,
+   "lon": 13.4737,
+   "fame": 100,
+   "q": "die Stadt, in der 1710 die erste Manufaktur Europas für echtes Porzellan gegründet wurde"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Berkeley (Gloucestershire)",
+   "dewiki": "Berkeley (Gloucestershire)",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 51.6909,
+   "lon": -2.4577,
+   "fame": 40,
+   "q": "der Ort in England, an dem Edward Jenner 1796 die erste wissenschaftlich erprobte Impfung gegen die Pocken durchführte"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "St Mary’s Hospital",
+   "dewiki": "St Mary’s Hospital (London)",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 51.5172,
+   "lon": -0.1731,
+   "fame": 60,
+   "q": "das Krankenhaus in London, in dem Alexander Fleming 1928 das Penicillin entdeckte"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Röntgen-Gedächtnisstätte",
+   "dewiki": "Röntgen-Gedächtnisstätte",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 49.8,
+   "lon": 9.9309,
+   "fame": 60,
+   "q": "der Ort, an dem Wilhelm Conrad Röntgen 1895 die später nach ihm benannten Strahlen entdeckte"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Friedrichshafen",
+   "dewiki": "Friedrichshafen",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 47.6542,
+   "lon": 9.4792,
+   "fame": 100,
+   "q": "die Stadt am Bodensee, in der 1900 der erste Zeppelin aufstieg"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Augsburg",
+   "dewiki": "Augsburg",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 48.3717,
+   "lon": 10.8983,
+   "fame": 100,
+   "q": "die Stadt, in der Rudolf Diesel in den 1890er-Jahren den nach ihm benannten Motor entwickelte"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Mannheim",
+   "dewiki": "Mannheim",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 49.4878,
+   "lon": 8.4662,
+   "fame": 100,
+   "q": "die Stadt, in der Carl Benz 1886 seinen Motorwagen zum Patent anmeldete, der als erstes Auto der Welt gilt"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Institut Lumière",
+   "dewiki": "Institut Lumière",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 45.7451,
+   "lon": 4.8699,
+   "fame": 60,
+   "q": "der Ort in Lyon, an dem die Brüder Lumière 1895 Filmkamera und Filmprojektor in einem Gerät entwickelten"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Straßburg",
+   "dewiki": "Straßburg",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 48.5836,
+   "lon": 7.7481,
+   "fame": 100,
+   "q": "die Stadt, in der 1605 die älteste bekannte gedruckte Zeitung der Welt erschien"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Chicago Pile-1",
+   "dewiki": "Chicago Pile",
+   "iso": "US",
+   "country": "USA",
+   "lat": 41.7925,
+   "lon": -87.6011,
+   "fame": 60,
+   "q": "der Ort, an dem 1942 der erste Kernreaktor der Welt in Betrieb ging"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Manchester",
+   "dewiki": "Small-Scale Experimental Machine",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 53.4661,
+   "lon": -2.2319,
+   "fame": 100,
+   "q": "die Stadt, in der 1948 der erste Computer lief, der sein Programm im eigenen Speicher hielt"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Roslin-Institut",
+   "dewiki": "Roslin-Institut",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 55.8656,
+   "lon": -3.1983,
+   "fame": 60,
+   "q": "das Forschungsinstitut bei Edinburgh, an dem 1996 das Klonschaf Dolly geboren wurde"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Billund",
+   "dewiki": "Billund",
+   "iso": "DK",
+   "country": "Dänemark",
+   "lat": 55.7306,
+   "lon": 9.1161,
+   "fame": 100,
+   "q": "die dänische Kleinstadt, in der 1958 der heutige LEGO-Stein entstand"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Giengen an der Brenz",
+   "dewiki": "Giengen an der Brenz",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 48.6217,
+   "lon": 10.245,
+   "fame": 60,
+   "q": "die Stadt, in der die Firma Steiff 1902 den ersten Teddybären mit beweglichen Armen und Beinen entwarf"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Bonn",
+   "dewiki": "Bonn",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 50.734,
+   "lon": 7.0998,
+   "fame": 100,
+   "q": "die Stadt, in der Hans Riegel 1922 mit dem „Tanzbär“ das Gummibärchen erfand"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Annonay",
+   "dewiki": "Annonay",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 45.24,
+   "lon": 4.6708,
+   "fame": 40,
+   "q": "die französische Kleinstadt, in der die Brüder Montgolfier 1783 ihren Heißluftballon vorführten"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Villa Griffone",
+   "dewiki": "Villa Griffone",
+   "iso": "IT",
+   "country": "Italien",
+   "lat": 44.4314,
+   "lon": 11.2675,
+   "fame": 40,
+   "q": "das Landhaus bei Bologna, in dem Guglielmo Marconi 1895 seine ersten erfolgreichen Funkversuche machte"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Saint-Loup-de-Varennes",
+   "dewiki": "Saint-Loup-de-Varennes",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 46.7286,
+   "lon": 4.8614,
+   "fame": 40,
+   "q": "das Dorf in Burgund, in dem Nicéphore Niépce 1826 oder 1827 die älteste erhaltene Fotografie aufnahm"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Groote Schuur Hospital",
+   "dewiki": "Groote Schuur Hospital",
+   "iso": "ZA",
+   "country": "Südafrika",
+   "lat": -33.9411,
+   "lon": 18.4619,
+   "fame": 60,
+   "q": "das Krankenhaus in Kapstadt, in dem 1967 die erste Herztransplantation von Mensch zu Mensch gelang"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Iron Bridge",
+   "dewiki": "Ironbridge",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 52.6275,
+   "lon": -2.4852,
+   "fame": 60,
+   "q": "die Brücke über den Severn, die 1779 als erste große Brücke der Welt aus Gusseisen gebaut wurde"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Ikeda (Osaka)",
+   "dewiki": "Ikeda (Osaka)",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 34.8167,
+   "lon": 135.4333,
+   "fame": 40,
+   "q": "die japanische Stadt bei Osaka, in der Momofuku Ando 1958 die Instant-Nudeln erfand"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Antikythera",
+   "dewiki": "Andikythira",
+   "iso": "GR",
+   "country": "Griechenland",
+   "lat": 35.8642,
+   "lon": 23.305,
+   "fame": 60,
+   "q": "die Insel, vor der Schwammtaucher 1900 ein Schiffswrack mit einem 2000 Jahre alten Zahnrad-Rechengerät fanden"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Bell Labs",
+   "dewiki": "Bell Laboratories",
+   "iso": "US",
+   "country": "USA",
+   "lat": 40.6834,
+   "lon": -74.4007,
+   "fame": 60,
+   "q": "das Forschungslabor in New Jersey, in dem 1947 der Transistor erfunden wurde"
+  },
+  {
+   "cats": [
+    "erfindungen"
+   ],
+   "name": "Kawarau-Brücke",
+   "dewiki": "Queenstown (Neuseeland)",
+   "iso": "NZ",
+   "country": "Neuseeland",
+   "lat": -45.009,
+   "lon": 168.899,
+   "fame": 60,
+   "q": "die Brücke in Neuseeland, an der 1988 die erste dauerhafte kommerzielle Bungee-Anlage der Welt eröffnete"
   }
  ],
  "lines": {
@@ -2307,7 +2649,27 @@
   "Cannes": "Cannes Palais des Festivals et des Congrès.jpg",
   "Skopelos": "1008 Chapel of Agios Ioannis in Skopelos Photo by Giles Laurent.jpg",
   "Amazonas-Regenwald": "Aerial view of the Amazon Rainforest.jpg",
-  "Werjowkina-Höhle": "Cave Veryovkina. Below the -1350 camp.jpg"
+  "Werjowkina-Höhle": "Cave Veryovkina. Below the -1350 camp.jpg",
+  "Menlo Park (New Jersey)": "TheEdisonTower.jpg",
+  "CERN": "CERN-aerial 1.jpg",
+  "Meißen": "Meißen Albrechtsburg+Dom 20030610160DR.jpg",
+  "Berkeley (Gloucestershire)": "Edward Jenner Museum, The Chantry, Church Lane, Berkeley, England-9March2010.jpg",
+  "St Mary’s Hospital": "St Mary's Hospital.jpg",
+  "Röntgen-Gedächtnisstätte": "Röntgengedächtnisstätte in Würzburg 05.JPG",
+  "Friedrichshafen": "First Zeppelin ascent.jpg",
+  "Augsburg": "First Diesel motor.jpg",
+  "Mannheim": "Benz-Patent-Motorwagen - Illustrirte Zeitung 1888.jpg",
+  "Chicago Pile-1": "Stagg Field reactor.jpg",
+  "Roslin-Institut": "Dollyscotland.JPG",
+  "Billund": "Lego House, 2023.jpg",
+  "Giengen an der Brenz": "Die Welt von Steiff Museum Giengen 2006-03.jpg",
+  "Bonn": "Haribo-goldbaeren-2007.jpg",
+  "Annonay": "Early flight 02562u (2).jpg",
+  "Iron Bridge": "Iron Bridge (28956231660).jpg",
+  "Ikeda (Osaka)": "240810 Cupnoodles Museum Osaka Ikeda Ikeda Osaka pref Japan01s3.jpg",
+  "Antikythera": "NAMA Machine d'Anticythère 1.jpg",
+  "Kawarau-Brücke": "Kawarau Gorge Suspension Bridge 001.jpg",
+  "Bell Labs": "AT&T Murray Hill.jpg"
  },
  "allow_in": {
   "historisch": [
@@ -2536,7 +2898,7 @@
   "Schlacht bei Hastings": "Die Normannen siegten am 14. Oktober 1066. Die Schlacht ist auf dem rund 70 m langen Teppich von Bayeux abgebildet.",
   "Thermopylen": "Der Name bedeutet „heiße Tore“ – nach den warmen Quellen dort. König Leonidas und seine Männer hielten das persische Heer einige Tage auf.",
   "Berliner Mauer": "Die Mauer um West-Berlin war rund 155 km lang. Am 9. November 1989 öffnete sich die Grenze.",
-  "Kitty Hawk": "Der erste Flug am 17. Dezember 1903 dauerte 12 Sekunden und führte 37 m weit. Heute steht dort ein Denkmal.",
+  "Kitty Hawk": "Der erste Flug am 17. Dezember 1903 dauerte 12 Sekunden und führte 37 m weit. Gestartet wurde im heutigen Kill Devil Hills, rund 6 km südlich von Kitty Hawk; dort steht ein Denkmal.",
   "Dealey Plaza": "Am 22. November 1963 wurde John F. Kennedy hier in seinem Wagen getroffen. Der Fall regt bis heute Verschwörungstheorien an.",
   "Ground Zero": "Hier standen die Zwillingstürme des World Trade Center. Heute erinnern zwei Wasserbecken mit den Namen der Opfer an sie.",
   "Lutherstadt Wittenberg": "Der Thesenanschlag gilt als Beginn der Reformation. Die Schlosskirche gehört zum UNESCO-Welterbe.",
@@ -2550,14 +2912,14 @@
   "Hell-Creek-Formation (Purgatorius)": "Purgatorius war ein kleines, mausähnliches Tier und lebte kurz nach dem Aussterben der Dinosaurier. Ob es schon ein echter Primat war, ist unter Forschern umstritten.",
   "Göbekli Tepe": "Die Steinpfeiler wurden von Jägern und Sammlern aufgestellt – lange vor Töpferei und Rad und etwa zu der Zeit, als der Ackerbau gerade erst begann.",
   "Stufenpyramide von Sakkara": "Der Baumeister Imhotep stapelte sechs Stufen aus Stein übereinander. Die Pyramide ist rund 62 m hoch.",
-  "Uruk": "Die ersten Tontafeln hielten Zählungen und Vorräte fest – die Schrift entstand also für die Buchhaltung.",
+  "Uruk": "Die frühesten Tontafeln hielten Zählungen und Vorräte fest – die Schrift entstand also wohl für die Buchhaltung.",
   "Rosette (Raschid)": "Der Stein trägt denselben Text in drei Schriften. Jean-François Champollion entzifferte damit 1822 die Hieroglyphen.",
   "Qumran": "Ein Hirtenjunge fand 1947 die ersten Rollen in einer Höhle. Sie sind rund 2000 Jahre alt.",
-  "Sardes": "Die ersten Münzen bestanden aus Elektron, einer natürlichen Gold-Silber-Mischung. Der Lyderkönig Krösus war sprichwörtlich reich.",
+  "Sardes": "Die frühesten Münzen bestanden aus Elektron, einer natürlichen Gold-Silber-Mischung. Der Lyderkönig Krösus war sprichwörtlich reich.",
   "Chengdu": "Händler in Sichuan nutzten zuerst Schuldscheine, ab etwa 1024 gab der Staat Papiergeld heraus: das „Jiaozi“.",
   "Siena": "Die Bank Monte dei Paschi di Siena wurde 1472 gegründet und gibt es bis heute.",
   "Amsterdam": "Die Niederländische Ostindien-Kompanie gab 1602 die ersten Aktien aus, die man frei handeln konnte.",
-  "Mainz": "Die berühmte Gutenberg-Bibel entstand um 1455. Das Gutenberg-Museum in Mainz bekommt gerade ein neues Haus; bis dahin gibt es eine Ausstellung im Naturhistorischen Museum.",
+  "Mainz": "Die berühmte Gutenberg-Bibel entstand um 1455. Das Gutenberg-Museum in Mainz ist wegen eines geplanten Neubaus geschlossen; bis dahin zeigt eine Ausstellung im Naturhistorischen Museum seine wichtigsten Stücke.",
   "Bologna": "Die Universität von Bologna gilt seit 1088 als gegründet und hat bis heute nie geschlossen.",
   "Chauvet-Höhle": "Sie wurde erst 1994 entdeckt und ist so gut erhalten, weil ein Felssturz den Eingang verschloss. Besucher dürfen nicht hinein; es gibt eine Nachbildung.",
   "Olympia": "Hier wird bis heute die olympische Flamme für die modernen Spiele entzündet.",
@@ -2601,7 +2963,34 @@
   "King’s Cross Station": "In der Bahnhofshalle steckt ein halber Gepäckwagen in der Wand – das „Gleis 9¾“ für Fotos.",
   "Pinewood Studios": "Auf dem Gelände steht die „007 Stage“, eine der größten Filmbühnen der Welt.",
   "Tikal": "Die hohen Tempel ragen aus dem Regenwald. In „Star Wars“ (1977) spielt sie die Basis auf dem Mond Yavin 4.",
-  "Petra": "Die berühmte Fassade, das „Schatzhaus“, kennt man aus „Indiana Jones und der letzte Kreuzzug“."
+  "Petra": "Die berühmte Fassade, das „Schatzhaus“, kennt man aus „Indiana Jones und der letzte Kreuzzug“.",
+  "Menlo Park (New Jersey)": "Edison nannte sein Labor „Erfindungsfabrik“. Im Oktober 1879 brannte hier eine Lampe mit Kohlefaden mehr als 13 Stunden am Stück. Schon 1877 hatte er hier den Phonographen gebaut – das erste Gerät, das Töne aufnehmen und wieder abspielen konnte.",
+  "CERN": "Der erste Webserver war ein Rechner mit dem Zettel „Dieser Rechner ist ein Server. NICHT ausschalten!“ 1993 gab das CERN die Technik für alle frei. Heute steht dort auch der größte Teilchenbeschleuniger der Welt.",
+  "Meißen": "Vorher kannte man echtes Porzellan nur aus Asien. Der Alchemist Johann Friedrich Böttger sollte Gold machen und fand stattdessen mit Ehrenfried Walther von Tschirnhaus das Rezept für europäisches Porzellan (1708). 1710 wurde die Manufaktur in der Albrechtsburg in Meißen gegründet. Markenzeichen sind die gekreuzten blauen Schwerter.",
+  "Berkeley (Gloucestershire)": "Jenner impfte den achtjährigen James Phipps mit Kuhpocken und schützte ihn so vor den gefährlichen echten Pocken. Das Wort „Vakzine“ kommt vom lateinischen „vacca“ für Kuh. 1980 erklärte die WHO die Pocken für ausgerottet.",
+  "St Mary’s Hospital": "Fleming fand auf einer vergessenen Bakterienkultur einen Schimmelpilz, der die Bakterien rundherum abtötete. Daraus wurde das Penicillin – eines der wichtigsten Antibiotika der Welt. Dafür bekam er 1945 mit Howard Florey und Ernst Chain den Nobelpreis für Medizin.",
+  "Röntgen-Gedächtnisstätte": "Röntgen nannte sie „X-Strahlen“, weil er nicht wusste, was sie sind. Sein erstes Röntgenbild zeigte die Hand seiner Frau Bertha mit Ehering. 1901 bekam er den ersten Nobelpreis für Physik.",
+  "Friedrichshafen": "Der erste Zeppelin „LZ 1“ war 128 m lang und flog am 2. Juli 1900 rund 18 Minuten über dem Bodensee. Später fuhren Zeppeline mit Passagieren sogar über den Atlantik.",
+  "Augsburg": "Diesels erster Versuchsmotor entstand 1893 in der Maschinenfabrik Augsburg, aus der später MAN wurde. Auf der Weltausstellung 1900 in Paris lief ein Dieselmotor sogar mit Erdnussöl.",
+  "Mannheim": "1888 fuhr Bertha Benz ohne Wissen ihres Mannes mit ihren zwei Söhnen von Mannheim nach Pforzheim – etwa 100 km, die erste Fernfahrt mit einem Auto. Das Benzin kaufte sie in einer Apotheke in Wiesloch.",
+  "Institut Lumière": "Ihr erster Film zeigt Arbeiter, die die Lumière-Fabrik verlassen, und dauert weniger als eine Minute. Am 28. Dezember 1895 zeigten sie ihre Filme in einem Pariser Café zahlenden Gästen – ein berühmter Startschuss fürs Kino.",
+  "Straßburg": "Der Drucker Johann Carolus verkaufte vorher handgeschriebene Nachrichtenbriefe. Mit seiner gedruckten „Relation“ ging das schneller und billiger. Der Weltverband der Zeitungen erkannte sie 2005 als erste Zeitung der Welt an.",
+  "Chicago Pile-1": "Am 2. Dezember 1942 gelang Enrico Fermi hier die erste sich selbst erhaltende Kettenreaktion. Der Reaktor stand unter der Zuschauertribüne eines Sportplatzes und bestand aus Graphitblöcken und Uran.",
+  "Manchester": "Der „Manchester Baby“ füllte einen ganzen Raum. Sein erstes Programm suchte 52 Minuten lang den größten Teiler von 262.144 (außer der Zahl selbst) – für heutige Computer wäre das ein Augenblick.",
+  "Roslin-Institut": "Dolly war das erste Säugetier, das aus der Körperzelle eines erwachsenen Tieres geklont wurde. Sie lebte bis 2003; heute steht sie ausgestopft im Nationalmuseum von Schottland in Edinburgh. Das Institut zog 2011 in einen Neubau auf dem Campus Easter Bush um.",
+  "Billund": "Der Name LEGO kommt von dänisch „leg godt“ – „spiel gut“. Steine von 1958 passen noch heute zu den neuesten. In Billund steht auch das erste Legoland (1968).",
+  "Giengen an der Brenz": "Der Name „Teddy“ geht auf US-Präsident Theodore „Teddy“ Roosevelt zurück. Steiff-Tiere erkennt man am „Knopf im Ohr“. Die Firma gründete Margarete Steiff 1880 – zuerst nähte sie Kleidung.",
+  "Bonn": "Der Name Haribo steht für „HAns RIegel BOnn“. Der erste Tanzbär war größer und weicher als die heutigen Goldbären, die seit 1960 so heißen.",
+  "Annonay": "Der Ballon aus Leinen und Papier stieg am 4. Juni 1783 rund zehn Minuten lang auf. Im September 1783 waren ein Hammel, eine Ente und ein Hahn die ersten Passagiere, kurz darauf flogen in Paris die ersten Menschen.",
+  "Villa Griffone": "Der 21-jährige Marconi funkte hier über mehr als einen Kilometer, sogar über einen Hügel hinweg. 1901 sendete er ein Signal über den Atlantik, 1909 bekam er den Nobelpreis für Physik.",
+  "Saint-Loup-de-Varennes": "Das Bild zeigt den Blick aus einem Fenster von Niépces Landhaus auf Dächer und Hof. Die Belichtung dauerte viele Stunden. Das Original liegt heute in Texas (USA).",
+  "Groote Schuur Hospital": "Der Chirurg Christiaan Barnard setzte dem Patienten Louis Washkansky das Herz einer jungen Frau ein, die bei einem Unfall gestorben war. Washkansky lebte danach noch 18 Tage.",
+  "Iron Bridge": "Sie besteht aus rund 380 Tonnen Gusseisen und gab dem Ort Ironbridge den Namen. Die Gegend gilt als Wiege der Industrialisierung und ist UNESCO-Welterbe.",
+  "Ikeda (Osaka)": "Ando tüftelte in einem Schuppen hinter seinem Haus: Die Nudeln werden frittiert und getrocknet, dann genügt heißes Wasser. 1971 erfand er die „Cup Noodles“ im Becher. Dazu gibt es in Ikeda ein eigenes Museum.",
+  "Antikythera": "Der „Mechanismus von Antikythera“ hat Zahnräder aus Bronze und berechnete die Bewegung von Sonne und Mond sowie Finsternisse. Etwas so Kompliziertes kennt man erst Jahrhunderte später wieder: aus mechanischen Uhren. Heute steht er im Nationalmuseum in Athen.",
+  "Bell Labs": "Der Transistor ist der winzige Schalter in jedem Computer und Handy. In einem einzigen Chip stecken heute Milliarden davon. 1956 gab es dafür den Nobelpreis für Physik für Bardeen, Brattain und Shockley.",
+  "Kawarau-Brücke": "Der Neuseeländer A. J. Hackett machte Bungee-Springen zum Geschäft, nachdem er 1987 vom Eiffelturm gesprungen war. Die Brücke ist rund 43 m hoch.",
+  "Gyeongbokgung": "Hier wurde um 1443 unter König Sejong die Schrift Hangul entwickelt. Sie hat nur 24 Grundbuchstaben; die Formen der Grundkonsonanten ahmen nach, wie Zunge, Mund, Zähne und Kehle beim Sprechen stehen. Der Hangul-Tag am 9. Oktober ist in Südkorea ein Feiertag."
  },
  "also": {
   "Longyearbyen": "superstaedte",
@@ -2654,6 +3043,18 @@
    [
     "die älteste Insel des Archipels",
     "die älteste der Hauptinseln"
+   ]
+  ],
+  "Villa Griffone": [
+   [
+    "als Geburtsort des italienischen Funkpioniers",
+    "als Wohnsitz der Familie des italienischen Funkpioniers"
+   ]
+  ],
+  "Menlo Park (New Jersey)": [
+   [
+    "von 1876 bis 1884 sein erstes Laboratorium und leistete wesentlichen Arbeiten zu Erfindung",
+    "ab 1876 sein berühmtes Forschungslabor und leistete wesentliche Arbeiten zur Erfindung"
    ]
   ]
  },
@@ -3286,6 +3687,30 @@
   ]
  },
  "info_text": {
-  "Hobbiton": "Hobbiton ist ein Filmset auf einer Schaffarm bei Matamata auf der Nordinsel Neuseelands. Hier wurden Szenen für „Der Herr der Ringe“ und „Der Hobbit“ gedreht. Heute kann man das Auenland mit seinen runden Hobbit-Türen besichtigen."
+  "Hobbiton": "Hobbiton ist ein Filmset auf einer Schaffarm bei Matamata auf der Nordinsel Neuseelands. Hier wurden Szenen für „Der Herr der Ringe“ und „Der Hobbit“ gedreht. Heute kann man das Auenland mit seinen runden Hobbit-Türen besichtigen.",
+  "Kawarau-Brücke": "Die Kawarau-Brücke ist eine alte Hängebrücke über den Kawarau-Fluss bei Queenstown auf der Südinsel Neuseelands. Sie wurde 1880 gebaut. Hier eröffnete 1988 die erste dauerhafte kommerzielle Bungee-Anlage der Welt."
+ },
+ "inventions": {
+  "Gyeongbokgung": "der Palast in Seoul, in dem im 15. Jahrhundert unter König Sejong die koreanische Schrift Hangul entwickelt wurde"
+ },
+ "photo_pos": {
+  "Annonay": "50% 5%",
+  "Mainz": "50% 7%",
+  "Augsburg": "50% 5%",
+  "Menlo Park (New Jersey)": "50% 0%",
+  "Villa Griffone": "50% 30%"
+ },
+ "photo_artist": {
+  "Institut Lumière": "Xavier Caré",
+  "Antikythera": "Marsyas",
+  "Roslin-Institut": "Maltesedog",
+  "Villa Griffone": "Paolo Carboni",
+  "Annonay": "Romanet & Cie., Paris"
+ },
+ "wiki_other": {
+  "Kawarau-Brücke": [
+   "en",
+   "Kawarau Gorge Suspension Bridge"
+  ]
  }
 }

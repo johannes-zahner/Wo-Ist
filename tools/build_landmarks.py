@@ -25,6 +25,7 @@ CATEGORIES = [
     {'id': 'superstaedte', 'name': 'Superlativ-Städte', 'icon': '🏙️', 'riddle': True},
     {'id': 'lebewesen', 'name': 'Tiere und Pflanzen', 'icon': '🐧', 'riddle': True},
     {'id': 'filmorte', 'name': 'Filmschauplätze', 'icon': '🎬', 'riddle': True},
+    {'id': 'erfindungen', 'name': 'Erfindungen', 'icon': '💡', 'riddle': True},
 ]
 COUNT = {'nationalparks': 150, 'gebaeude': 200, 'historisch': 130}
 # Höchstzahl je Wikidata-Klasse bei den Gebäuden, damit nicht WM-Stadien und Museen die Liste füllen
@@ -172,6 +173,7 @@ def clean_extract(t):
     t = re.sub(r'[\u200b\u200e\u200f\ufeff]', '', t)
     t = re.sub(r'\s+', ' ', t).replace(' ,', ',').strip()
     t = re.sub(r'^(?:i\d)+i?\d*\s+|^f\s+', '', t)  # Reste von Wikipedia-Vorlagen („i3i6 Der …“)
+    t = re.sub(r'^Vorlage:[^/]{1,60}(?:/[^\s/]+)+\s+', '', t)  # Wartungs-Vorlagen („Vorlage:Infobox Ort in der Türkei/Wartung/EinwohnerOrtFehlt …“)
     t = re.sub(r'^Vorlage:\S+\s+', '', t)  # Wartungs-Vorlagen („Vorlage:Infobox …“)
     if re.search(r'steht für|Begriffsklärung|folgende|enthält\.?$', t[:200]):  # Seite ist nur eine Auswahl, kein Artikel
         return ''
@@ -293,6 +295,14 @@ def main():
     missing = set(ext) - {e['name'] for e in picked.values()}
     if missing:
         print('Extremorte nicht gefunden:', missing)
+    inv = man.get('inventions', {})  # bekannte Orte, die auch als Erfindungs-Rätsel mitspielen (Rätselfrage je Name)
+    for e in picked.values():
+        if e['name'] in inv:
+            e['cats'] = e['cats'] + ['erfindungen']
+            e.setdefault('q', inv[e['name']])
+    missing = set(inv) - {e['name'] for e in picked.values()}
+    if missing:
+        print('Erfindungsorte nicht gefunden:', missing)
     for e in picked.values():
         e.update(man.get('patch', {}).get(e['name'], {}))
         if e['name'] in man.get('photos', {}):  # Titelbild war eine Landkarte o. Ä.
@@ -335,10 +345,17 @@ def main():
         if e['name'] in man.get('info_text', {}):  # eigener Text, wenn es keinen passenden Artikel gibt
             item['info'] = man['info_text'][e['name']]
             item.pop('wiki', None)
+        if e['name'] in man.get('wiki_other', {}):  # Artikel gibt es nur in einer anderen Sprache
+            item['wikiLang'], item['wiki'] = man['wiki_other'][e['name']]
         if e['name'] in man.get('facts', {}):
             item['fact'] = man['facts'][e['name']]
         p = info.get(e.get('file') or '') or info.get((e.get('file') or '').replace('_', ' '))
         if p:
+            p = dict(p)
+            if e['name'] in man.get('photo_artist', {}):  # Commons liefert keinen oder einen unbrauchbaren Urheber
+                p['artist'] = man['photo_artist'][e['name']]
+            if e['name'] in man.get('photo_pos', {}):  # Bildausschnitt bei Hochformat-Fotos (CSS object-position)
+                p['pos'] = man['photo_pos'][e['name']]
             item['photo'] = p
         out.append(item)
     js = ('/* Generiert von tools/build_landmarks.py (Daten: Wikidata, Fotos: Wikimedia Commons) – nicht von Hand bearbeiten.\n'

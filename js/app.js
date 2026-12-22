@@ -498,7 +498,7 @@
   }
 
   /* Extremorte werden als Rätsel gefragt („Wo ist … der höchste Berg der Erde?“), der Name kommt erst beim Auflösen.
-     Nur wenn eine Rätsel-Kategorie (Extremorte, Schauplätze der Geschichte, Superlativ-Städte, Tiere und Pflanzen, Filmschauplätze) mitspielt, zu der der Ort gehört;
+     Nur wenn eine Rätsel-Kategorie (Extremorte, Schauplätze der Geschichte, Superlativ-Städte, Tiere und Pflanzen, Filmschauplätze, Erfindungen) mitspielt, zu der der Ort gehört;
      sonst heißt Mount Everest einfach Mount Everest. */
   const RIDDLE = new Set(CATS.filter((c) => c.riddle).map((c) => c.id));
   const qOf = (l) => (l.q && S.game && l.cats.some((c) => RIDDLE.has(c) && S.game.options.categories.includes(c)) ? l.q : null);
@@ -506,7 +506,7 @@
   function questionHtml(revealed) {
     const l = lm(), q = qOf(l);
     return revealed
-      ? `<button type="button" class="q revealed" data-learn="${l.id}" aria-label="${esc(t('q.learnAria', { name: l.name }))}">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">${q ? esc(cap1(q)) : t('q.solved', { n: S.game.round.number })}</span><span class="qn">${flagHtml(l.iso, 'qf')}<span>${esc(l.name)}</span></span><span class="qp">${esc(where(l))}</span><span class="qlearn">${t('q.learn')}</span></span></button>`
+      ? `<button type="button" class="q revealed" data-learn="${l.id}" aria-label="${esc(t('q.learnAria', { name: l.name }))}">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">${q ? esc(cap1(q)) : t('q.solved', { n: S.game.round.number })}</span><span class="qn${l.name.split(/[\s-]+/).some((w) => w.length > 14) ? ' ln' : ''}">${flagHtml(l.iso, 'qf')}<span>${esc(l.name)}</span></span><span class="qp">${esc(where(l))}</span><span class="qlearn">${t('q.learn')}</span></span></button>`
       : `<button type="button" class="q" id="btnIntro" aria-label="${esc(t('q.showAria', { name: q || l.name }))}">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">${t('q.where')}</span><span class="qn${q ? ' long' : ''}">${q ? `<span>${esc(q)}<span class="qm">?</span></span>` : `<span>${esc(l.name)}<span class="qm">?</span></span>`}</span></span></button>`;
   }
 
@@ -717,7 +717,7 @@
 
   /* ---------- Karte der Sehenswürdigkeit (zu Rundenbeginn; bleibt liegen, bis jemand tippt) ---------- */
   // Fotos kommen von Wikimedia; lädt eins nicht (offline), verschwindet der Rahmen
-  const photoHtml = (l, cls = '') => (l.photo ? `<img class="${cls}" src="${esc(l.photo.src)}" alt="" draggable="false" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.ic-photo') ? this.closest('.ic-photo').remove() : this.remove()">` : '');
+  const photoHtml = (l, cls = '') => (l.photo ? `<img class="${cls}" src="${esc(l.photo.src)}"${l.photo.pos ? ` style="object-position:${esc(l.photo.pos)}"` : ''} alt="" draggable="false" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.ic-photo') ? this.closest('.ic-photo').remove() : this.remove()">` : '');
   function introHtml() {
     const l = lm();
     return `<div class="ic-card${l.photo ? '' : ' no-photo'}">${l.photo ? `<div class="ic-photo">${photoHtml(l)}</div>` : ''}<div class="ic-t"><span>${t('intro.round', { n: S.game.round.number })}</span><b${qOf(l) ? ' class="long"' : ''}>${esc(qOf(l) || l.name)}?</b></div><span class="ic-go">${t('intro.go')}</span></div>`;
