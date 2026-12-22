@@ -1,0 +1,2411 @@
+{
+ "en": {
+  "names": {
+   "Tempel der Artemis": "Temple of Artemis",
+   "Mount Rushmore": "Mount Rushmore",
+   "Zuckerhut": "Sugarloaf Mountain",
+   "Hobbiton": "Hobbiton",
+   "Imam-Moschee (Isfahan)": "Shah Mosque (Isfahan)",
+   "Tsodilo": "Tsodilo Hills",
+   "Birka": "Birka",
+   "Sequoia-Nationalpark": "Sequoia National Park",
+   "Kristallhöhle von Naica": "Cave of the Crystals",
+   "Apokalypse-Grotte": "Cave of the Apocalypse",
+   "Pyramiden von Gizeh": "Pyramids of Giza",
+   "Tokio": "Tokyo",
+   "Cannes": "Cannes",
+   "Trinity Site": "Trinity Site",
+   "Titanic-Wrackstelle": "Wreck of the Titanic",
+   "Roswell": "Roswell",
+   "Olympia": "Olympia",
+   "Hollywood": "Hollywood",
+   "Matmata": "Matmata",
+   "Abydos": "Abydos",
+   "Kyrene": "Cyrene",
+   "La Rinconada": "La Rinconada",
+   "Waterloo": "Waterloo",
+   "Verdun": "Verdun",
+   "Gettysburg": "Gettysburg",
+   "Stalingrad": "Stalingrad",
+   "Nürnberg": "Nuremberg",
+   "Pearl Harbor": "Pearl Harbor",
+   "Ground Zero": "Ground Zero",
+   "Kitty Hawk": "Kitty Hawk",
+   "Hadar (Lucy)": "Hadar (Lucy)",
+   "Toros-Menalla (Toumaï)": "Toros-Menalla (Toumaï)",
+   "Hell-Creek-Formation (Purgatorius)": "Hell Creek Formation (Purgatorius)",
+   "Rosette (Raschid)": "Rosetta (Rashid)",
+   "Methusalem (Langlebige Kiefer)": "Methuselah (bristlecone pine)",
+   "Tschernobyl": "Chernobyl",
+   "Fukushima Daiichi": "Fukushima Daiichi",
+   "Moskauer Kreml": "Moscow Kremlin",
+   "Terrakotta-Armee": "Terracotta Army",
+   "Point Nemo": "Point Nemo",
+   "Kontinentaler Pol der Unzugänglichkeit": "Eurasian Pole of Inaccessibility",
+   "Mekka-Uhrturm": "Mecca Royal Clock Tower",
+   "Carstensz-Pyramide": "Carstensz Pyramid",
+   "Serengeti-Nationalpark": "Serengeti National Park",
+   "Olympiastadion München": "Olympic Stadium (Munich)",
+   "Schloss Kronborg": "Kronborg Castle",
+   "Schloss Sanssouci": "Sanssouci Palace",
+   "Stufenpyramide von Sakkara": "Step Pyramid of Saqqara",
+   "Kanha-Nationalpark": "Kanha National Park",
+   "Niah-Höhlen": "Niah Caves",
+   "Nationalpark Nyungwe": "Nyungwe National Park",
+   "Nationalpark Coiba": "Coiba National Park",
+   "Ningaloo Reef": "Ningaloo Reef",
+   "Glacier-Nationalpark (USA)": "Glacier National Park (USA)",
+   "Glacier-Nationalpark (Kanada)": "Glacier National Park (Canada)",
+   "Tatra-Nationalpark": "Tatra National Park (Slovakia)",
+   "Nicäa": "Nicaea (İznik)",
+   "Soccer City": "Soccer City (FNB Stadium)",
+   "Burg Karlštejn": "Karlštejn Castle",
+   "Heilige Moschee von Mekka": "Great Mosque of Mecca",
+   "Frauenkirche Dresden": "Frauenkirche (Dresden)",
+   "Mutter Heimat (Wolgograd)": "The Motherland Calls (Volgograd)",
+   "Sophienkathedrale": "Saint Sophia Cathedral (Kyiv)",
+   "Alexander-Newski-Kathedrale": "Alexander Nevsky Cathedral (Sofia)",
+   "Nationalpark W": "W National Park",
+   "Kloster Geghard": "Geghard Monastery",
+   "Seleukia-Ktesiphon": "Seleucia-Ctesiphon",
+   "Schloss Belvedere": "Belvedere Palace (Vienna)",
+   "Santa Maria delle Grazie": "Santa Maria delle Grazie",
+   "Selimiye Moschee": "Selimiye Mosque",
+   "Jama Masjid": "Jama Masjid (Delhi)",
+   "Blaue Moschee": "Blue Mosque (Yerevan)",
+   "King’s Cross Station": "King’s Cross Station",
+   "Studio Babelsberg": "Babelsberg Studio",
+   "Titicacasee": "Lake Titicaca",
+   "Kaspisches Meer": "Caspian Sea",
+   "Amazonas-Regenwald": "Amazon Rainforest",
+   "Plitvicer Seen": "Plitvice Lakes",
+   "Chinesische Mauer": "Great Wall of China",
+   "Hängende Gärten der Semiramis": "Hanging Gardens of Babylon",
+   "Zeusstatue des Phidias": "Statue of Zeus at Olympia",
+   "Phong Nha-Ke Bang": "Phong Nha-Kẻ Bàng National Park",
+   "Okavango-Delta": "Okavango Delta",
+   "Lutherstadt Wittenberg": "Wittenberg",
+   "Wolong": "Wolong National Nature Reserve",
+   "Kauaʻi": "Kauaʻi",
+   "Karlsbrücke": "Charles Bridge",
+   "Tadschikischer Nationalpark": "Tajik National Park (Pamir)",
+   "Giant’s Causeway": "Giant’s Causeway",
+   "Tassili n’Ajjer": "Tassili n’Ajjer",
+   "L’Anse aux Meadows": "L’Anse aux Meadows",
+   "Qubāʾ-Moschee": "Quba Mosque",
+   "Schloss Mir": "Mir Castle",
+   "Mount-Cook-Nationalpark": "Aoraki / Mount Cook National Park",
+   "Nationalpark Unterirdischer Fluss bei Puerto-Princesa": "Puerto Princesa Subterranean River National Park",
+   "Syrische Wüste": "Syrian Desert",
+   "Nazca-Linien": "Nazca Lines",
+   "Catatumbo-Gewitter": "Catatumbo Lightning",
+   "Vredefort-Krater": "Vredefort Crater",
+   "Ali-Mausoleum": "Mausoleum of Imam Ali (Mazar-i-Sharif)",
+   "Imam-Ali-Moschee": "Imam Ali Shrine (Najaf)",
+   "Semeru": "Mount Semeru",
+   "Mayon": "Mayon Volcano",
+   "Namib-Skelettküste-Nationalpark": "Namib-Skeleton Coast National Park",
+   "Cahokia Mounds": "Cahokia Mounds"
+  },
+  "titles": {
+   "Tempel der Artemis": "Temple of Artemis",
+   "Mount Rushmore": "Mount Rushmore",
+   "Zuckerhut": "Sugarloaf Mountain",
+   "Hobbiton": "Hobbiton Movie Set",
+   "Imam-Moschee (Isfahan)": "Shah Mosque (Isfahan)",
+   "Tsodilo": "Tsodilo",
+   "Birka": "Birka",
+   "Sequoia-Nationalpark": "Sequoia National Park",
+   "Kristallhöhle von Naica": "Cave of the Crystals",
+   "Apokalypse-Grotte": "Cave of the Apocalypse",
+   "Nürnberg": "Nuremberg trials",
+   "Titanic-Wrackstelle": "Wreck of the Titanic",
+   "Terrakotta-Armee": "Terracotta Army",
+   "Hell-Creek-Formation (Purgatorius)": "Hell Creek Formation",
+   "Hadar (Lucy)": "Lucy (hominid)",
+   "Namib-Skelettküste-Nationalpark": "Skeleton Coast National Park"
+  },
+  "countries": {
+   "Indien": "India",
+   "Italien": "Italy",
+   "Brasilien": "Brazil",
+   "Peru": "Peru",
+   "Jordanien": "Jordan",
+   "Mexiko": "Mexico",
+   "Türkei": "Turkey",
+   "Ägypten": "Egypt",
+   "Irak": "Iraq",
+   "Griechenland": "Greece",
+   "China": "China",
+   "Frankreich": "France",
+   "Nepal": "Nepal",
+   "Vatikanstadt": "Vatican City",
+   "Vereinigtes Königreich": "United Kingdom",
+   "Russland": "Russia",
+   "Spanien": "Spain",
+   "Uganda": "Uganda",
+   "Tansania": "Tanzania",
+   "Deutschland": "Germany",
+   "Japan": "Japan",
+   "Vereinigte Arabische Emirate": "United Arab Emirates",
+   "Kambodscha": "Cambodia",
+   "Bolivien": "Bolivia",
+   "Kanada": "Canada",
+   "Polen": "Poland",
+   "Vietnam": "Vietnam",
+   "Tunesien": "Tunisia",
+   "Australien": "Australia",
+   "Irland": "Ireland",
+   "Ecuador": "Ecuador",
+   "Kroatien": "Croatia",
+   "Belgien": "Belgium",
+   "Tschechien": "Czechia",
+   "Ukraine": "Ukraine",
+   "Marshallinseln": "Marshall Islands",
+   "Bosnien und Herzegowina": "Bosnia and Herzegovina",
+   "Marokko": "Morocco",
+   "Äthiopien": "Ethiopia",
+   "Tschad": "Chad",
+   "Niederlande": "Netherlands",
+   "Philippinen": "Philippines",
+   "Syrien": "Syria",
+   "Bulgarien": "Bulgaria",
+   "Mongolei": "Mongolia",
+   "Schweden": "Sweden",
+   "Madagaskar": "Madagascar",
+   "Indonesien": "Indonesia",
+   "Neuseeland": "New Zealand",
+   "Schweiz": "Switzerland",
+   "Argentinien": "Argentina",
+   "Pakistan": "Pakistan",
+   "Sambia": "Zambia",
+   "Saudi-Arabien": "Saudi Arabia",
+   "Malawi": "Malawi",
+   "Nigeria": "Nigeria",
+   "Iran": "Iran",
+   "Chile": "Chile",
+   "Israel": "Israel",
+   "Ungarn": "Hungary",
+   "Venezuela": "Venezuela",
+   "Turkmenistan": "Turkmenistan",
+   "Malaysia": "Malaysia",
+   "Namibia": "Namibia",
+   "Kenia": "Kenya",
+   "Kasachstan": "Kazakhstan",
+   "Libanon": "Lebanon",
+   "Kirgisistan": "Kyrgyzstan",
+   "Afghanistan": "Afghanistan",
+   "Taiwan": "Taiwan",
+   "Sri Lanka": "Sri Lanka",
+   "Myanmar": "Myanmar",
+   "Nordkorea": "North Korea",
+   "Guatemala": "Guatemala",
+   "Libyen": "Libya",
+   "Simbabwe": "Zimbabwe",
+   "Usbekistan": "Uzbekistan",
+   "Algerien": "Algeria",
+   "Island": "Iceland",
+   "Südafrika": "South Africa",
+   "Österreich": "Austria",
+   "Sudan": "Sudan",
+   "Grönland": "Greenland",
+   "Senegal": "Senegal",
+   "Kamerun": "Cameroon",
+   "Norwegen": "Norway",
+   "Mali": "Mali",
+   "Katar": "Qatar",
+   "Honduras": "Honduras",
+   "Zentralafrikanische Republik": "Central African Republic",
+   "Niger": "Niger",
+   "Dänemark": "Denmark",
+   "Armenien": "Armenia",
+   "Kolumbien": "Colombia",
+   "Südkorea": "South Korea",
+   "Mauretanien": "Mauritania",
+   "Finnland": "Finland",
+   "Bahrain": "Bahrain",
+   "Aserbaidschan": "Azerbaijan",
+   "Rumänien": "Romania",
+   "Belarus": "Belarus",
+   "Malta": "Malta",
+   "Slowenien": "Slovenia",
+   "Slowakei": "Slovakia",
+   "Laos": "Laos",
+   "Belize": "Belize",
+   "Kuba": "Cuba",
+   "Panama": "Panama",
+   "Zypern": "Cyprus",
+   "Bhutan": "Bhutan",
+   "Tadschikistan": "Tajikistan",
+   "Benin": "Benin",
+   "Dominica": "Dominica",
+   "Guyana": "Guyana",
+   "Litauen": "Lithuania",
+   "Ruanda": "Rwanda",
+   "Lettland": "Latvia",
+   "Nordmazedonien": "North Macedonia",
+   "Nordafrika": "North Africa",
+   "zwischen Europa und Asien": "between Europe and Asia",
+   "USA": "USA",
+   "Demokratische Republik Kongo": "DR Congo",
+   "Jordanien / Israel": "Jordan / Israel",
+   "Brasilien u. a.": "Brazil and others",
+   "Botswana": "Botswana",
+   "Nordatlantik": "North Atlantic",
+   "Südliche Sandwichinseln (Vereinigtes Königreich)": "South Sandwich Islands (United Kingdom)",
+   "USA (Hawaii)": "USA (Hawaii)",
+   "USA (Kalifornien)": "USA (California)",
+   "Palästina": "Palestine",
+   "Pazifischer Ozean (Marianengraben)": "Pacific Ocean (Mariana Trench)",
+   "Russland (Jakutien)": "Russia (Yakutia)",
+   "Norwegen (Spitzbergen)": "Norway (Svalbard)",
+   "Tristan da Cunha (Vereinigtes Königreich)": "Tristan da Cunha (United Kingdom)",
+   "Norwegen (Bouvetinsel)": "Norway (Bouvet Island)",
+   "Südpazifik": "South Pacific",
+   "China (Xinjiang)": "China (Xinjiang)",
+   "Grönland (Dänemark)": "Greenland",
+   "Georgien (Abchasien)": "Georgia (Abkhazia)",
+   "Chile / Argentinien": "Chile / Argentina",
+   "Elfenbeinküste": "Ivory Coast",
+   "Föderierte Staaten von Mikronesien": "Federated States of Micronesia",
+   "Republik Kongo": "Republic of the Congo"
+  },
+  "q": {
+   "Petra": "the rock city whose façade plays the Temple of the Holy Grail in “Indiana Jones and the Last Crusade”",
+   "Chinesische Mauer": "the longest structure on Earth",
+   "Mount Everest": "the highest mountain on Earth",
+   "Sahara": "the largest hot desert on Earth",
+   "Kaspisches Meer": "the largest lake on Earth",
+   "Vatikanstadt": "the smallest country in the world",
+   "Baikalsee": "the deepest lake on Earth",
+   "Victoriasee": "the largest lake in Africa",
+   "Kilimandscharo": "the highest mountain in Africa",
+   "Burj Khalifa": "the tallest building in the world",
+   "Angkor Wat": "the largest religious structure on Earth",
+   "Titicacasee": "the highest navigable lake on Earth",
+   "Pompeji": "the Roman city buried under ash when Vesuvius erupted in AD 79",
+   "Great Barrier Reef": "the largest coral reef on Earth",
+   "Totes Meer": "the lowest point on land",
+   "Salar de Uyuni": "the largest salt flat on Earth",
+   "Amazonas-Regenwald": "the largest rainforest on Earth",
+   "Galápagos-Inseln": "the island group where Charles Darwin gathered observations for his theory of evolution",
+   "Tschernobyl": "the site of the reactor disaster of 26 April 1986",
+   "Fukushima Daiichi": "the site of the 2011 nuclear disaster, triggered by an earthquake and a tsunami",
+   "Hiroshima": "the city where an atomic bomb was first used in war, in 1945",
+   "Nagasaki": "the city on which the second atomic bomb fell in 1945",
+   "Bikini-Atoll": "the Pacific atoll where the USA tested atomic bombs after the Second World War",
+   "Trinity Site": "the site of the first atomic bomb explosion in history (16 July 1945)",
+   "Titanic-Wrackstelle": "the spot in the North Atlantic where the wreck of the “Titanic” lies",
+   "Roswell": "the town around which the legend of the crashed UFO has grown since 1947",
+   "Waterloo": "the site of the 1815 battle that finally ended Napoleon's rule",
+   "Verdun": "the city of the longest battle of the First World War (1916)",
+   "Gettysburg": "the site of the 1863 battle that became the turning point of the American Civil War",
+   "Stalingrad": "the city where the turning point of the Second World War on the Eastern Front came in 1942/43",
+   "Omaha Beach": "the beach where US troops suffered their heaviest losses on D-Day 1944",
+   "Schlacht bei Hastings": "the place where William the Conqueror won the English crown in 1066",
+   "Thermopylen": "the narrow pass where 300 Spartans held up a huge Persian army in 480 BC",
+   "Berliner Mauer": "the wall that divided a city from 1961 to 1989",
+   "Kitty Hawk": "the place where the Wright brothers achieved the first powered, controlled flight in 1903",
+   "Dealey Plaza": "the plaza where President Kennedy was shot in 1963",
+   "Ground Zero": "the place where the Twin Towers of the World Trade Center collapsed on 11 September 2001",
+   "Lutherstadt Wittenberg": "the town where, according to tradition, Martin Luther posted his 95 Theses in 1517",
+   "Sarajevo": "the city where the shots that triggered the First World War were fired in 1914",
+   "Nürnberg": "the city of the trials of the main Nazi war criminals (1945/46)",
+   "Pearl Harbor": "the harbour where a surprise attack in 1941 drew the USA into the Second World War",
+   "Jebel Irhoud": "the site of the oldest known fossils assigned to Homo sapiens (about 300,000 years old)",
+   "Hadar (Lucy)": "the site where “Lucy”, a 3.2-million-year-old ancestor of humans, was found",
+   "Toros-Menalla (Toumaï)": "the site of perhaps the oldest ancestor of humans: Toumaï (about 7 million years)",
+   "Neandertal": "the valley where quarry workers found the bones in 1856 after which a whole human species was later named",
+   "Hell-Creek-Formation (Purgatorius)": "the area around Purgatory Hill, which gave its name to Purgatorius, probably the oldest known relative of the primates",
+   "Göbekli Tepe": "probably the oldest known temple complex in the world (about 11,000 years old)",
+   "Rosette (Raschid)": "the town where the stone that made it possible to decipher the hieroglyphs was found in 1799",
+   "Chengdu": "the city where the world's first paper money came into circulation around the year 1000",
+   "Siena": "the city of the bank regarded as the oldest bank in the world still in existence (founded 1472)",
+   "Amsterdam": "the city of the world's first stock exchange where shares could be freely bought and sold (1602)",
+   "Mainz": "the city where Johannes Gutenberg invented printing with movable type in Europe around 1450",
+   "Bologna": "the city of the oldest university in Europe (founded 1088)",
+   "Chauvet-Höhle": "the famous cave with pictures of lions and rhinoceroses that are more than 30,000 years old",
+   "Olympia": "the sanctuary of Zeus where the most famous sporting contests took place every four years in antiquity",
+   "Tokio": "the metropolitan area that was the largest in the world for a long time",
+   "Manila": "the most densely populated big city in the world (city proper)",
+   "Damaskus": "the capital regarded as the oldest continuously inhabited capital in the world",
+   "Plowdiw": "the city regarded as one of the oldest continuously inhabited cities in Europe",
+   "Istanbul": "the largest city that lies on two continents",
+   "Ulaanbaatar": "the coldest capital in the world",
+   "Brasília": "the capital that was built from nothing on the drawing board in just over three years, from 1956 to 1960",
+   "Kiruna": "the town that has to move bit by bit because of a mine",
+   "Methusalem (Langlebige Kiefer)": "the home of the oldest confirmed non-clonal tree on Earth (about 4,800 years old)",
+   "Pando": "the heaviest known living organism on Earth: an aspen forest that is actually a single tree",
+   "Zavodovski": "the volcanic island with one of the largest chinstrap penguin colonies on Earth",
+   "Madagaskar": "the island that is the natural home of lemurs",
+   "Komodo": "the home of the largest living lizard on Earth",
+   "Monarchfalter-Reservat": "the place where millions of monarch butterflies spend the winter",
+   "Daintree-Regenwald": "the rainforest that is among the oldest on Earth",
+   "Wolong": "probably the most famous reserve for giant pandas",
+   "Hobbiton": "the purpose-built village of the hobbits from “The Lord of the Rings”",
+   "Glenfinnan-Viadukt": "the railway bridge the Hogwarts Express crosses in the Harry Potter films",
+   "Dubrovnik": "the city that served as King's Landing in “Game of Thrones”",
+   "Skellig Michael": "the rocky island where Luke Skywalker lives in “Star Wars”",
+   "Matmata": "the village of cave dwellings where Luke Skywalker's home was filmed for “Star Wars”",
+   "Kauaʻi": "the island where many scenes of “Jurassic Park” were filmed",
+   "Maienfeld": "the little town near which the story of Heidi is set",
+   "Studio Babelsberg": "one of the oldest large film studios in the world, where “Metropolis” was shot",
+   "Hollywood": "the district that became world-famous as the “Dream Factory”",
+   "Cannes": "the city of the famous film festival with the Palme d'Or",
+   "Alnwick Castle": "the castle that served as the setting for Hogwarts in the first Harry Potter films",
+   "Skopelos": "the island where large parts of “Mamma Mia!” were filmed",
+   "Ouarzazate": "the town called the “Hollywood of the desert” because of its huge film studios",
+   "Wadi Rum": "the desert that plays Mars in the film “The Martian”",
+   "Cinecittà": "the famous film studio whose name means “cinema city”",
+   "King’s Cross Station": "the station where platform 9¾ is located in “Harry Potter”",
+   "Pinewood Studios": "the film studio where many James Bond films were made",
+   "Aconcagua": "the highest mountain in South America",
+   "Elbrus": "the highest mountain in Europe (border along the main ridge of the Caucasus)",
+   "Oberer See": "the largest freshwater lake on Earth (by area)",
+   "Heilige Moschee von Mekka": "the largest mosque in the world",
+   "Verbotene Stadt": "the largest palace complex in the world",
+   "Atacamawüste": "the driest desert outside the poles",
+   "Denali": "the highest mountain in North America",
+   "Salto Ángel": "the highest waterfall on Earth",
+   "Mauna Kea": "the highest mountain – measured from the sea floor",
+   "Mount Kosciuszko": "the highest mountain on the Australian mainland",
+   "Chimborazo": "the summit closest to space",
+   "Sơn-Đoòng-Höhle": "the largest cave on Earth",
+   "Death Valley": "the hottest place ever measured on Earth",
+   "Serengeti-Nationalpark": "the site of the most famous land migration of mammals: millions of wildebeest, zebras and gazelles travel in a great loop",
+   "Carstensz-Pyramide": "the highest mountain in Oceania",
+   "Tikal": "the Maya city in the jungle that served as the rebel base in “Star Wars”",
+   "Uruk": "the city from which the oldest known writing tablets come (around 3300 BC)",
+   "Challengertief": "the deepest point of the oceans",
+   "Oimjakon": "the coldest permanently inhabited settlement on Earth",
+   "Mawsynram": "the wettest place on Earth",
+   "Longyearbyen": "the city regarded as the northernmost in the world",
+   "Ushuaia": "the city regarded as the southernmost in the world",
+   "Tristan da Cunha": "the most remote inhabited place on Earth",
+   "Bouvetinsel": "the most remote island on Earth",
+   "Point Nemo": "the point in the ocean farthest from any land",
+   "Kontinentaler Pol der Unzugänglichkeit": "the point on land farthest from the sea (Eurasia)",
+   "Grönland": "the largest island on Earth",
+   "La Paz": "the highest seat of government in the world",
+   "Reykjavík": "the northernmost capital of an independent state",
+   "Wellington": "the southernmost capital of an independent state",
+   "La Rinconada": "the town regarded as the highest town in the world",
+   "Werjowkina-Höhle": "the deepest known cave on Earth",
+   "Ojos del Salado": "the highest volcano on Earth",
+   "Dallol": "the place with the highest average annual temperature",
+   "Kap Hoorn": "the southernmost cape of South America",
+   "Kap Agulhas": "the southern tip of Africa",
+   "Vredefort-Krater": "the largest known impact crater on Earth",
+   "Catatumbo-Gewitter": "the place with the most lightning on Earth",
+   "General Sherman Tree": "the tree with the largest trunk volume on Earth",
+   "Kola-Bohrung": "the deepest vertically drilled hole on Earth",
+   "Bay of Fundy": "the bay with the highest tidal range on Earth",
+   "Sardes": "the capital of the Lydian kingdom, in whose realm the world's first coins were minted around 600 BC",
+   "Stufenpyramide von Sakkara": "the oldest pyramid in Egypt and the country's first large stone building (around 2650 BC)",
+   "Mammoth-Cave-Nationalpark": "the longest cave system on Earth",
+   "Qumran": "the site where the Dead Sea Scrolls, the oldest surviving manuscripts of the Hebrew Bible, were found",
+   "Tongariro-Nationalpark": "the national park with the volcano that is Mount Doom in “The Lord of the Rings”",
+   "Białowieża": "the last great primeval forest in the European lowlands, home of the European bison",
+   "Redwood-Nationalpark": "the national park with the tallest known tree on Earth"
+  },
+  "fact": {
+   "Petra": "The famous façade, the “Treasury”, is known from “Indiana Jones and the Last Crusade”.",
+   "Chinesische Mauer": "All sections together are about 21,000 km long according to a Chinese survey from 2012 – more than half the length of the equator.",
+   "Mount Everest": "8,849 m above sea level (survey of 2020). The summit lies exactly on the border between Nepal and China.",
+   "Sahara": "At over 9 million km² it is almost as big as the USA. Only the ice deserts of Antarctica and the Arctic are larger.",
+   "Kaspisches Meer": "About 371,000 km² – larger than Germany. It is called a “sea” because of its huge size, although it is a lake (its water is slightly salty).",
+   "Vatikanstadt": "Only 0.44 km² in area, with fewer than 1,000 inhabitants. Walking all the way around it takes less than an hour.",
+   "Baikalsee": "Up to 1,642 m deep and about 25 million years old. It holds roughly a fifth of the world's liquid fresh water.",
+   "Victoriasee": "About 68,000 km²; Uganda, Kenya and Tanzania share it. The White Nile begins here.",
+   "Kilimandscharo": "5,895 m high – the highest free-standing mountain on Earth. Despite being close to the equator, there is ice on its summit.",
+   "Burj Khalifa": "828 m tall, opened in 2010. In clear weather its tip can be seen from almost 100 km away.",
+   "Angkor Wat": "The 12th-century temple complex covers about 1.6 km². It even appears on Cambodia's flag.",
+   "Titicacasee": "It lies at an altitude of 3,812 m between Peru and Bolivia – even passenger ships sail on it.",
+   "Pompeji": "The ash preserved houses, wall paintings and even bread in the ovens. Excavations began in the 18th century and are still going on today.",
+   "Great Barrier Reef": "Over 2,300 km long and made up of about 2,900 individual reefs – the largest structure built by living things on Earth.",
+   "Totes Meer": "Its shore is now about 438 m below sea level. The water is so salty that you cannot sink in it. The water level keeps falling every year.",
+   "Salar de Uyuni": "About 10,000 km² of salt crust at 3,650 m altitude – so flat that satellites use it to check their altitude measurements.",
+   "Amazonas-Regenwald": "About 5.5 million km² in size, spread across nine countries. Around one in ten known animal and plant species lives here.",
+   "Galápagos-Inseln": "Darwin visited the islands in 1835. Galápagos giant tortoises, marine iguanas and Darwin's finches live here and nowhere else.",
+   "Tschernobyl": "On 26 April 1986 reactor 4 exploded here. The exclusion zone of about 2,600 km² is still hardly populated today – but wolves and wild horses live there.",
+   "Fukushima Daiichi": "On 11 March 2011 an undersea earthquake triggered a tsunami that knocked out the power plant's cooling. Over 100,000 people had to leave their homes for a time.",
+   "Hiroshima": "The bomb exploded on 6 August 1945 at 8:15 a.m. The ruin of the industrial hall, the “Atomic Bomb Dome”, stands as a memorial and is a UNESCO World Heritage Site.",
+   "Nagasaki": "On 9 August 1945, three days after Hiroshima. The actual target was the city of Kokura; because of poor visibility Nagasaki was hit instead.",
+   "Bikini-Atoll": "From 1946 to 1958 there were 23 nuclear tests here; the inhabitants had to leave the islands. The two-piece swimsuit is also named after the atoll.",
+   "Trinity Site": "In the middle of the New Mexico desert the USA detonated the first atomic bomb on 16 July 1945. The site is open to visitors only a few days a year.",
+   "Titanic-Wrackstelle": "The Titanic sank on 15 April 1912 on her maiden voyage. The wreck lies at a depth of about 3,800 m, roughly 650 km south of Newfoundland.",
+   "Roswell": "In 1947 a farmer near Roswell found strange debris. The military first spoke of a “flying saucer”, then of a weather balloon; later it was said to have been a secret research balloon. Today Roswell has a UFO museum.",
+   "Waterloo": "On 18 June 1815 the British, Dutch and Prussians defeated Napoleon. He was then exiled to the island of St Helena.",
+   "Verdun": "From February to December 1916 about 300,000 soldiers died here, and the front barely moved. In 1984 Mitterrand and Kohl held hands here.",
+   "Gettysburg": "It was here that President Lincoln gave his famous “Gettysburg Address” in November 1863 – it lasted only about two minutes.",
+   "Stalingrad": "The battle lasted from August 1942 to February 1943. Since 1961 the city has been called Volgograd.",
+   "Omaha Beach": "D-Day was the largest landing from the sea there has ever been: about 156,000 Allied soldiers reached Normandy on the first day – by sea and from the air.",
+   "Schlacht bei Hastings": "The Normans won on 14 October 1066. The battle is depicted on the Bayeux Tapestry, which is about 70 m long.",
+   "Thermopylen": "The name means “hot gates” – after the warm springs there. King Leonidas and his men held up the Persian army for several days.",
+   "Berliner Mauer": "The wall around West Berlin was about 155 km long. On 9 November 1989 the border opened.",
+   "Kitty Hawk": "The first flight on 17 December 1903 lasted 12 seconds and covered 37 m. Today a memorial stands there.",
+   "Dealey Plaza": "On 22 November 1963 John F. Kennedy was hit here in his car. The case still fuels conspiracy theories today.",
+   "Ground Zero": "The Twin Towers of the World Trade Center stood here. Today two reflecting pools with the names of the victims commemorate them.",
+   "Lutherstadt Wittenberg": "The posting of the theses is regarded as the beginning of the Reformation. The Castle Church is a UNESCO World Heritage Site.",
+   "Sarajevo": "On 28 June 1914 the Austrian heir to the throne, Franz Ferdinand, was shot here. A few weeks later the war began.",
+   "Nürnberg": "The trial took place in Courtroom 600 of the Palace of Justice. It is regarded as a milestone of international criminal law.",
+   "Pearl Harbor": "On 7 December 1941 Japanese aircraft attacked the US fleet. Today a memorial stands above the sunken battleship “Arizona”.",
+   "Jebel Irhoud": "The site was discovered in 1960 during quarrying. A new dating in 2017 gave about 300,000 years – until then finds from Ethiopia (about 200,000 years) were considered the oldest.",
+   "Hadar (Lucy)": "The skeleton was found in 1974 in the Afar Triangle. She is called Lucy after the Beatles song “Lucy in the Sky with Diamonds”, which was playing in camp that evening.",
+   "Toros-Menalla (Toumaï)": "The skull was found in the Djurab Desert in 2001. Researchers are still debating whether Toumaï already walked upright and really belongs to our ancestors.",
+   "Neandertal": "The teacher Johann Carl Fuhlrott recognised the bones found in 1856 as the remains of a distinct human species. The valley is named after the poet Joachim Neander.",
+   "Hell-Creek-Formation (Purgatorius)": "Purgatorius was a small, mouse-like animal that lived shortly after the dinosaurs died out. Researchers disagree on whether it was already a true primate.",
+   "Göbekli Tepe": "The stone pillars were set up by hunter-gatherers – long before pottery and the wheel, and around the time farming was just beginning.",
+   "Rosette (Raschid)": "The stone bears the same text in three scripts. With it, Jean-François Champollion deciphered the hieroglyphs in 1822.",
+   "Chengdu": "Merchants in Sichuan first used promissory notes; from about 1024 the state issued paper money: the “jiaozi”.",
+   "Siena": "The bank Monte dei Paschi di Siena was founded in 1472 and still exists today.",
+   "Amsterdam": "The Dutch East India Company issued the first freely tradable shares in 1602.",
+   "Mainz": "The famous Gutenberg Bible was produced around 1455. The Gutenberg Museum in Mainz is getting a new home at the moment; until then there is an exhibition in the Natural History Museum.",
+   "Bologna": "The University of Bologna is considered to have been founded in 1088 and has never closed since.",
+   "Chauvet-Höhle": "It was only discovered in 1994 and is so well preserved because a rockfall sealed the entrance. Visitors are not allowed in; there is a replica.",
+   "Olympia": "The Olympic flame for the modern Games is still lit here today.",
+   "Tokio": "Depending on how it is defined, 33 to 37 million people live in the Greater Tokyo area – about as many as in the whole of Poland.",
+   "Manila": "About 43,000 people live on one square kilometre of the city area – in Berlin it is about 4,000.",
+   "Damaskus": "People have lived here for many thousands of years. The old town is a UNESCO World Heritage Site.",
+   "Plowdiw": "Traces of settlement are about 8,000 years old. In 2019 Plovdiv was European Capital of Culture.",
+   "Istanbul": "The Bosphorus separates the European from the Asian part. The city used to be called Byzantium and Constantinople.",
+   "Ulaanbaatar": "The average annual temperature is just below 0 °C; in winter it often drops below −30 °C.",
+   "Brasília": "The city was inaugurated in 1960; its layout resembles an aeroplane. It is a UNESCO World Heritage Site.",
+   "Kiruna": "Iron ore is mined under the town, so the ground is sinking. Even the big red wooden church was moved to a new site in 2025.",
+   "Methusalem (Langlebige Kiefer)": "A bristlecone pine in the White Mountains, over 4,800 years old. The forest service does not reveal exactly where it stands, so that it is not damaged.",
+   "Pando": "All of the roughly 47,000 trunks share one root system and are genetically identical. The weight is estimated at about 6,000 tonnes.",
+   "Zavodovski": "In 2011 about 540,000 pairs of chinstrap penguins still bred here; in 2025 there were only about 200,000 – there is less krill in the warmer sea. The penguins breed on an active volcano.",
+   "Madagaskar": "More than 80% of the plant and animal species exist nowhere else in the world.",
+   "Komodo": "Komodo dragons grow up to 3 m long and weigh over 70 kg. They live on only a few Indonesian islands.",
+   "Monarchfalter-Reservat": "Every autumn the butterflies fly up to 4,000 km from Canada and the USA to get here. They need several generations for the return journey north.",
+   "Daintree-Regenwald": "The rainforest reaches down to the sea and lies right next to the Great Barrier Reef.",
+   "Wolong": "About 1,800 giant pandas still live in the wild – most of them in Sichuan province.",
+   "Hobbiton": "For the film the village was built on a sheep farm. Today you can visit the hobbit holes.",
+   "Glenfinnan-Viadukt": "The viaduct is about 380 m long and has 21 arches. Today a steam train with tourists runs here.",
+   "Dubrovnik": "The city wall is almost 2 km long; the old town is a UNESCO World Heritage Site.",
+   "Skellig Michael": "A medieval monastery stands on the rock in the Atlantic. The island is a UNESCO World Heritage Site.",
+   "Matmata": "People here live in caves underground. A cave hotel served as the home of Luke Skywalker's family in “Star Wars”.",
+   "Kauaʻi": "The island's mountains and coasts are known from “Jurassic Park”. Because of its green landscape Kauaʻi is called the “Garden Isle”.",
+   "Maienfeld": "The story of Heidi and her grandfather (Johanna Spyri, 1880) is set in the mountains above Maienfeld. There is a Heidi village there.",
+   "Studio Babelsberg": "The studio near Potsdam was founded in 1912. “The Blue Angel” and many films up to the present day were made here too.",
+   "Hollywood": "The famous sign first stood in 1923 for a housing development and read “Hollywoodland”.",
+   "Cannes": "The film festival has taken place every May since 1946. The best film receives the Palme d'Or.",
+   "Alnwick Castle": "Among other things, the pupils' first flying lesson was filmed here.",
+   "Skopelos": "The little white chapel of Agios Ioannis on a rock is known from the film.",
+   "Ouarzazate": "“Gladiator” and “Game of Thrones”, among others, were filmed here and in the surrounding area.",
+   "Wadi Rum": "The red sand desert with its rock towers is a UNESCO World Heritage Site.",
+   "Cinecittà": "The studio opened in 1937. “Ben-Hur” (1959) and films by Federico Fellini, among others, were made here.",
+   "King’s Cross Station": "In the station concourse half a luggage trolley sticks out of the wall – the “Platform 9¾” for photos.",
+   "Pinewood Studios": "On the site stands the “007 Stage”, one of the largest sound stages in the world.",
+   "Aconcagua": "6,961 m high – the highest mountain outside Asia.",
+   "Elbrus": "5,642 m high, an extinct volcano in the Caucasus. If you do not count the Caucasus as part of Europe, Mont Blanc is the highest.",
+   "Oberer See": "About 82,000 km². By volume of water, however, Lake Baikal is the largest freshwater lake.",
+   "Heilige Moschee von Mekka": "The Kaaba stands in its centre. During the Hajj pilgrimage more than two million people pray here at the same time.",
+   "Verbotene Stadt": "About 72 hectares with almost 1,000 buildings. From 1420 to 1912 the Chinese emperors lived here.",
+   "Atacamawüste": "In some places it has not rained for decades. NASA tests equipment for Mars here.",
+   "Denali": "6,190 m high. From its base to the summit it rises about 5,500 m – more than Mount Everest.",
+   "Salto Ángel": "979 m high, 807 m of it in free fall – almost 20 times as high as Niagara Falls.",
+   "Mauna Kea": "Only about 4,200 m above the sea, but over 10,000 m measured from the sea floor – higher than Mount Everest.",
+   "Mount Kosciuszko": "Only 2,228 m high – the summit is easy to reach on foot.",
+   "Chimborazo": "6,263 m high. Because the Earth is thicker at the equator, its summit is about 2 km farther from the centre of the Earth than that of Mount Everest.",
+   "Sơn-Đoòng-Höhle": "The main cave is in places about 200 m high – it has its own jungle growing inside, and clouds form. It was only explored in 2009.",
+   "Death Valley": "On 10 July 1913, 56.7 °C was measured here. The lowest point lies 86 m below sea level.",
+   "Serengeti-Nationalpark": "About 1.5 million wildebeest and hundreds of thousands of zebras and gazelles migrate through Tanzania and Kenya every year.",
+   "Carstensz-Pyramide": "4,884 m high, on the island of New Guinea – with small glaciers, almost on the equator.",
+   "Tikal": "The tall temples rise out of the rainforest. In “Star Wars” (1977) it plays the base on the moon Yavin 4.",
+   "Uruk": "The first clay tablets recorded counts and supplies – so writing came about for bookkeeping.",
+   "Challengertief": "About 10,900 m deep in the Mariana Trench. Mount Everest would disappear in it – with 2 km of water above it.",
+   "Oimjakon": "−67.7 °C was measured here. In winter cars often stay running all day, because otherwise they would not start again.",
+   "Mawsynram": "On average almost 12,000 mm of rain falls per year – about 15 times as much as in Germany.",
+   "Longyearbyen": "At 78° north. From mid-November to the end of January the sun stays completely below the horizon (polar night). The world's seed vault is nearby.",
+   "Ushuaia": "At 55° south in Tierra del Fuego. Most ships to Antarctica set off from here.",
+   "Tristan da Cunha": "About 220 inhabitants, no airport. The nearest inhabited place, St Helena, is about 2,400 km away.",
+   "Bouvetinsel": "Uninhabited and almost completely covered in ice. The nearest land, Antarctica, is about 1,700 km away.",
+   "Point Nemo": "About 2,700 km to the nearest coast. The astronauts on the ISS are often the nearest humans – decommissioned spacecraft are sunk here.",
+   "Kontinentaler Pol der Unzugänglichkeit": "In north-west China, about 2,650 km from the nearest sea.",
+   "Grönland": "About 2.2 million km² in size and around 80% covered in ice; only about 57,000 people live there.",
+   "La Paz": "At about 3,600 m altitude. The capital according to the constitution is Sucre, but the government and parliament sit in La Paz.",
+   "Reykjavík": "At 64° north. In summer it hardly gets dark at night, in winter there are only about four hours of daylight.",
+   "Wellington": "At 41° south on Cook Strait – and known as “Windy Wellington” because of the winds there.",
+   "La Rinconada": "A gold-mining town at about 5,100 m altitude in the Andes – higher than Mont Blanc (4,806 m).",
+   "Werjowkina-Höhle": "Over 2,200 m deep. Cavers need several days to reach the bottom.",
+   "Ojos del Salado": "6,893 m high, on the border between Chile and Argentina – in the middle of the Atacama Desert.",
+   "Dallol": "An average of about 35 °C over the year. Salt and hot acid springs colour the ground yellow, green and orange.",
+   "Kap Hoorn": "The Atlantic and the Pacific meet here. Rounding it was long considered one of the most dangerous sea routes.",
+   "Kap Agulhas": "Africa's southern tip is not the Cape of Good Hope but Cape Agulhas. This is where the Atlantic and the Indian Ocean meet.",
+   "Vredefort-Krater": "About two billion years ago an asteroid struck here. The crater was originally about 250 km wide.",
+   "Catatumbo-Gewitter": "On more than 140 nights a year lightning flashes over the mouth of the Catatumbo River where it meets Lake Maracaibo – often for hours without a break.",
+   "General Sherman Tree": "A giant sequoia, 84 m tall and about 2,200 years old (estimate). By volume of wood it is the largest tree on Earth.",
+   "Kola-Bohrung": "12,262 m deep, drilled until 1989 – the hole is only 23 cm wide.",
+   "Bay of Fundy": "Between low and high tide the water rises by up to 16 m – as high as a five-storey house.",
+   "Sardes": "The first coins were made of electrum, a natural gold-silver alloy. The Lydian king Croesus was proverbially rich.",
+   "Stufenpyramide von Sakkara": "The architect Imhotep stacked six steps of stone on top of each other. The pyramid is about 62 m high.",
+   "Mammoth-Cave-Nationalpark": "Over 680 km of passages have already been surveyed, and new ones are still being found.",
+   "Qumran": "A shepherd boy found the first scrolls in a cave in 1947. They are about 2,000 years old.",
+   "Tongariro-Nationalpark": "The volcano Ngauruhoe plays Mount Doom in the film. The park is a UNESCO World Heritage Site.",
+   "Białowieża": "The forest lies on the border between Poland and Belarus. The European bison, Europe's heaviest land animal, had been wiped out in the wild and was reintroduced here.",
+   "Redwood-Nationalpark": "The coast redwood “Hyperion” is about 116 m tall. Exactly where it stands is kept secret."
+  },
+  "info": {
+   "Mount Rushmore": "The Mount Rushmore National Memorial is a monument completed in 1941, made up of monumental portrait heads of the four US presidents regarded, up to the time it was made, as the most important and symbolic. Each portrait is 18 metres high.",
+   "Karakum": "The Karakum is a desert in Central Asia. Together with the neighbouring deserts Kyzylkum (“Red Sand”) and Aralkum it takes up most of the inner lowland of Turan. It is a rain-shadow desert. The Karakum lies west of the Amu Darya river and belongs almost entirely to Turkmenistan; only at its northern edge does Uzbekistan also have a share.",
+   "Wadi Rum": "Wadi Rum is the largest wadi in Jordan. Its rock walls consist of sandstone and granite. As a protected area of 740 km² it was added to the UNESCO World Heritage List in 2011.",
+   "Tsodilo": "The Tsodilo Hills are a range of hills in the north of the Kalahari in the North-West District of Botswana, about 53 kilometres south-west of Shakawe. In 1997 the hills and their surroundings were added to the UNESCO World Heritage list as a cultural site.",
+   "Point Nemo": "Point Nemo is the oceanic pole of inaccessibility: the point in the ocean farthest from any land. It lies in the South Pacific at about 48°52′ S, 123°23′ W.",
+   "Kontinentaler Pol der Unzugänglichkeit": "The Eurasian pole of inaccessibility is the point on land farthest from any ocean. It lies in the Dzungarian Basin of Xinjiang in north-west China.",
+   "Namib-Skelettküste-Nationalpark": "The Namib-Skeleton Coast National Park is the largest protected area in Namibia and the eighth largest in the world. It was created in 2010 by merging the Skeleton Coast, Namib-Naukluft, Sperrgebiet and Dorob national parks, the Fish River Canyon and the Meob-Chamais marine protected area, and it is part of the transboundary Iona-Skeleton Coast park.",
+   "Nationalpark Coiba": "Coiba National Park is a national park off the Pacific coast of Panama, in the Gulf of Chiriquí. It is named after Coiba, the largest island in Central America (494 km²), which forms part of the park."
+  },
+  "edits": {
+   "Kauaʻi": [
+    [
+     "Kauai, sometimes written Kauai, is",
+     "Kauaʻi (also spelled Kauai) is"
+    ]
+   ],
+   "Tempel von Edfu": [
+    [
+     "in Koine Greek as and in Latin as",
+     "in Latin as"
+    ]
+   ],
+   "Purnululu-Nationalpark": [
+    [
+     "the park was inscribed as follows:... remote area managed as wilderness.",
+     "the park is known for the beehive-shaped sandstone towers of the Bungle Bungle Range."
+    ]
+   ],
+   "Epidauros": [
+    [
+     "Since 2010 they belong to the new municipality of Epidaurus, part of the regional unit of Argolis. The chair of the municipality is the town Lygourio.",
+     "The ancient sanctuary of Asclepius and its famous theatre were inscribed on the UNESCO World Heritage List in 1988."
+    ]
+   ],
+   "Shwedagon": [
+    [
+     "the Golden Pagoda, Kyaik Dagon is a gilded",
+     "the Golden Pagoda, is a gilded"
+    ]
+   ],
+   "Gangotri-Gletscher": [
+    [
+     "Gangotri glacier is located",
+     "The Gangotri Glacier is located"
+    ],
+    [
+     "This glacier, one of the primary sources of the Ganges and is also",
+     "This glacier is one of the primary sources of the Ganges and is also"
+    ]
+   ],
+   "Kathedrale von Burgos": [
+    [
+     "The Metropolitan Cathedral Basilica Cathedral of Saint Mary is a Catholic",
+     "Burgos Cathedral, formally the Metropolitan Cathedral Basilica of Saint Mary, is a Catholic"
+    ]
+   ],
+   "Nationalpark Ichkeul": [
+    [
+     "Lake Ichkeul is a lake in northern Tunisia, located 20 kilometres (12 miles) to Bizerte,",
+     "Ichkeul National Park is centred on Lake Ichkeul, a lake in northern Tunisia, 20 kilometres (12 miles) from Bizerte,"
+    ]
+   ],
+   "Trolltunga": [
+    [
+     "elevaton",
+     "elevation"
+    ]
+   ],
+   "Great-Basin-Nationalpark": [
+    [
+     "Established 40 years ago in 1986,",
+     "Established in 1986,"
+    ]
+   ],
+   "Amarna": [
+    [
+     "Nile River, In the modern",
+     "Nile River, in the modern"
+    ]
+   ],
+   "Hierapolis": [
+    [
+     "Cybele, It was famous",
+     "Cybele. It was famous"
+    ]
+   ],
+   "Reichenbachfall": [
+    [
+     "which drop a height of 250 metres",
+     "which drops 250 metres"
+    ]
+   ],
+   "Golestanpalast": [
+    [
+     "eight palatial royal structures surrounded by a wall, today used",
+     "eight palatial royal structures, today used"
+    ]
+   ],
+   "Monte Albán": [
+    [
+     " (17.043° N, 96.767°W)",
+     ""
+    ]
+   ],
+   "Stade Vélodrome": [
+    [
+     "The Stade Vélodrome, known for sponsorship reasons as the CEPAC Vélodrome since July 2026, is",
+     "The Stade Vélodrome is"
+    ]
+   ],
+   "Nationalpark Abisko": [
+    [
+     "is a National Park in Sweden",
+     "is a national park in northern Sweden"
+    ]
+   ],
+   "Nationalpark Picos de Europa": [
+    [
+     "is a National Park in the Picos",
+     "is a national park in the Picos"
+    ]
+   ],
+   "Nationalpark Réunion": [
+    [
+     "is a National Park of France",
+     "is a national park of France"
+    ]
+   ],
+   "Schloss Sanssouci": [
+    [
+     "Schloss Sanssouci is a historical",
+     "Sanssouci Palace is a historical"
+    ]
+   ],
+   "Wieskirche": [
+    [
+     "The Pilgrimage Church of Wies is",
+     "The Wieskirche (Pilgrimage Church of Wies) is"
+    ]
+   ],
+   "Gur-Emir-Mausoleum": [
+    [
+     "or Guri Amir is a",
+     "or Guri Amir, is a"
+    ]
+   ],
+   "Semeru": [
+    [
+     "third tallest volcano mountain",
+     "third-tallest volcano"
+    ]
+   ]
+  }
+ },
+ "pt": {
+  "names": {
+   "Hängende Gärten der Semiramis": "Jardins Suspensos da Babilônia",
+   "Moskauer Kreml": "Kremlin de Moscou",
+   "Amsterdam": "Amsterdã",
+   "Dom von Helsinki": "Catedral de Helsinque",
+   "Grönland": "Groenlândia",
+   "Nordost-Grönland-Nationalpark": "Parque Nacional do Nordeste da Groenlândia",
+   "Ilulissat-Eisfjord": "Fiorde de Gelo de Ilulissat",
+   "Tower Bridge": "Tower Bridge",
+   "Ulmer Münster": "Catedral de Ulm",
+   "Frauenkirche Dresden": "Frauenkirche de Dresden",
+   "Maracanã": "Maracanã",
+   "Arches-Nationalpark": "Parque Nacional de Arches",
+   "Soccer City": "Soccer City (Estádio FNB)",
+   "Stari most": "Stari Most (Mostar)",
+   "Trinity Site": "Local do Teste Trinity",
+   "Hadar (Lucy)": "Hadar (Lucy)",
+   "Hell-Creek-Formation (Purgatorius)": "Formação Hell Creek (Purgatorius)",
+   "Methusalem (Langlebige Kiefer)": "Matusalém (pinheiro-de-cerdas)",
+   "Ground Zero": "Ground Zero",
+   "Lutherstadt Wittenberg": "Wittenberg",
+   "Nürnberg": "Nuremberg",
+   "Pearl Harbor": "Pearl Harbor",
+   "Waterloo": "Waterloo",
+   "Verdun": "Verdun",
+   "Gettysburg": "Gettysburg",
+   "Stalingrad": "Stalingrado",
+   "Cannes": "Cannes",
+   "Rosette (Raschid)": "Roseta (Rashid)",
+   "Terrakotta-Armee": "Exército de Terracota",
+   "Sommerpalast": "Palácio de Verão",
+   "Kathedrale von Florenz": "Catedral de Florença",
+   "Schloss Caserta": "Palácio Real de Caserta",
+   "Taklamakan": "Deserto de Taklamakan",
+   "Point Nemo": "Ponto Nemo",
+   "Kontinentaler Pol der Unzugänglichkeit": "Polo Eurasiático de Inacessibilidade",
+   "Mount Everest": "Monte Everest",
+   "Challengertief": "Abismo Challenger",
+   "Tokio": "Tóquio",
+   "Pyramiden von Gizeh": "Pirâmides de Gizé",
+   "Tempel der Artemis": "Templo de Ártemis",
+   "Mount Rushmore": "Monte Rushmore",
+   "Zuckerhut": "Pão de Açúcar",
+   "Kitty Hawk": "Kitty Hawk",
+   "Toros-Menalla (Toumaï)": "Toros-Menalla (Toumaï)",
+   "Daintree-Regenwald": "Floresta Tropical de Daintree",
+   "Hobbiton": "Hobbiton",
+   "Mawsynram": "Mawsynram",
+   "Werjowkina-Höhle": "Caverna Veryovkina",
+   "Dallol": "Dallol",
+   "Badshahi-Moschee": "Mesquita Badshahi",
+   "Imam-Moschee (Isfahan)": "Mesquita do Imã (Isfahan)",
+   "Sabrata": "Sabrata",
+   "Nationalpark W": "Parque Nacional W",
+   "Tsodilo": "Colinas de Tsodilo",
+   "Manas-Nationalpark": "Parque Nacional de Manas",
+   "Birka": "Birka",
+   "Rheinfall": "Cataratas do Reno",
+   "Kul-Scharif-Moschee": "Mesquita Kul Sharif",
+   "Mana-Pools-Nationalpark": "Parque Nacional de Mana Pools",
+   "Sequoia-Nationalpark": "Parque Nacional Sequoia",
+   "Ibn-Tulun-Moschee": "Mesquita de Ibn Tulun",
+   "Tatra-Nationalpark": "Parque Nacional de Tatra (Eslováquia)",
+   "Triglav-Nationalpark": "Parque Nacional de Triglav",
+   "Lala-Mustafa-Pascha-Moschee": "Mesquita Lala Mustafa Paxá",
+   "Nasir al-Mulk-Moschee": "Mesquita Nasir al-Mulk",
+   "Jog-Wasserfälle": "Cataratas Jog",
+   "Chobe-Nationalpark": "Parque Nacional de Chobe",
+   "Fiordland-Nationalpark": "Parque Nacional de Fiordland",
+   "Nationalpark Pendjari": "Parque Nacional de Pendjari",
+   "Zhangjiajie": "Zhangjiajie",
+   "Livingstonefälle": "Cataratas Livingstone",
+   "Namib-Skelettküste-Nationalpark": "Parque Nacional da Costa dos Esqueletos (Namib-Skeleton Coast)",
+   "Krimmler Wasserfälle": "Cataratas de Krimml",
+   "Nationalpark Slowakisches Paradies": "Parque Nacional Paraíso Eslovaco",
+   "Trakai-Nationalpark": "Parque Nacional de Trakai",
+   "Nationalpark Abisko": "Parque Nacional de Abisko",
+   "Nationalpark Sutjeska": "Parque Nacional de Sutjeska",
+   "Darialschlucht": "Garganta de Darial",
+   "Nationalpark Retezat": "Parque Nacional de Retezat",
+   "Abel-Tasman-Nationalpark": "Parque Nacional de Abel Tasman",
+   "Aukštaitija-Nationalpark": "Parque Nacional de Aukštaitija",
+   "Nationalpark Écrins": "Parque Nacional de Écrins",
+   "Kanha-Nationalpark": "Parque Nacional de Kanha",
+   "Killarney-Nationalpark": "Parque Nacional de Killarney",
+   "Nationalpark Marojejy": "Parque Nacional de Marojejy",
+   "Tal der Geysire": "Vale dos Gêiseres",
+   "Kristallhöhle von Naica": "Caverna dos Cristais (Naica)",
+   "Magura": "Caverna de Magura",
+   "Matka-Canyon": "Cânion de Matka",
+   "Apokalypse-Grotte": "Gruta do Apocalipse",
+   "Tiger-Sprung-Schlucht": "Garganta do Salto do Tigre",
+   "Reykjavík": "Reykjavík",
+   "Fukushima Daiichi": "Fukushima Daiichi",
+   "Tschernobyl": "Chernobil",
+   "KZ Auschwitz": "Campo de concentração de Auschwitz",
+   "KZ Buchenwald": "Campo de concentração de Buchenwald",
+   "KZ Mauthausen": "Campo de concentração de Mauthausen",
+   "KZ Bergen-Belsen": "Campo de concentração de Bergen-Belsen",
+   "Vernichtungslager Treblinka": "Campo de extermínio de Treblinka",
+   "KZ Majdanek": "Campo de concentração de Majdanek",
+   "Vernichtungslager Sobibor": "Campo de extermínio de Sobibor",
+   "Amazonas-Regenwald": "Floresta Amazônica",
+   "Galápagos-Inseln": "Ilhas Galápagos",
+   "Qubāʾ-Moschee": "Mesquita de Quba",
+   "Karnak-Tempel": "Templo de Karnak",
+   "Kloster Geghard": "Mosteiro de Geghard",
+   "Nicäa": "Niceia",
+   "Corbett-Nationalpark": "Parque Nacional Jim Corbett",
+   "Naracoorte-Caves-Nationalpark": "Cavernas de Naracoorte",
+   "Nationalpark Nyungwe": "Parque Nacional de Nyungwe",
+   "Nationalpark Coiba": "Parque Nacional de Coiba",
+   "Ningaloo Reef": "Recife de Ningaloo",
+   "Niah-Höhlen": "Cavernas de Niah",
+   "Mount-Cook-Nationalpark": "Parque Nacional Aoraki/Monte Cook",
+   "Heiligtum von My Son": "Santuário de Mỹ Sơn",
+   "Glacier-Nationalpark (USA)": "Parque Nacional Glacier (EUA)",
+   "Glacier-Nationalpark (Kanada)": "Parque Nacional Glacier (Canadá)",
+   "Skopelos": "Skopelos",
+   "Ouarzazate": "Ouarzazate",
+   "Wadi Rum": "Wadi Rum",
+   "Matmata": "Matmata",
+   "Monarchfalter-Reservat": "Reserva da Borboleta-Monarca",
+   "Cahokia Mounds": "Cahokia Mounds",
+   "Kysylkum": "Deserto de Kyzylkum",
+   "Merw": "Merv",
+   "Uruk": "Uruk",
+   "Paestum": "Paestum",
+   "Ostia Antica": "Óstia Antiga",
+   "Pella": "Pela (Macedônia)",
+   "Bosra": "Bosra",
+   "Nimrud": "Nimrud",
+   "Timgad": "Timgad",
+   "Mekka-Uhrturm": "Abraj Al Bait",
+   "Studio Babelsberg": "Estúdio Babelsberg",
+   "Alexander-Newski-Kathedrale": "Catedral de Alexandre Nevsky (Sófia)",
+   "Sophienkathedrale": "Catedral de Santa Sofia de Kiev",
+   "Kathedrale von Etschmiadsin": "Catedral de Etchmiadzin",
+   "Schloss Belvedere": "Palácio Belvedere (Viena)",
+   "Blaue Moschee": "Mesquita Azul (Erevan)",
+   "Jama Masjid": "Jama Masjid (Délhi)",
+   "Dealey Plaza": "Dealey Plaza",
+   "Tadschikischer Nationalpark": "Parque Nacional do Pamir",
+   "Gombe-Nationalpark": "Parque Nacional de Gombe",
+   "Nationalpark Banc d'Arguin": "Parque Nacional do Banco de Arguim",
+   "Hawaiʻi-Volcanoes-Nationalpark": "Parque Nacional dos Vulcões do Havaí",
+   "Titanic-Wrackstelle": "Naufrágio do Titanic",
+   "Great Barrier Reef": "Grande Barreira de Corais",
+   "Baikalsee": "Lago Baikal",
+   "Malawisee": "Lago Malaui (Niassa)",
+   "Ali-Mausoleum": "Mausoléu do Imã Ali (Mazar-e Sharif)",
+   "Imam-Ali-Moschee": "Santuário do Imã Ali (Najaf)",
+   "Tempel von Abu Simbel": "Abu Simbel",
+   "Bagan": "Bagan",
+   "Mohenjo-Daro": "Mohenjo-Daro",
+   "Okavango-Delta": "Delta do Okavango",
+   "Nyiragongo": "Nyiragongo",
+   "Takht-i Suleiman": "Takht-e Soleyman",
+   "Changdeokgung": "Palácio Changdeokgung",
+   "Würzburger Residenz": "Residência de Würzburg",
+   "Petronas Towers": "Torres Petronas",
+   "Mutter Heimat (Wolgograd)": "A Pátria-Mãe Chama (Volgogrado)",
+   "Palast der Schirwanschahs": "Palácio dos Xás de Xirvão",
+   "Serengeti-Nationalpark": "Parque Nacional de Serengeti",
+   "Sơn-Đoòng-Höhle": "Caverna Sơn Đoòng",
+   "Nationalpark Kinabalu": "Parque Nacional Kinabalu",
+   "Nationalpark Band-e-Amir": "Parque Nacional Band-e Amir",
+   "Nationalpark Unterirdischer Fluss bei Puerto-Princesa": "Parque Nacional do Rio Subterrâneo de Puerto Princesa",
+   "Madagaskar": "Madagascar",
+   "Taktshang": "Mosteiro de Taktsang"
+  },
+  "titles": {
+   "Nürnberg": "Julgamentos de Nuremberga",
+   "Titanic-Wrackstelle": "Naufrágio do RMS Titanic",
+   "Terrakotta-Armee": "Exército de terracota",
+   "Hell-Creek-Formation (Purgatorius)": "Formação Hell Creek",
+   "Namib-Skelettküste-Nationalpark": "Parque Nacional da Costa dos Esqueletos"
+  },
+  "countries": {
+   "Indien": "Índia",
+   "Italien": "Itália",
+   "Brasilien": "Brasil",
+   "Peru": "Peru",
+   "Jordanien": "Jordânia",
+   "Mexiko": "México",
+   "Türkei": "Turquia",
+   "Ägypten": "Egito",
+   "Irak": "Iraque",
+   "Griechenland": "Grécia",
+   "China": "China",
+   "Frankreich": "França",
+   "Nepal": "Nepal",
+   "Vatikanstadt": "Cidade do Vaticano",
+   "Vereinigtes Königreich": "Reino Unido",
+   "Russland": "Rússia",
+   "Spanien": "Espanha",
+   "Uganda": "Uganda",
+   "Tansania": "Tanzânia",
+   "Deutschland": "Alemanha",
+   "Japan": "Japão",
+   "Vereinigte Arabische Emirate": "Emirados Árabes Unidos",
+   "Kambodscha": "Camboja",
+   "Bolivien": "Bolívia",
+   "Kanada": "Canadá",
+   "Polen": "Polônia",
+   "Vietnam": "Vietnã",
+   "Tunesien": "Tunísia",
+   "Australien": "Austrália",
+   "Irland": "Irlanda",
+   "Ecuador": "Equador",
+   "Kroatien": "Croácia",
+   "Belgien": "Bélgica",
+   "Tschechien": "Tchéquia",
+   "Ukraine": "Ucrânia",
+   "Marshallinseln": "Ilhas Marshall",
+   "Bosnien und Herzegowina": "Bósnia e Herzegovina",
+   "Marokko": "Marrocos",
+   "Äthiopien": "Etiópia",
+   "Tschad": "Chade",
+   "Niederlande": "Países Baixos",
+   "Philippinen": "Filipinas",
+   "Syrien": "Síria",
+   "Bulgarien": "Bulgária",
+   "Mongolei": "Mongólia",
+   "Schweden": "Suécia",
+   "Madagaskar": "Madagascar",
+   "Indonesien": "Indonésia",
+   "Neuseeland": "Nova Zelândia",
+   "Schweiz": "Suíça",
+   "Argentinien": "Argentina",
+   "Pakistan": "Paquistão",
+   "Sambia": "Zâmbia",
+   "Saudi-Arabien": "Arábia Saudita",
+   "Malawi": "Malaui",
+   "Nigeria": "Nigéria",
+   "Iran": "Irã",
+   "Chile": "Chile",
+   "Israel": "Israel",
+   "Ungarn": "Hungria",
+   "Venezuela": "Venezuela",
+   "Turkmenistan": "Turcomenistão",
+   "Malaysia": "Malásia",
+   "Namibia": "Namíbia",
+   "Kenia": "Quênia",
+   "Kasachstan": "Cazaquistão",
+   "Libanon": "Líbano",
+   "Kirgisistan": "Quirguistão",
+   "Afghanistan": "Afeganistão",
+   "Taiwan": "Taiwan",
+   "Sri Lanka": "Sri Lanka",
+   "Myanmar": "Mianmar",
+   "Nordkorea": "Coreia do Norte",
+   "Guatemala": "Guatemala",
+   "Libyen": "Líbia",
+   "Simbabwe": "Zimbábue",
+   "Usbekistan": "Uzbequistão",
+   "Algerien": "Argélia",
+   "Island": "Islândia",
+   "Südafrika": "África do Sul",
+   "Österreich": "Áustria",
+   "Sudan": "Sudão",
+   "Grönland": "Groenlândia",
+   "Senegal": "Senegal",
+   "Kamerun": "Camarões",
+   "Norwegen": "Noruega",
+   "Mali": "Mali",
+   "Katar": "Catar",
+   "Honduras": "Honduras",
+   "Zentralafrikanische Republik": "República Centro-Africana",
+   "Niger": "Níger",
+   "Dänemark": "Dinamarca",
+   "Armenien": "Armênia",
+   "Kolumbien": "Colômbia",
+   "Südkorea": "Coreia do Sul",
+   "Mauretanien": "Mauritânia",
+   "Finnland": "Finlândia",
+   "Bahrain": "Barein",
+   "Aserbaidschan": "Azerbaijão",
+   "Rumänien": "Romênia",
+   "Belarus": "Bielorrússia",
+   "Malta": "Malta",
+   "Slowenien": "Eslovênia",
+   "Slowakei": "Eslováquia",
+   "Laos": "Laos",
+   "Belize": "Belize",
+   "Kuba": "Cuba",
+   "Panama": "Panamá",
+   "Zypern": "Chipre",
+   "Bhutan": "Butão",
+   "Tadschikistan": "Tadjiquistão",
+   "Benin": "Benim",
+   "Dominica": "Dominica",
+   "Guyana": "Guiana",
+   "Litauen": "Lituânia",
+   "Ruanda": "Ruanda",
+   "Lettland": "Letônia",
+   "Nordmazedonien": "Macedônia do Norte",
+   "Nordafrika": "Norte da África",
+   "zwischen Europa und Asien": "entre a Europa e a Ásia",
+   "USA": "EUA",
+   "Demokratische Republik Kongo": "República Democrática do Congo",
+   "Jordanien / Israel": "Jordânia / Israel",
+   "Brasilien u. a.": "Brasil e outros países",
+   "Botswana": "Botsuana",
+   "Nordatlantik": "Atlântico Norte",
+   "Südliche Sandwichinseln (Vereinigtes Königreich)": "Ilhas Sandwich do Sul (Reino Unido)",
+   "USA (Hawaii)": "EUA (Havaí)",
+   "USA (Kalifornien)": "EUA (Califórnia)",
+   "Palästina": "Palestina",
+   "Pazifischer Ozean (Marianengraben)": "Oceano Pacífico (Fossa das Marianas)",
+   "Russland (Jakutien)": "Rússia (Iacútia)",
+   "Norwegen (Spitzbergen)": "Noruega (Svalbard)",
+   "Tristan da Cunha (Vereinigtes Königreich)": "Tristão da Cunha (Reino Unido)",
+   "Norwegen (Bouvetinsel)": "Noruega (Ilha Bouvet)",
+   "Südpazifik": "Pacífico Sul",
+   "China (Xinjiang)": "China (Xinjiang)",
+   "Grönland (Dänemark)": "Groenlândia (Dinamarca)",
+   "Georgien (Abchasien)": "Geórgia (Abecásia)",
+   "Chile / Argentinien": "Chile / Argentina",
+   "Elfenbeinküste": "Costa do Marfim",
+   "Föderierte Staaten von Mikronesien": "Estados Federados da Micronésia",
+   "Republik Kongo": "República do Congo"
+  },
+  "q": {
+   "Petra": "a cidade rochosa cuja fachada faz o papel do Templo do Santo Graal em “Indiana Jones e a Última Cruzada”",
+   "Chinesische Mauer": "a construção mais longa da Terra",
+   "Mount Everest": "a montanha mais alta da Terra",
+   "Sahara": "o maior deserto quente da Terra",
+   "Kaspisches Meer": "o maior lago da Terra",
+   "Vatikanstadt": "o menor país do mundo",
+   "Baikalsee": "o lago mais profundo da Terra",
+   "Victoriasee": "o maior lago da África",
+   "Kilimandscharo": "a montanha mais alta da África",
+   "Burj Khalifa": "o prédio mais alto do mundo",
+   "Angkor Wat": "a maior construção religiosa da Terra",
+   "Titicacasee": "o lago navegável mais alto da Terra",
+   "Pompeji": "a cidade romana soterrada pelas cinzas na erupção do Vesúvio em 79 d.C.",
+   "Great Barrier Reef": "o maior recife de coral da Terra",
+   "Totes Meer": "o ponto mais baixo em terra firme",
+   "Salar de Uyuni": "o maior deserto de sal da Terra",
+   "Amazonas-Regenwald": "a maior floresta tropical da Terra",
+   "Galápagos-Inseln": "o arquipélago onde Charles Darwin reuniu observações para sua teoria da evolução",
+   "Tschernobyl": "o local do desastre do reator de 26 de abril de 1986",
+   "Fukushima Daiichi": "o local do desastre nuclear de 2011, causado por um terremoto e um tsunami",
+   "Hiroshima": "a cidade em que, em 1945, caiu pela primeira vez uma bomba atômica numa guerra",
+   "Nagasaki": "a cidade em que caiu a segunda bomba atômica, em 1945",
+   "Bikini-Atoll": "o atol do Pacífico onde os EUA testaram bombas atômicas depois da Segunda Guerra Mundial",
+   "Trinity Site": "o local da primeira explosão de uma bomba atômica da história (16 de julho de 1945)",
+   "Titanic-Wrackstelle": "o ponto no Atlântico Norte onde está o naufrágio do “Titanic”",
+   "Roswell": "a cidade em torno da qual, desde 1947, gira a lenda do disco voador que caiu",
+   "Waterloo": "o local da batalha de 1815 que pôs fim definitivo ao domínio de Napoleão",
+   "Verdun": "a cidade da mais longa batalha da Primeira Guerra Mundial (1916)",
+   "Gettysburg": "o local da batalha de 1863 que foi o ponto de virada da Guerra Civil Americana",
+   "Stalingrad": "a cidade onde, em 1942/43, ocorreu a virada da Segunda Guerra Mundial na frente oriental",
+   "Omaha Beach": "a praia onde as tropas americanas sofreram as maiores perdas no Dia D, em 1944",
+   "Schlacht bei Hastings": "o local onde Guilherme, o Conquistador, ganhou a coroa inglesa em 1066",
+   "Thermopylen": "o desfiladeiro onde, em 480 a.C., 300 espartanos seguraram um enorme exército persa",
+   "Berliner Mauer": "o muro que dividiu uma cidade de 1961 a 1989",
+   "Kitty Hawk": "o local onde os irmãos Wright realizaram, em 1903, o primeiro voo motorizado e controlado",
+   "Dealey Plaza": "a praça onde o presidente Kennedy foi morto a tiros em 1963",
+   "Ground Zero": "o local onde as Torres Gêmeas do World Trade Center desabaram em 11 de setembro de 2001",
+   "Lutherstadt Wittenberg": "a cidade onde, segundo a tradição, Martinho Lutero afixou suas 95 teses em 1517",
+   "Sarajevo": "a cidade onde, em 1914, foram dados os tiros que desencadearam a Primeira Guerra Mundial",
+   "Nürnberg": "a cidade dos julgamentos dos principais criminosos de guerra nazistas (1945/46)",
+   "Pearl Harbor": "o porto onde um ataque surpresa, em 1941, arrastou os EUA para a Segunda Guerra Mundial",
+   "Jebel Irhoud": "o local dos fósseis mais antigos conhecidos atribuídos ao Homo sapiens (cerca de 300.000 anos)",
+   "Hadar (Lucy)": "o local onde foi achada “Lucy”, uma ancestral do ser humano com 3,2 milhões de anos",
+   "Toros-Menalla (Toumaï)": "o local onde foi achado Toumaï, talvez o mais antigo ancestral do ser humano (cerca de 7 milhões de anos)",
+   "Neandertal": "o vale onde, em 1856, operários de uma pedreira acharam os ossos que deram nome a toda uma espécie humana",
+   "Hell-Creek-Formation (Purgatorius)": "a região onde fica a Purgatory Hill, que deu nome ao Purgatorius, provavelmente o mais antigo parente conhecido dos primatas",
+   "Göbekli Tepe": "o complexo de templos provavelmente mais antigo que se conhece (cerca de 11.000 anos)",
+   "Rosette (Raschid)": "a cidade onde, em 1799, foi achada a pedra que permitiu decifrar os hieróglifos",
+   "Chengdu": "a cidade onde, por volta do ano 1000, circulou o primeiro papel-moeda do mundo",
+   "Siena": "a cidade do banco considerado o mais antigo ainda existente do mundo (fundado em 1472)",
+   "Amsterdam": "a cidade da primeira bolsa de valores do mundo, onde se podiam comprar e vender ações livremente (1602)",
+   "Mainz": "a cidade onde Johannes Gutenberg inventou, por volta de 1450, a imprensa com tipos móveis na Europa",
+   "Bologna": "a cidade da universidade mais antiga da Europa (fundada em 1088)",
+   "Chauvet-Höhle": "a famosa caverna com imagens de leões e rinocerontes que têm mais de 30.000 anos",
+   "Olympia": "o santuário de Zeus onde, na Antiguidade, aconteciam a cada quatro anos as mais famosas competições esportivas",
+   "Tokio": "a região metropolitana que foi, por muito tempo, a maior do mundo",
+   "Manila": "a cidade grande mais densamente povoada do mundo (cidade propriamente dita)",
+   "Damaskus": "a capital considerada a mais antiga do mundo continuamente habitada",
+   "Plowdiw": "uma das cidades mais antigas da Europa com habitação contínua",
+   "Istanbul": "a maior cidade situada em dois continentes",
+   "Ulaanbaatar": "a capital mais fria do mundo",
+   "Brasília": "a capital construída do nada, na prancheta, em pouco mais de três anos, de 1956 a 1960",
+   "Kiruna": "a cidade que precisa se mudar aos poucos por causa de uma mina",
+   "Methusalem (Langlebige Kiefer)": "o local onde cresce a árvore mais antiga confirmada e não clonal da Terra (cerca de 4.800 anos)",
+   "Pando": "o ser vivo mais pesado conhecido da Terra: um bosque de álamos-tremedores que, na verdade, é uma única árvore",
+   "Zavodovski": "a ilha vulcânica com uma das maiores colônias de pinguins-de-barbicha da Terra",
+   "Madagaskar": "a ilha onde os lêmures vivem naturalmente",
+   "Komodo": "o lar do maior lagarto vivo da Terra",
+   "Monarchfalter-Reservat": "o lugar onde milhões de borboletas-monarca passam o inverno",
+   "Daintree-Regenwald": "a floresta tropical que está entre as mais antigas da Terra",
+   "Wolong": "a reserva de pandas-gigantes provavelmente mais famosa",
+   "Hobbiton": "a vila construída dos hobbits de “O Senhor dos Anéis”",
+   "Glenfinnan-Viadukt": "a ponte ferroviária por onde passa o Expresso de Hogwarts nos filmes de Harry Potter",
+   "Dubrovnik": "a cidade que serviu de Porto Real em “Game of Thrones”",
+   "Skellig Michael": "a ilha rochosa onde Luke Skywalker mora em “Star Wars”",
+   "Matmata": "a vila de casas-caverna onde foi filmada a casa de Luke Skywalker para “Star Wars”",
+   "Kauaʻi": "a ilha onde foram filmadas muitas cenas de “Jurassic Park”",
+   "Maienfeld": "a cidadezinha perto da qual se passa a história de Heidi",
+   "Studio Babelsberg": "um dos mais antigos grandes estúdios de cinema do mundo, onde foi filmado “Metrópolis”",
+   "Hollywood": "o bairro que ficou mundialmente famoso como a “Fábrica de Sonhos”",
+   "Cannes": "a cidade do famoso festival de cinema com a Palma de Ouro",
+   "Alnwick Castle": "o castelo que serviu de cenário para Hogwarts nos primeiros filmes de Harry Potter",
+   "Skopelos": "a ilha onde foi filmada grande parte de “Mamma Mia!”",
+   "Ouarzazate": "a cidade chamada de “Hollywood do deserto” por causa de seus enormes estúdios de cinema",
+   "Wadi Rum": "o deserto que faz o papel de Marte no filme “Perdido em Marte”",
+   "Cinecittà": "o famoso estúdio de cinema cujo nome significa “cidade do cinema”",
+   "King’s Cross Station": "a estação onde fica a plataforma 9¾ em “Harry Potter”",
+   "Pinewood Studios": "o estúdio de cinema onde foram feitos muitos filmes de James Bond",
+   "Aconcagua": "a montanha mais alta da América do Sul",
+   "Elbrus": "a montanha mais alta da Europa (fronteira na cordilheira principal do Cáucaso)",
+   "Oberer See": "o maior lago de água doce da Terra (em área)",
+   "Heilige Moschee von Mekka": "a maior mesquita do mundo",
+   "Verbotene Stadt": "o maior complexo de palácios do mundo",
+   "Atacamawüste": "o deserto mais seco fora dos polos",
+   "Denali": "a montanha mais alta da América do Norte",
+   "Salto Ángel": "a cachoeira mais alta da Terra",
+   "Mauna Kea": "a montanha mais alta – medida a partir do fundo do mar",
+   "Mount Kosciuszko": "a montanha mais alta do continente australiano",
+   "Chimborazo": "o cume mais próximo do espaço",
+   "Sơn-Đoòng-Höhle": "a maior caverna da Terra",
+   "Death Valley": "o lugar mais quente já medido na Terra",
+   "Serengeti-Nationalpark": "o local da mais famosa migração terrestre de mamíferos: milhões de gnus, zebras e gazelas se deslocam em círculo",
+   "Carstensz-Pyramide": "a montanha mais alta da Oceania",
+   "Tikal": "a cidade maia na selva que serviu de base rebelde em “Star Wars”",
+   "Uruk": "a cidade de onde vêm as mais antigas tábuas de escrita conhecidas (por volta de 3300 a.C.)",
+   "Challengertief": "o ponto mais profundo dos oceanos",
+   "Oimjakon": "o povoado permanentemente habitado mais frio da Terra",
+   "Mawsynram": "o lugar mais chuvoso da Terra",
+   "Longyearbyen": "a cidade considerada a mais ao norte do mundo",
+   "Ushuaia": "a cidade considerada a mais ao sul do mundo",
+   "Tristan da Cunha": "o lugar habitado mais isolado da Terra",
+   "Bouvetinsel": "a ilha mais isolada da Terra",
+   "Point Nemo": "o ponto do oceano mais distante de qualquer terra",
+   "Kontinentaler Pol der Unzugänglichkeit": "o ponto em terra firme mais distante do mar (Eurásia)",
+   "Grönland": "a maior ilha da Terra",
+   "La Paz": "a sede de governo mais alta do mundo",
+   "Reykjavík": "a capital mais ao norte de um Estado independente",
+   "Wellington": "a capital mais ao sul de um Estado independente",
+   "La Rinconada": "a cidade considerada a mais alta do mundo",
+   "Werjowkina-Höhle": "a caverna mais profunda conhecida da Terra",
+   "Ojos del Salado": "o vulcão mais alto da Terra",
+   "Dallol": "o lugar com a maior temperatura média anual",
+   "Kap Hoorn": "o cabo mais ao sul da América do Sul",
+   "Kap Agulhas": "a ponta sul da África",
+   "Vredefort-Krater": "a maior cratera de impacto conhecida da Terra",
+   "Catatumbo-Gewitter": "o lugar com mais relâmpagos da Terra",
+   "General Sherman Tree": "a árvore com o maior volume de tronco da Terra",
+   "Kola-Bohrung": "o furo vertical mais profundo da Terra",
+   "Bay of Fundy": "a baía com a maior amplitude de maré da Terra",
+   "Sardes": "a capital do reino da Lídia, em cujo território foram cunhadas as primeiras moedas do mundo por volta de 600 a.C.",
+   "Stufenpyramide von Sakkara": "a mais antiga pirâmide do Egito e a primeira grande construção de pedra do país (por volta de 2650 a.C.)",
+   "Mammoth-Cave-Nationalpark": "o maior sistema de cavernas da Terra",
+   "Qumran": "o local onde foram achados os Manuscritos do Mar Morto, os mais antigos textos bíblicos conservados",
+   "Tongariro-Nationalpark": "o parque nacional com o vulcão que é a Montanha da Perdição em “O Senhor dos Anéis”",
+   "Białowieża": "a última grande floresta primitiva da planície europeia, lar dos bisões-europeus",
+   "Redwood-Nationalpark": "o parque nacional com a árvore mais alta conhecida da Terra"
+  },
+  "fact": {
+   "Petra": "A famosa fachada, o “Tesouro”, aparece em “Indiana Jones e a Última Cruzada”.",
+   "Chinesische Mauer": "Todos os trechos somados têm cerca de 21.000 km, segundo uma medição chinesa de 2012 – mais da metade do comprimento do equador.",
+   "Mount Everest": "8.849 m acima do nível do mar (medição de 2020). O cume fica exatamente na fronteira entre o Nepal e a China.",
+   "Sahara": "Com mais de 9 milhões de km², é quase tão grande quanto os EUA. Só os desertos de gelo da Antártida e do Ártico são maiores.",
+   "Kaspisches Meer": "Cerca de 371.000 km² – maior que a Alemanha. Por causa do tamanho enorme é chamado de “mar”, embora seja um lago (sua água é levemente salgada).",
+   "Vatikanstadt": "Apenas 0,44 km² e menos de 1.000 habitantes. Dar a volta por fora a pé leva menos de uma hora.",
+   "Baikalsee": "Até 1.642 m de profundidade e cerca de 25 milhões de anos de idade. Guarda mais ou menos um quinto da água doce líquida do planeta.",
+   "Victoriasee": "Cerca de 68.000 km²; Uganda, Quênia e Tanzânia o dividem. É aqui que nasce o Nilo Branco.",
+   "Kilimandscharo": "5.895 m de altura – a montanha isolada mais alta da Terra. Apesar de estar perto do equador, há gelo no topo.",
+   "Burj Khalifa": "828 m de altura, inaugurado em 2010. Com tempo limpo, a ponta é visível a quase 100 km de distância.",
+   "Angkor Wat": "O complexo de templos do século XII cobre cerca de 1,6 km². Aparece até na bandeira do Camboja.",
+   "Titicacasee": "Fica a 3.812 m de altitude, entre o Peru e a Bolívia – nele navegam até navios de passageiros.",
+   "Pompeji": "As cinzas preservaram casas, pinturas de parede e até pão nos fornos. As escavações começaram no século XVIII e continuam até hoje.",
+   "Great Barrier Reef": "Mais de 2.300 km de extensão e formado por cerca de 2.900 recifes individuais – a maior estrutura construída por seres vivos na Terra.",
+   "Totes Meer": "Sua margem fica hoje a cerca de 438 m abaixo do nível do mar. A água é tão salgada que não dá para afundar. E ele continua baixando a cada ano.",
+   "Salar de Uyuni": "Cerca de 10.000 km² de crosta de sal a 3.650 m de altitude – tão plano que satélites o usam para conferir suas medições de altura.",
+   "Amazonas-Regenwald": "Cerca de 5,5 milhões de km², distribuídos por nove países. Aqui vive mais ou menos uma em cada dez espécies conhecidas de animais e plantas.",
+   "Galápagos-Inseln": "Darwin visitou as ilhas em 1835. Aqui vivem tartarugas-gigantes, iguanas-marinhas e tentilhões de Darwin que não existem em nenhum outro lugar.",
+   "Tschernobyl": "Em 26 de abril de 1986, o reator 4 explodiu aqui. A zona de exclusão, de cerca de 2.600 km², continua quase sem moradores – em compensação, vivem ali lobos e cavalos selvagens.",
+   "Fukushima Daiichi": "Em 11 de março de 2011, um terremoto no fundo do mar provocou um tsunami que desligou o sistema de refrigeração da usina. Mais de 100.000 pessoas tiveram de deixar suas casas por um tempo.",
+   "Hiroshima": "A bomba explodiu em 6 de agosto de 1945, às 8h15. As ruínas do prédio industrial, a “Cúpula da Bomba Atômica”, ficam como memorial e são Patrimônio Mundial da UNESCO.",
+   "Nagasaki": "Em 9 de agosto de 1945, três dias depois de Hiroshima. O alvo original era a cidade de Kokura; por causa da má visibilidade, Nagasaki foi atingida.",
+   "Bikini-Atoll": "De 1946 a 1958 houve 23 testes nucleares aqui; os moradores tiveram de deixar as ilhas. O biquíni também recebeu o nome do atol.",
+   "Trinity Site": "No meio do deserto do Novo México, os EUA detonaram a primeira bomba atômica em 16 de julho de 1945. A área só fica aberta a visitantes em poucos dias do ano.",
+   "Titanic-Wrackstelle": "O Titanic afundou em 15 de abril de 1912, em sua viagem inaugural. Os destroços estão a cerca de 3.800 m de profundidade, uns 650 km ao sul da Terra Nova.",
+   "Roswell": "Em 1947, um fazendeiro encontrou destroços estranhos perto de Roswell. Os militares falaram primeiro em “disco voador”, depois em balão meteorológico; mais tarde, em balão secreto de pesquisa. Hoje Roswell tem um museu de óvnis.",
+   "Waterloo": "Em 18 de junho de 1815, britânicos, holandeses e prussianos derrotaram Napoleão. Depois ele foi exilado na ilha de Santa Helena.",
+   "Verdun": "De fevereiro a dezembro de 1916, cerca de 300.000 soldados morreram aqui, e a linha de frente quase não se moveu. Em 1984, Mitterrand e Kohl deram as mãos aqui.",
+   "Gettysburg": "Foi aqui que o presidente Lincoln fez, em novembro de 1863, seu famoso “Discurso de Gettysburg” – que durou só cerca de dois minutos.",
+   "Stalingrad": "A batalha durou de agosto de 1942 a fevereiro de 1943. Desde 1961, a cidade se chama Volgogrado.",
+   "Omaha Beach": "O Dia D foi o maior desembarque pelo mar que já existiu: cerca de 156.000 soldados aliados chegaram à Normandia no primeiro dia – por mar e pelo ar.",
+   "Schlacht bei Hastings": "Os normandos venceram em 14 de outubro de 1066. A batalha aparece na Tapeçaria de Bayeux, que tem cerca de 70 m de comprimento.",
+   "Thermopylen": "O nome significa “portas quentes” – por causa das fontes termais do local. O rei Leônidas e seus homens seguraram o exército persa por alguns dias.",
+   "Berliner Mauer": "O muro em volta de Berlim Ocidental tinha cerca de 155 km. Em 9 de novembro de 1989, a fronteira foi aberta.",
+   "Kitty Hawk": "O primeiro voo, em 17 de dezembro de 1903, durou 12 segundos e cobriu 37 m. Hoje há um monumento no local.",
+   "Dealey Plaza": "Em 22 de novembro de 1963, John F. Kennedy foi atingido aqui, dentro do seu carro. O caso alimenta teorias da conspiração até hoje.",
+   "Ground Zero": "Aqui ficavam as Torres Gêmeas do World Trade Center. Hoje dois espelhos d’água com os nomes das vítimas as recordam.",
+   "Lutherstadt Wittenberg": "A afixação das teses é considerada o início da Reforma. A Igreja do Castelo é Patrimônio Mundial da UNESCO.",
+   "Sarajevo": "Em 28 de junho de 1914, o herdeiro do trono austríaco, Francisco Ferdinando, foi morto a tiros aqui. Poucas semanas depois, começou a guerra.",
+   "Nürnberg": "O julgamento aconteceu na Sala 600 do Palácio da Justiça. É considerado um marco do direito penal internacional.",
+   "Pearl Harbor": "Em 7 de dezembro de 1941, aviões japoneses atacaram a frota americana. Hoje há um memorial sobre o encouraçado afundado “Arizona”.",
+   "Jebel Irhoud": "O sítio foi descoberto em 1960 durante a extração de pedra. Uma nova datação, em 2017, deu cerca de 300.000 anos – até então, achados da Etiópia (cerca de 200.000 anos) eram considerados os mais antigos.",
+   "Hadar (Lucy)": "O esqueleto foi encontrado em 1974 no Triângulo de Afar. Ela se chama Lucy por causa da música dos Beatles “Lucy in the Sky with Diamonds”, que tocava no acampamento à noite.",
+   "Toros-Menalla (Toumaï)": "O crânio foi encontrado em 2001 no deserto de Djurab. Os pesquisadores discutem até hoje se Toumaï já andava ereto e se realmente faz parte dos nossos ancestrais.",
+   "Neandertal": "O professor Johann Carl Fuhlrott reconheceu os ossos achados em 1856 como restos de uma espécie humana própria. O vale tem o nome do poeta Joachim Neander.",
+   "Hell-Creek-Formation (Purgatorius)": "O Purgatorius era um animalzinho parecido com um camundongo e viveu pouco depois da extinção dos dinossauros. Os pesquisadores discordam se já era um primata de verdade.",
+   "Göbekli Tepe": "Os pilares de pedra foram erguidos por caçadores-coletores – muito antes da cerâmica e da roda, mais ou menos na época em que a agricultura estava começando.",
+   "Rosette (Raschid)": "A pedra traz o mesmo texto em três escritas. Com ela, Jean-François Champollion decifrou os hieróglifos em 1822.",
+   "Chengdu": "Comerciantes de Sichuan usavam primeiro promissórias; a partir de cerca de 1024, o Estado emitiu papel-moeda: o “jiaozi”.",
+   "Siena": "O banco Monte dei Paschi di Siena foi fundado em 1472 e existe até hoje.",
+   "Amsterdam": "A Companhia Holandesa das Índias Orientais emitiu em 1602 as primeiras ações que podiam ser negociadas livremente.",
+   "Mainz": "A famosa Bíblia de Gutenberg surgiu por volta de 1455. O Museu Gutenberg de Mainz está ganhando um novo prédio; até lá há uma exposição no Museu de História Natural.",
+   "Bologna": "A Universidade de Bolonha é considerada fundada em 1088 e nunca fechou desde então.",
+   "Chauvet-Höhle": "Foi descoberta só em 1994 e é tão bem conservada porque um desabamento de rochas selou a entrada. Visitantes não podem entrar; existe uma réplica.",
+   "Olympia": "É aqui que, até hoje, se acende a chama olímpica para os Jogos modernos.",
+   "Tokio": "Dependendo da delimitação, de 33 a 37 milhões de pessoas vivem na Grande Tóquio – mais ou menos tantas quanto em toda a Polônia.",
+   "Manila": "Cerca de 43.000 pessoas vivem em cada quilômetro quadrado da cidade – em Berlim são cerca de 4.000.",
+   "Damaskus": "Pessoas vivem aqui há muitos milênios. A cidade antiga é Patrimônio Mundial da UNESCO.",
+   "Plowdiw": "Vestígios de povoamento têm cerca de 8.000 anos. Em 2019, Plovdiv foi Capital Europeia da Cultura.",
+   "Istanbul": "O Bósforo separa a parte europeia da asiática. A cidade já se chamou Bizâncio e Constantinopla.",
+   "Ulaanbaatar": "A temperatura média anual fica pouco abaixo de 0 °C; no inverno costuma cair abaixo de −30 °C.",
+   "Brasília": "A cidade foi inaugurada em 1960; sua planta lembra um avião. É Patrimônio Mundial da UNESCO.",
+   "Kiruna": "Sob a cidade se extrai minério de ferro, por isso o solo está afundando. Até a grande igreja vermelha de madeira foi levada para um novo local em 2025.",
+   "Methusalem (Langlebige Kiefer)": "Um pinheiro-de-cerdas nas White Mountains, com mais de 4.800 anos. O órgão florestal não revela exatamente onde ele fica, para que não seja danificado.",
+   "Pando": "Todos os cerca de 47.000 troncos estão ligados a um sistema de raízes em comum e são geneticamente idênticos. O peso é estimado em cerca de 6.000 toneladas.",
+   "Zavodovski": "Em 2011, ainda se reproduziam aqui cerca de 540.000 casais de pinguins-de-barbicha; em 2025 eram só cerca de 200.000 – com o mar mais quente há menos krill. Os pinguins se reproduzem sobre um vulcão ativo.",
+   "Madagaskar": "Mais de 80% das espécies de plantas e animais não existem em nenhum outro lugar do mundo.",
+   "Komodo": "Os dragões-de-komodo chegam a 3 m de comprimento e mais de 70 kg. Vivem em apenas algumas ilhas da Indonésia.",
+   "Monarchfalter-Reservat": "Todo outono as borboletas voam até 4.000 km do Canadá e dos EUA para cá. Para a volta ao norte, precisam de várias gerações.",
+   "Daintree-Regenwald": "A floresta chega até o mar e fica bem ao lado da Grande Barreira de Corais.",
+   "Wolong": "Cerca de 1.800 pandas-gigantes ainda vivem na natureza – a maioria na província de Sichuan.",
+   "Hobbiton": "Para o filme, a aldeia foi construída numa fazenda de ovelhas. Hoje é possível visitar as casas-toca dos hobbits.",
+   "Glenfinnan-Viadukt": "O viaduto tem cerca de 380 m de comprimento e 21 arcos. Hoje, um trem a vapor com turistas passa por aqui.",
+   "Dubrovnik": "A muralha da cidade tem quase 2 km; a cidade antiga é Patrimônio Mundial da UNESCO.",
+   "Skellig Michael": "Sobre a rocha, no Atlântico, há um mosteiro medieval. A ilha é Patrimônio Mundial da UNESCO.",
+   "Matmata": "Aqui as pessoas moram em cavernas subterrâneas. Um hotel-caverna serviu de casa para a família de Luke Skywalker em “Star Wars”.",
+   "Kauaʻi": "As montanhas e a costa da ilha são conhecidas de “Jurassic Park”. Por causa da paisagem verde, Kauaʻi é chamada de “Ilha Jardim”.",
+   "Maienfeld": "A história de Heidi e seu avô (Johanna Spyri, 1880) se passa nas montanhas acima de Maienfeld. Lá existe uma “aldeia de Heidi”.",
+   "Studio Babelsberg": "O estúdio perto de Potsdam foi fundado em 1912. Também foram feitos aqui “O Anjo Azul” e muitos filmes até hoje.",
+   "Hollywood": "O famoso letreiro foi colocado em 1923 para um loteamento residencial e dizia “Hollywoodland”.",
+   "Cannes": "O festival acontece todo mês de maio desde 1946. O melhor filme recebe a Palma de Ouro.",
+   "Alnwick Castle": "Aqui foi filmada, entre outras cenas, a primeira aula de voo dos alunos.",
+   "Skopelos": "A pequena capela branca de Agios Ioannis, sobre uma rocha, é conhecida do filme.",
+   "Ouarzazate": "Aqui e nos arredores foram filmados, entre outros, “Gladiador” e “Game of Thrones”.",
+   "Wadi Rum": "O deserto de areia vermelha com suas torres de rocha é Patrimônio Mundial da UNESCO.",
+   "Cinecittà": "O estúdio foi inaugurado em 1937. Foram feitos aqui, entre outros, “Ben-Hur” (1959) e filmes de Federico Fellini.",
+   "King’s Cross Station": "No saguão da estação, metade de um carrinho de bagagem sai da parede – a “Plataforma 9¾” para fotos.",
+   "Pinewood Studios": "No local fica o “007 Stage”, um dos maiores palcos de filmagem do mundo.",
+   "Aconcagua": "6.961 m de altura – a montanha mais alta fora da Ásia.",
+   "Elbrus": "5.642 m de altura, um vulcão extinto no Cáucaso. Se o Cáucaso não for contado como Europa, o Monte Branco é o mais alto.",
+   "Oberer See": "Cerca de 82.000 km². Em volume de água, porém, o maior lago de água doce é o Baikal.",
+   "Heilige Moschee von Mekka": "No centro fica a Caaba. Na peregrinação do Hajj, mais de dois milhões de pessoas rezam aqui ao mesmo tempo.",
+   "Verbotene Stadt": "Cerca de 72 hectares com quase 1.000 edifícios. De 1420 a 1912, os imperadores chineses moraram aqui.",
+   "Atacamawüste": "Em alguns pontos não chove há décadas. A NASA testa aqui equipamentos para Marte.",
+   "Denali": "6.190 m de altura. Da base até o cume ela sobe cerca de 5.500 m – mais que o Monte Everest.",
+   "Salto Ángel": "979 m de altura, dos quais 807 m em queda livre – quase 20 vezes a altura das Cataratas do Niágara.",
+   "Mauna Kea": "Acima do mar tem só cerca de 4.200 m, mas medida a partir do fundo do mar passa de 10.000 m – mais alta que o Monte Everest.",
+   "Mount Kosciuszko": "Apenas 2.228 m de altura – o cume é fácil de alcançar a pé.",
+   "Chimborazo": "6.263 m de altura. Como a Terra é mais larga no equador, seu cume fica cerca de 2 km mais longe do centro da Terra do que o do Monte Everest.",
+   "Sơn-Đoòng-Höhle": "A caverna principal tem, em alguns pontos, cerca de 200 m de altura – dentro dela cresce uma selva própria e se formam nuvens. Só foi explorada em 2009.",
+   "Death Valley": "Em 10 de julho de 1913, foram medidos aqui 56,7 °C. O ponto mais baixo fica 86 m abaixo do nível do mar.",
+   "Serengeti-Nationalpark": "Cerca de 1,5 milhão de gnus e centenas de milhares de zebras e gazelas migram todo ano pela Tanzânia e pelo Quênia.",
+   "Carstensz-Pyramide": "4.884 m de altura, na ilha da Nova Guiné – com pequenas geleiras, quase no equador.",
+   "Tikal": "Os altos templos se erguem acima da floresta. Em “Star Wars” (1977) ela faz o papel da base na lua Yavin 4.",
+   "Uruk": "As primeiras tábuas de argila registravam contagens e estoques – ou seja, a escrita surgiu para a contabilidade.",
+   "Challengertief": "Cerca de 10.900 m de profundidade, na Fossa das Marianas. O Monte Everest sumiria nela – com 2 km de água por cima.",
+   "Oimjakon": "Aqui foram medidos −67,7 °C. No inverno, os carros costumam ficar ligados o dia todo, porque senão não pegam mais.",
+   "Mawsynram": "Em média caem quase 12.000 mm de chuva por ano – cerca de 15 vezes mais do que na Alemanha.",
+   "Longyearbyen": "A 78° de latitude norte. De meados de novembro ao fim de janeiro, o sol fica totalmente abaixo do horizonte (noite polar). Perto dali fica o cofre de sementes do mundo.",
+   "Ushuaia": "A 55° de latitude sul, na Terra do Fogo. Daqui sai a maioria dos navios para a Antártida.",
+   "Tristan da Cunha": "Cerca de 220 habitantes, nenhum aeroporto. Até o lugar habitado mais próximo, Santa Helena, são cerca de 2.400 km.",
+   "Bouvetinsel": "Desabitada e quase toda coberta de gelo. A terra mais próxima, a Antártida, fica a cerca de 1.700 km.",
+   "Point Nemo": "Cerca de 2.700 km até a costa mais próxima. Muitas vezes os astronautas da Estação Espacial Internacional são as pessoas mais próximas – estações espaciais aposentadas são afundadas aqui.",
+   "Kontinentaler Pol der Unzugänglichkeit": "No noroeste da China, a cerca de 2.650 km do mar mais próximo.",
+   "Grönland": "Cerca de 2,2 milhões de km² e coberta de gelo em cerca de 80%; só vivem lá cerca de 57.000 pessoas.",
+   "La Paz": "A cerca de 3.600 m de altitude. A capital pela constituição é Sucre, mas governo e parlamento ficam em La Paz.",
+   "Reykjavík": "A 64° de latitude norte. No verão quase não escurece à noite; no inverno só há cerca de quatro horas de luz.",
+   "Wellington": "A 41° de latitude sul, no Estreito de Cook – e conhecida como “Windy Wellington” por causa dos ventos.",
+   "La Rinconada": "Uma cidade de garimpo a cerca de 5.100 m de altitude nos Andes – mais alta que o Monte Branco (4.806 m).",
+   "Werjowkina-Höhle": "Mais de 2.200 m de profundidade. Espeleólogos levam vários dias para chegar ao fundo.",
+   "Ojos del Salado": "6.893 m de altura, na fronteira entre o Chile e a Argentina – no meio do deserto do Atacama.",
+   "Dallol": "Cerca de 35 °C em média ao longo do ano. Sal e fontes quentes ácidas colorem o chão de amarelo, verde e laranja.",
+   "Kap Hoorn": "Aqui o Atlântico e o Pacífico se encontram. Contorná-lo foi, por muito tempo, uma das rotas marítimas mais perigosas.",
+   "Kap Agulhas": "A ponta sul da África não é o Cabo da Boa Esperança, e sim o Cabo Agulhas. Aqui o Atlântico encontra o Oceano Índico.",
+   "Vredefort-Krater": "Há cerca de dois bilhões de anos, um asteroide caiu aqui. A cratera tinha originalmente cerca de 250 km de largura.",
+   "Catatumbo-Gewitter": "Em mais de 140 noites por ano, relâmpagos cortam o céu sobre a foz do Rio Catatumbo no Lago Maracaibo – muitas vezes por horas sem parar.",
+   "General Sherman Tree": "Uma sequoia-gigante, com 84 m de altura e cerca de 2.200 anos (estimativa). Em volume de madeira, é a maior árvore da Terra.",
+   "Kola-Bohrung": "12.262 m de profundidade, perfurado até 1989 – o furo tem só 23 cm de largura.",
+   "Bay of Fundy": "Entre a maré baixa e a alta, a água sobe até 16 m – a altura de um prédio de cinco andares.",
+   "Sardes": "As primeiras moedas eram de eletro, uma liga natural de ouro e prata. O rei lídio Creso era proverbialmente rico.",
+   "Stufenpyramide von Sakkara": "O arquiteto Imhotep empilhou seis degraus de pedra. A pirâmide tem cerca de 62 m de altura.",
+   "Mammoth-Cave-Nationalpark": "Mais de 680 km de galerias já foram mapeados, e novas ainda são encontradas.",
+   "Qumran": "Um menino pastor achou os primeiros rolos numa caverna em 1947. Eles têm cerca de 2.000 anos.",
+   "Tongariro-Nationalpark": "O vulcão Ngauruhoe faz o papel da Montanha da Perdição no filme. O parque é Patrimônio Mundial da UNESCO.",
+   "Białowieża": "A floresta fica na fronteira entre a Polônia e a Bielorrússia. O bisão-europeu, o maior animal terrestre da Europa, estava extinto na natureza e foi reintroduzido aqui.",
+   "Redwood-Nationalpark": "A sequoia-vermelha “Hyperion” tem cerca de 116 m de altura. Onde exatamente ela fica é mantido em segredo."
+  },
+  "info": {
+   "Pyramiden von Gizeh": "As Pirâmides de Gizé, no Egito, estão entre as construções mais conhecidas e mais antigas preservadas da humanidade. Ficam na borda oeste do vale do Nilo, a cerca de oito quilômetros a sudoeste da cidade de Gizé, a uns 15 km do centro do Cairo, e são a única das sete maravilhas do mundo antigo que ainda existe. Desde 1979 fazem parte do Patrimônio Mundial.",
+   "Mount Rushmore": "O Memorial Nacional do Monte Rushmore é um monumento concluído em 1941, formado por enormes retratos esculpidos dos quatro presidentes dos EUA considerados, até então, os mais importantes e simbólicos. Cada rosto tem 18 metros de altura.",
+   "Kitty Hawk": "O Memorial Nacional dos Irmãos Wright, em Kill Devil Hills, na Carolina do Norte (EUA), lembra os irmãos Wright, que realizaram nesse local o primeiro voo motorizado e controlado do mundo, com uma máquina mais pesada que o ar.",
+   "Toros-Menalla (Toumaï)": "O Sahelanthropus é um gênero extinto de grandes primatas que viveu na África Central, no fim do Mioceno. Os restos fossilizados desse ser semelhante ao humano, datados de 6 a 7 milhões de anos, foram descobertos no Chade por integrantes da Missão Paleoantropológica Franco-Chadiana. Sua posição na árvore genealógica humana é controversa.",
+   "Daintree-Regenwald": "A floresta tropical de Daintree, em Queensland, na Austrália, com uma idade estimada em 180 milhões de anos, é a floresta tropical mais antiga do mundo. Parte dela é protegida como Parque Nacional Daintree e integra o Patrimônio Mundial da UNESCO “Wet Tropics of Queensland”.",
+   "Hobbiton": "Hobbiton é um cenário de filmagem numa fazenda de ovelhas perto de Matamata, na Ilha Norte da Nova Zelândia. Aqui foram filmadas cenas de “O Senhor dos Anéis” e “O Hobbit”. Hoje é possível visitar o Condado com suas redondas portas de hobbit.",
+   "Mawsynram": "Mawsynram é uma aldeia no leste da Índia, no estado de Meghalaya. Fica nas colinas Khasi, a cerca de 65 km a sudoeste de Shillong e 15 km a oeste da pequena cidade de Cherrapunji. É conhecida como o lugar com a maior precipitação média do mundo: a média anual é de 11.872 milímetros.",
+   "Werjowkina-Höhle": "A Veryovkina, com a profundidade atingida de 2.223 metros, é a caverna mais profunda conhecida da Terra. Fica no maciço de Arabika, na cordilheira de Gagra, no oeste do Cáucaso. Politicamente pertence ao distrito de Gagra, a região mais ocidental da República Autônoma da Abecásia, que não é reconhecida internacionalmente, na Geórgia.",
+   "Dallol": "Dallol é considerada uma das áreas geotérmicas mais extraordinárias da Terra. Fica na Depressão de Danakil, no nordeste da Etiópia, perto da fronteira com a Eritreia. Nessa região de difícil acesso foram registradas as maiores temperaturas médias anuais do planeta.",
+   "Badshahi-Moschee": "A Mesquita Badshahi, em Lahore, é a segunda maior mesquita do Paquistão e uma das maiores do mundo. Construída entre 1671 e 1674 por ordem do grão-mogol Aurangzeb, é considerada uma das obras mais importantes da arquitetura sacra indo-islâmica da época mogol.",
+   "Sabrata": "Sabrata é uma cidade portuária na Líbia. Fica 70 quilômetros a oeste de Trípoli, no Mediterrâneo, e tinha 102.037 habitantes (em 1º de janeiro de 2005). Administrativamente, a cidade e seus arredores formavam o antigo município de Sabrata wa-Surman. Desde 2007 pertence ao município de an-Nuqat al-Khams.",
+   "Nationalpark W": "O Parque Nacional W é um parque nacional transfronteiriço nos países africanos Níger, Burkina Faso e Benin. Junto com o Parque Nacional de Pendjari, no Benin, e o Parque Nacional de Arly, em Burkina Faso, forma o complexo de parques nacionais WAP, Patrimônio Mundial Natural da UNESCO desde 2017.",
+   "Tsodilo": "As Colinas de Tsodilo são uma cadeia de colinas no norte do Kalahari, no Distrito Noroeste de Botsuana, a cerca de 53 quilômetros a sudoeste de Shakawe. Em 1997, as colinas e seus arredores foram incluídas na lista do Patrimônio Mundial da UNESCO como sítio cultural.",
+   "Manas-Nationalpark": "O Parque Nacional de Manas fica no estado indiano de Assam, ao pé do Himalaia, e faz fronteira com o Parque Nacional Royal Manas, no Butão. O parque fica entre 40 e 140 metros de altitude e tem 50.000 hectares (500 km²). É a zona central da Reserva de Vida Selvagem de Manas, que tem ao todo cerca de 2.600 km².",
+   "Rheinfall": "As Cataratas do Reno, com 23 metros de altura e 150 metros de largura, são uma das quedas-d’água mais poderosas da Europa. Ficam na Suíça, nos municípios de Neuhausen am Rheinfall, no cantão de Schaffhausen (margem direita), e Laufen-Uhwiesen, no cantão de Zurique (margem esquerda), cerca de quatro quilômetros a sudoeste, rio abaixo, da cidade de Schaffhausen.",
+   "Kul-Scharif-Moschee": "A Mesquita Kul Sharif, em Kazan, é a segunda maior mesquita da Rússia. Tem o nome de Kul Sharif, o último imame de Kazan antes da conquista russa. Junto com a vizinha Catedral da Anunciação, é considerada um símbolo da convivência pacífica entre as populações muçulmana e ortodoxa do Tartaristão.",
+   "Mana-Pools-Nationalpark": "O Parque Nacional de Mana Pools, com as áreas de safári associadas de Sapi e Chewore, fica no distrito de Urungwe, na província de Mashonaland Ocidental, no oeste do Zimbábue. A área tem cerca de 2.200 km² e é Patrimônio Mundial Natural da UNESCO desde 1984. “Mana” significa “quatro” na língua xona, por causa das quatro grandes lagoas do Zambeze que ficam cheias de água mesmo na estação seca.",
+   "Ibn-Tulun-Moschee": "A Mesquita de Ibn Tulun é a maior mesquita do Cairo em área e é considerada a mais antiga da cidade que se conservou na forma original. A ainda mais antiga Mesquita de Amr foi bastante reformada.",
+   "Tatra-Nationalpark": "O Parque Nacional de Tatra é o parque nacional mais antigo da Eslováquia. Estende-se pelo centro-norte do país ao longo da cordilheira de mesmo nome e abrange suas subdivisões Tatra Ocidental, Alta Tatra e Tatra Belianske. A zona central cobre 738 km² nas regiões de Žilina (distritos de Tvrdošín e Liptovský Mikuláš) e Prešov (distritos de Poprad e Kežmarok).",
+   "Triglav-Nationalpark": "O Parque Nacional de Triglav é o único parque nacional da Eslovênia. A UICN classifica a área na categoria II (parque nacional). A administração estatal do parque tem sede em Bled.",
+   "Lala-Mustafa-Pascha-Moschee": "A Mesquita de Lala Mustafa Paxá, antes Catedral de São Nicolau e depois Ayasofya (Santa Sofia), é uma mesquita em Famagusta e a antiga catedral cristã da cidade; hoje fica na parte de Chipre controlada pelo regime de fato da “República Turca de Chipre do Norte”.",
+   "Nasir al-Mulk-Moschee": "A Mesquita de Nasir al-Mulk, também conhecida como Mesquita Rosa, fica em Shiraz, no Irã. Está na praça Gowad-e Arabān, perto da Mesquita Shah Cheragh.",
+   "Jog-Wasserfälle": "As Cataratas Jog ficam no estado indiano de Karnataka, no distrito de Shivamogga. O rio Sharavathi cai aqui 335 m, o que as torna, depois das Cataratas Nohkalikai, as segundas maiores quedas livres da Índia. Divididas em quatro cascatas, são uma importante atração turística. Também são chamadas de Cataratas Gerusoppe, Gersoppa e Jogada Gundi.",
+   "Chobe-Nationalpark": "O Parque Nacional de Chobe é um parque nacional em Botsuana. Foi criado em 1967, logo após a independência do país, como seu primeiro parque nacional. Na área do parque havia um povoado maior, que foi sendo gradualmente reduzido. Desde 1975 ninguém mais vive no parque.",
+   "Fiordland-Nationalpark": "O Parque Nacional de Fiordland, com mais de 12.500 km², é o maior parque nacional da Nova Zelândia. Abrange a maior parte de Fiordland, a montanhosa ponta sudoeste da Ilha Sul, marcada na costa oeste por fiordes como Milford Sound/Piopiotahi e Doubtful Sound/Patea, e no leste por lagos muito ramificados.",
+   "Nationalpark Pendjari": "O Parque Nacional de Pendjari (em francês Parc national de la Pendjari), também chamado de Parque Nacional de Boucle-de-la-Pendjari, foi criado em 1954 como reserva de fauna, declarado parque nacional em 1961 e reserva da biosfera da UNESCO em 1986. Desde 2017 é Patrimônio Mundial da UNESCO como parte do complexo transnacional W-Arly-Pendjari.",
+   "Zhangjiajie": "O Parque Florestal Nacional de Zhangjiajie é um parque nacional da cidade de Zhangjiajie. Fica na província de Hunan, no centro-leste da República Popular da China. Tem 48,15 km² e faz parte da área de Wulingyuan, de 397,5 km², Patrimônio Mundial da UNESCO desde 1992.",
+   "Livingstonefälle": "Cataratas Livingstone é o nome de uma série de cataratas do rio Congo, na África, entre o Malebo Pool (antigo Stanley Pool), junto às cidades de Brazzaville (República do Congo) e Kinshasa (República Democrática do Congo), e a cidade de Matadi, 350 km rio abaixo, pouco antes da foz do Congo no Atlântico.",
+   "Namib-Skelettküste-Nationalpark": "O Parque Nacional Namib-Skeleton Coast é a maior área protegida da Namíbia e a oitava maior do mundo. Surgiu em 2010 da fusão dos parques nacionais Costa dos Esqueletos, Namib-Naukluft, Sperrgebiet e Dorob, do Cânion do Rio Fish e da área marinha protegida de Meob-Chamais, e faz parte do parque transfronteiriço Iona-Costa dos Esqueletos.",
+   "Krimmler Wasserfälle": "As Cataratas de Krimml, com uma queda total de 380 m, são as mais altas da Áustria. Ficam na borda da localidade de Krimml (estado de Salzburgo), no Parque Nacional Hohe Tauern. São formadas pelo rio Krimmler Ache, que despenca em três degraus no fim do alto vale Krimmler Achental.",
+   "Nationalpark Slowakisches Paradies": "O Parque Nacional Paraíso Eslovaco é um parque nacional da Eslováquia, no centro-leste do país. Estende-se por parte das Montanhas Metalíferas Eslovacas, na cordilheira de mesmo nome, que faz parte do carste de Spiš-Gemer.",
+   "Trakai-Nationalpark": "O Parque Nacional de Trakai, na verdade Parque Nacional Histórico de Trakai, é um parque nacional na Lituânia, 30 km a oeste de Vilnius, que serve principalmente para preservar o patrimônio cultural. O centro e sede administrativa do parque, com 8.200 ha, é a cidade de Trakai, antiga capital da Lituânia, com seu famoso castelo sobre a água.",
+   "Nationalpark Abisko": "O Parque Nacional de Abisko fica na província sueca de Norrbotten, nas montanhas da fronteira entre a Suécia e a Noruega, cerca de 200 km ao norte do Círculo Polar Ártico.",
+   "Nationalpark Sutjeska": "O Parque Nacional de Sutjeska é o parque nacional mais antigo da Bósnia e Herzegovina. Fica na República Sérvia, no sudeste do país, e se estende pela bacia do Sutjeska, afluente do Drina, numa área de 175 km². O parque fica a cerca de 25 km ao sul de Foča e 70 km a sudeste de Sarajevo, na fronteira com Montenegro.",
+   "Darialschlucht": "A Garganta de Darial é um desfiladeiro de onze quilômetros de extensão no norte da Geórgia, na fronteira com a Rússia.",
+   "Nationalpark Retezat": "O Parque Nacional de Retezat, com 383 km², é um parque nacional nas altas montanhas dos Cárpatos, na Romênia. Foi criado em 1935 como o primeiro parque nacional do país e fica nas montanhas Retezat, no oeste dos Cárpatos Meridionais. Desde 1979, parte do parque é reserva da biosfera da UNESCO.",
+   "Abel-Tasman-Nationalpark": "O Parque Nacional Abel Tasman protege uma área de 235,3 km² na costa norte da Ilha Sul da Nova Zelândia. Fica na ponta norte de uma cadeia de colinas entre as duas grandes baías, Golden Bay e Tasman Bay, a cerca de 70 km de Nelson. A altitude vai do nível do mar a cerca de 1.150 m. O parque pode ser alcançado a partir de Nelson, passando por Motueka, pela SH 60.",
+   "Aukštaitija-Nationalpark": "O Parque Nacional de Aukštaitija é um parque nacional no nordeste da Lituânia, na região de lagos e florestas da Alta Lituânia. Criado em 1974, é o parque nacional mais antigo do país e remonta a uma reserva botânico-zoológica existente desde 1960. No início chamava-se “Parque Nacional da RSS da Lituânia”; em 1991 recebeu o nome atual.",
+   "Nationalpark Écrins": "O Parque Nacional de Écrins é o quinto parque nacional francês e protege em especial o habitat de alta montanha. Fica nos Alpes do Delfinado, entre as cidades de Grenoble, Briançon e Gap. Sua zona central está no maciço de Écrins. Já em 1913 havia sido criado um parque nacional perto de La Bérarde, mas durou pouco.",
+   "Kanha-Nationalpark": "O Parque Nacional de Kanha fica nos contrafortes sudeste da cordilheira Satpura, a cerca de 165 km (por estrada) a sudeste de Jabalpur, no estado de Madhya Pradesh, e é um dos parques nacionais mais conhecidos da Índia. Foi criado em 1955 e se estende por cerca de 940 km² nos distritos de Mandla e Balaghat.",
+   "Killarney-Nationalpark": "O Parque Nacional de Killarney fica no condado de Kerry, no sudoeste da República da Irlanda, na península de Iveragh. Em 1981 foi classificado pela UNESCO como reserva da biosfera; em parte é atravessado pela trilha de longa distância Kerry Way.",
+   "Nationalpark Marojejy": "O Parque Nacional de Marojejy, com 55.885 hectares, é a terceira maior área protegida de Madagascar. Fica no nordeste de Madagascar, cerca de 66 quilômetros a oeste da cidade costeira de Sambava, para o interior, e a cerca de 40 km da cidade de Andapa. O centro do parque é uma longa cadeia de montanhas, chamada Maciço de Marojejy, que culmina a 2.132 metros de altitude.",
+   "Tal der Geysire": "O Vale dos Gêiseres é o único campo de gêiseres da Ásia e a segunda maior concentração de gêiseres do mundo. Fica na península de Kamchatka, no extremo oriente da Rússia. O vale de 6 km de comprimento tem cerca de 90 gêiseres e muitas fontes quentes, sobretudo na margem esquerda do rio Geysernaya, para onde flui água quente do estratovulcão relativamente jovem Kikhpinych.",
+   "Magura": "Magura é uma caverna na Bulgária. Fica na parte noroeste da cordilheira dos Bálcãs, perto da aldeia de Rabisha, a cerca de 17 km da cidade de Belogradchik e 35 km ao sul de Vidin.",
+   "Matka-Canyon": "O Cânion de Matka é um desfiladeiro e, ao mesmo tempo, um monumento natural, situado a cerca de 17 quilômetros a sudoeste de Skopje, a capital da Macedônia do Norte. Com 6.576 hectares, é um dos destinos ao ar livre mais populares da Macedônia do Norte e abriga várias igrejas e mosteiros ortodoxos medievais.",
+   "Tiger-Sprung-Schlucht": "A Garganta do Salto do Tigre é um desfiladeiro de cerca de 15 quilômetros de extensão no norte da província chinesa de Yunnan. Faz parte da área de parques nacionais “Três Rios Paralelos de Yunnan”, classificada pela UNESCO como Patrimônio Mundial. Segundo a lenda, um tigre conseguia atravessar o desfiladeiro, no ponto mais estreito, em dois saltos, apoiando-se num rochedo no meio do rio.",
+   "Verbotene Stadt": "A Cidade Proibida é um complexo de palácios no centro de Pequim. Ali viveram e governaram, até a revolução de 1911, os imperadores chineses das dinastias Ming e Qing. O povo comum não podia entrar – o que explica o nome Cidade Proibida. Ela fica na extremidade norte da Praça da Paz Celestial. Em 1987 foi declarada Patrimônio Mundial pela UNESCO.",
+   "Aššur": "Assur (hoje Qal’at Sherqat) foi uma cidade no norte do atual Iraque. Ficava na margem direita (oeste) do rio Tigre, ao norte da foz do Pequeno Zab. A antiguíssima cidade deu nome à cultura dos assírios.",
+   "Scheich-Zayid-Moschee": "A Grande Mesquita do Xeique Zayed é uma mesquita em Abu Dabi, a capital dos Emirados Árabes Unidos. É a maior mesquita dos Emirados e uma das maiores do mundo. Por isso, entre os moradores é comum chamá-la simplesmente de “Grande Mesquita”.",
+   "Nordost-Grönland-Nationalpark": "O Parque Nacional do Nordeste da Groenlândia é o maior e mais setentrional parque nacional do mundo e o único da Groenlândia. É a segunda maior unidade administrativa de segundo nível do mundo, depois da região canadense de Qikiqtaaluk.",
+   "Angkor": "Angkor é uma região perto da cidade de Siem Reap, no Camboja, que do século IX ao XV foi o centro do histórico reino khmer de Kambuja. Angkor ficou conhecida no mundo todo pelos testemunhos da arquitetura khmer ainda hoje visíveis, em forma de templos únicos – sobretudo o Angkor Wat, o maior complexo de templos do mundo.",
+   "Jama Masjid": "A Jama Masjid, na verdade Masjid-i Jahan Numa, em Délhi, é a maior mesquita da Índia em área e uma das maiores do mundo islâmico.",
+   "Mariinski-Theater": "O Teatro Mariinski é uma das casas de ópera e balé mais conhecidas do mundo. O prédio fica na Praça do Teatro, em São Petersburgo; muitas óperas e balés russos importantes estreiaram aqui. É a casa do que, em turnês no exterior, ainda se costuma chamar de Balé Kirov. Hoje a companhia tem oficialmente o nome de Companhia de Balé do Teatro Mariinski.",
+   "Beni-Hammad-Festung": "A Fortaleza dos Banu Hamade são as ruínas de uma fortaleza muçulmana de montanha do século XI, na província de M’Sila, no norte da Argélia.",
+   "Kathedrale von Etschmiadsin": "A Catedral de Etchmiadzin é uma igreja armênia apostólica. Fica na província armênia de Armavir, na cidade de Vagharshapat, a cerca de 20 km a oeste de Erevan. A igreja faz parte de um complexo monástico e é a catedral do patriarca da Igreja Apostólica Armênia, o Católico da Santa Sé de Etchmiadzin e de Todos os Armênios.",
+   "Point Nemo": "O Ponto Nemo é o polo oceânico de inacessibilidade: o ponto do oceano mais distante de qualquer terra. Fica no Pacífico Sul, a cerca de 48°52′ S e 123°23′ O.",
+   "Kontinentaler Pol der Unzugänglichkeit": "O polo eurasiático de inacessibilidade é o ponto em terra firme mais distante de qualquer oceano. Fica na Bacia da Dzungária, na região de Xinjiang, no noroeste da China.",
+   "Bagan": "Bagan, antiga Pagã, foi a capital do Reino de Pagã, no atual Mianmar (Birmânia). Entre os séculos XI e XIII foram erguidos ali mais de dez mil templos e pagodes; mais de dois mil ainda existem, espalhados por uma planície árida na margem oriental do rio Irauádi, a cerca de 145 km a sudoeste de Mandalay. Desde 2019, Bagan é Patrimônio Mundial da UNESCO.",
+   "Amazonas-Regenwald": "A Floresta Amazônica, ou Amazônia, é uma floresta tropical úmida que cobre a maior parte da Bacia Amazônica, na América do Sul.",
+   "Chan Chan": "Chan Chan foi a capital do reino chimu, na costa norte do Peru. Planejada como uma cidade de barro, abrigava cerca de 50 mil habitantes há 600 anos e hoje é um dos mais preciosos sítios arqueológicos do mundo."
+  },
+  "edits": {
+   "Kauaʻi": [
+    [
+     "Kauai (seu nome oficial é Kauai) é",
+     "Kauaʻi (também grafada Kauai) é"
+    ]
+   ],
+   "Mount-Kenya-Massiv": [
+    [
+     "Quênia, com uma altitude de 5.199 m, no país",
+     "O Monte Quênia, com uma altitude de 5.199 m, no país"
+    ],
+    [
+     "de África (o primeiro",
+     "da África (o primeiro"
+    ]
+   ],
+   "Jostedalsbreen": [
+    [
+     "O Jostedalsbreen é o maior geleira/geleira da Europa.",
+     "O Jostedalsbreen é a maior geleira da Europa."
+    ]
+   ],
+   "Nationalpark Sangay": [
+    [
+     "geleiras/geleiras",
+     "geleiras"
+    ],
+    [
+     "(h)úmida",
+     "úmida"
+    ]
+   ],
+   "Nationalpark Los Glaciares": [
+    [
+     "inúmeros geleiras (os maiores do mundo, excetuando-se os da Antártida)",
+     "inúmeras geleiras (as maiores do mundo, excetuando-se as da Antártida)"
+    ]
+   ],
+   "Nationalpark Pyrenäen": [
+    [
+     "circos geleiras",
+     "circos glaciares"
+    ]
+   ],
+   "Gangotri-Gletscher": [
+    [
+     "é um dos maiores dos Himalaias",
+     "é uma das maiores dos Himalaias"
+    ]
+   ],
+   "Perito-Moreno-Gletscher": [
+    [
+     "Perito Moreno,</ref> é uma geleira argentino que está situado",
+     "Perito Moreno é uma geleira argentina situada"
+    ]
+   ],
+   "Siachen-Gletscher": [
+    [
+     "É a geleira mais extenso do Caracórum e o segundo maior do mundo fora das regiões polares A altitude",
+     "É a mais extensa geleira do Caracórum e a segunda maior do mundo fora das regiões polares. A altitude"
+    ]
+   ],
+   "Baltoro-Gletscher": [
+    [
+     "Está rodeado por",
+     "Está rodeada por"
+    ]
+   ],
+   "Ilulissat-Eisfjord": [
+    [
+     "o mais produtivo do hemisfério norte e do mundo",
+     "a mais produtiva do hemisfério norte e do mundo"
+    ]
+   ],
+   "Sparta": [
+    [
+     "Esparta Lacedemônia foi",
+     "Esparta, ou Lacedemônia, foi"
+    ]
+   ],
+   "Seleukia-Ktesiphon": [
+    [
+     "Casfia.? Situa-se cerca 30",
+     "Casfia. Situa-se a cerca de 30"
+    ]
+   ],
+   "Nationalpark Salonga": [
+    [
+     "África?,",
+     "África,"
+    ]
+   ],
+   "Nevado del Ruiz": [
+    [
+     "Nevado del Ruiz (es), também",
+     "Nevado del Ruiz, também"
+    ]
+   ],
+   "Hampton Court Palace": [
+    [
+     "situada no Borough",
+     "situado no Borough"
+    ],
+    [
+     "Tâmisa. está aberto",
+     "Tâmisa. Está aberto"
+    ],
+    [
+     "11,7 milhas a Sul de",
+     "cerca de 19 km ao sul de"
+    ],
+    [
+     "localizado cerca de 19 km",
+     "localizado a cerca de 19 km"
+    ],
+    [
+     "centro Londres",
+     "centro de Londres"
+    ]
+   ],
+   "Gullfoss": [
+    [
+     "Langjökull.Juntamente",
+     "Langjökull. Juntamente"
+    ],
+    [
+     "circuíto",
+     "circuito"
+    ]
+   ],
+   "Methusalem (Langlebige Kiefer)": [
+    [
+     "àreas",
+     "áreas"
+    ]
+   ],
+   "Kulturpalast Warschau": [
+    [
+     "237 métros",
+     "237 metros"
+    ],
+    [
+     "(depois do Varso)",
+     "(depois da Varso Tower)"
+    ]
+   ],
+   "Philippi": [
+    [
+     "Era Localizada",
+     "Era localizada"
+    ]
+   ],
+   "Bryce-Canyon-Nationalpark": [
+    [
+     "pelo ação",
+     "pela ação"
+    ]
+   ],
+   "Kola-Bohrung": [
+    [
+     "equipemento",
+     "equipamento"
+    ]
+   ],
+   "Stabkirche Urnes": [
+    [
+     "situada da quinta de Ornes",
+     "situada na fazenda de Ornes"
+    ],
+    [
+     "Noruega. E pertence a Igreja",
+     "Noruega. Pertence à Igreja"
+    ]
+   ],
+   "Teatro San Carlo": [
+    [
+     "1737 - o \"dia do \"nome do rei - com",
+     "1737 – o “dia do nome do rei” – com"
+    ]
+   ],
+   "Changdeokgung": [
+    [
+     "Coreia do Sul. é um dos cinco grande palácios construídos pela dinastia de Choson e, por causa da sua localização a leste do palácio de Gyeongbok é muitas vezes chamado Palácio de Este.",
+     "Coreia do Sul. É um dos cinco grandes palácios construídos pela dinastia Joseon e, por causa da sua localização a leste do palácio de Gyeongbok, é muitas vezes chamado Palácio Leste."
+    ],
+    [
+     "Ch'angdokkgung (ou Changdeokgung)",
+     "Changdeokgung (também grafado Ch'angdokkgung)"
+    ]
+   ],
+   "Heiligtum von My Son": [
+    [
+     "Mỹ Sơn (Thánh địa Mỹ Sơn, UNESCO France Mi-sön), a 60 km",
+     "Mỹ Sơn, a 60 km"
+    ],
+    [
+     "Vietnam central",
+     "Vietnã central"
+    ]
+   ],
+   "Taktshang": [
+    [
+     "Mosteiro de Taktsang ou Paro Taktsang (spa phro stag tshang) / (spa gro stag tshang) é um",
+     "Mosteiro de Taktsang, ou Paro Taktsang, é um"
+    ],
+    [
+     "Samdup (stag tshang seng ge bsam grub) onde",
+     "Samdup, onde"
+    ]
+   ],
+   "Mekongfälle": [
+    [
+     "à area",
+     "à área"
+    ],
+    [
+     "As Cataratas de Khone Phapheng é uma série",
+     "As Cataratas de Khone Phapheng são uma série"
+    ]
+   ],
+   "Qal'at al-Bahrain": [
+    [
+     "Em árabe, seu nome é, romanizado como",
+     "Seu nome em árabe é romanizado como"
+    ]
+   ],
+   "Alexander-von-Humboldt-Nationalpark": [
+    [
+     "Foi chamada assim depois do cientista",
+     "Recebeu esse nome em homenagem ao cientista"
+    ]
+   ],
+   "Palmyra": [
+    [
+     "província de Hómece",
+     "província de Homs"
+    ]
+   ],
+   "Leptis Magna": [
+    [
+     "situadas em Hómece, Líbia",
+     "situadas perto de Al Khums, Líbia"
+    ]
+   ],
+   "Baikalsee": [
+    [
+     "Lago Baical ou Baikal é",
+     "O Lago Baikal é"
+    ],
+    [
+     "1.680 m de profundidade",
+     "1.642 m de profundidade"
+    ]
+   ],
+   "Mammoth-Cave-Nationalpark": [
+    [
+     "com cerca de 591 km explorados",
+     "com mais de 680 km explorados"
+    ]
+   ],
+   "Great Barrier Reef": [
+    [
+     "que possui 2.200 quilômetros",
+     "que possui mais de 2.300 quilômetros"
+    ],
+    [
+     "Grande Barreira de Coral Australiana",
+     "Grande Barreira de Corais"
+    ]
+   ],
+   "Lutherstadt Wittenberg": [
+    [
+     "Vitemberga, oficialmente Cidade de Lutero de Vitemberga é",
+     "Wittenberg, oficialmente Lutherstadt Wittenberg (“Cidade de Lutero”), é"
+    ],
+    [
+     "estado da Alta Saxônia",
+     "estado da Saxônia-Anhalt"
+    ],
+    [
+     "Castelo de Vitemberga",
+     "Castelo de Wittenberg"
+    ]
+   ],
+   "Mount Kosciuszko": [
+    [
+     "é o ponto mais alto da Austrália enquanto ilha. Note-se que a Austrália administra territórios com pontos de maior altitude, como a ilha Heard.",
+     "é o ponto mais alto da Austrália continental. O país administra territórios com altitudes maiores, como a ilha Heard."
+    ]
+   ],
+   "Redwood-Nationalpark": [
+    [
+     "139.000 acre (563 km²)",
+     "563 km²"
+    ],
+    [
+     "florestas tropicais temperadas",
+     "florestas pluviais temperadas"
+    ]
+   ],
+   "Katmai-Nationalpark": [
+    [
+     "4.093.077 acres (16.564,09 km²)",
+     "16.564 km²"
+    ]
+   ],
+   "Nationalpark Darién": [
+    [
+     "cerca de 1,2 milhões de acres",
+     "cerca de 4.900 km²"
+    ]
+   ],
+   "Paestum": [
+    [
+     "Pesto foi uma",
+     "Paestum foi uma"
+    ]
+   ],
+   "Qubāʾ-Moschee": [
+    [
+     "A Mesquita de Cuba,",
+     "A Mesquita de Quba,"
+    ]
+   ],
+   "Nicäa": [
+    [
+     "Isnique é uma cidade situada",
+     "Niceia, hoje chamada Isnique, é uma cidade situada"
+    ],
+    [
+     "estipulava 44.236 (2022)",
+     "tinha 44.236 habitantes (2022)"
+    ]
+   ],
+   "Merw": [
+    [
+     "Marve ou Merve, anteriormente",
+     "Merv (ou Merw), anteriormente"
+    ],
+    [
+     "antiga Marve foi",
+     "antiga Merv foi"
+    ]
+   ],
+   "Skopelos": [
+    [
+     "Escópelos é a maior ilha",
+     "Skopelos é a maior ilha"
+    ],
+    [
+     "A sua cidade principal é Escópelos",
+     "A sua cidade principal tem o mesmo nome"
+    ]
+   ],
+   "Ouarzazate": [
+    [
+     "Uarzazate é uma",
+     "Ouarzazate é uma"
+    ]
+   ],
+   "Matmata": [
+    [
+     "Matemata é uma aldeia",
+     "Matmata é uma aldeia"
+    ]
+   ],
+   "Wadi Rum": [
+    [
+     "Uádi de Rum, também conhecido como O Vale da Lua é um vale",
+     "O Wadi Rum, também conhecido como Vale da Lua, é um vale"
+    ],
+    [
+     "no sul da Jordânia de 60 km ao leste de Ácaba",
+     "no sul da Jordânia, a 60 km a leste de Ácaba"
+    ]
+   ],
+   "Reykjavík": [
+    [
+     "Reiquiavique ou Reykjavík é a capital",
+     "Reykjavík é a capital"
+    ]
+   ],
+   "Kysylkum": [
+    [
+     "Quizilcum ou Kyzyl Kum é um grande deserto",
+     "O Kyzylkum (ou Kyzyl Kum) é um grande deserto"
+    ]
+   ],
+   "Uruk": [
+    [
+     "Uruque (Uruk), Unugue (Unug), Ereque (Erech) ou Uarca (Warka) foi",
+     "Uruk (Unug), também chamada Ereque (Erech) ou Uarca (Warka), foi"
+    ],
+    [
+     "derivado de Uruque",
+     "derivado de Uruk"
+    ]
+   ],
+   "Taklamakan": [
+    [
+     "O deserto do Taclamacã, também chamado de Taclimacã, é",
+     "O deserto de Taklamakan (também grafado Taclamacã) é"
+    ]
+   ],
+   "Sophienkathedrale": [
+    [
+     "de Quieve é um monumento arquitetônico sobressalente da Rússia de Quieve.",
+     "de Kiev é um importante monumento arquitetônico da Rus de Kiev, na Ucrânia."
+    ]
+   ],
+   "Ulmer Münster": [
+    [
+     "A Principal Igreja de Ulm foi até",
+     "A Catedral de Ulm (Ulmer Münster) foi até"
+    ]
+   ],
+   "Skellig Michael": [
+    [
+     "a 8 milhas da costa",
+     "a cerca de 13 km da costa"
+    ],
+    [
+     "mosteiro construído no ano 588",
+     "mosteiro medieval, fundado entre os séculos VI e VIII"
+    ]
+   ],
+   "Petrified-Forest-Nationalpark": [
+    [
+     "cerca de 346 milhas quadradas (900 quilômetros quadrados)",
+     "cerca de 900 km²"
+    ]
+   ],
+   "Rocky-Mountain-Nationalpark": [
+    [
+     "aproximadamente 55 milhas (89 km)",
+     "aproximadamente 89 km"
+    ]
+   ],
+   "Mohenjo-Daro": [
+    [
+     "Moenjodaro é um",
+     "Mohenjo-Daro é um"
+    ]
+   ],
+   "Nürnberg": [
+    [
+     "Nurembergue foram conduzidos",
+     "Os Julgamentos de Nuremberg foram conduzidos"
+    ]
+   ],
+   "Berg Olymp": [
+    [
+     "com 2.917.727 metros de altitude máxima",
+     "com 2.917 m de altitude máxima"
+    ]
+   ],
+   "Hell-Creek-Formation (Purgatorius)": [
+    [
+     "milhões anos de idade",
+     "milhões de anos de idade"
+    ]
+   ],
+   "Okavango-Delta": [
+    [
+     "O Delta do Cubango, também chamado de Delta do Okavango",
+     "O Delta do Okavango, também chamado de Delta do Cubango"
+    ]
+   ],
+   "Nyiragongo": [
+    [
+     "O Monte Niaragongo, ou Nyiragongo",
+     "O Monte Nyiragongo (ou Niaragongo)"
+    ]
+   ],
+   "Takht-i Suleiman": [
+    [
+     "Tacte-e Soleimão é",
+     "Takht-e Soleyman (Tacte-e Soleimão) é"
+    ]
+   ],
+   "Madagaskar": [
+    [
+     "República de Madagáscar/Madagascar",
+     "República de Madagascar"
+    ]
+   ],
+   "Petronas Towers": [
+    [
+     "Petronas Twin Towers são",
+     "As Torres Petronas (Petronas Twin Towers) são"
+    ]
+   ],
+   "Mutter Heimat (Wolgograd)": [
+    [
+     "A Mãe Pátria Está Chamando é",
+     "A Pátria-Mãe Chama é"
+    ]
+   ],
+   "Giant’s Causeway": [
+    [
+     "A Calçada do Gigante",
+     "A Calçada dos Gigantes"
+    ]
+   ],
+   "Ali-Mausoleum": [
+    [
+     "Imame Ali",
+     "Imã Ali"
+    ]
+   ],
+   "Schloss Drottningholm": [
+    [
+     "final do século XVI",
+     "século XVII, a partir de 1662"
+    ]
+   ],
+   "Palazzo Pitti": [
+    [
+     "margem direita do rio Arno",
+     "margem esquerda do rio Arno"
+    ]
+   ],
+   "Porta Nigra": [
+    [
+     "data do século III",
+     "data do século II (por volta de 170 d.C.)"
+    ]
+   ],
+   "Maalula": [
+    [
+     "a noroeste da capital",
+     "a nordeste da capital"
+    ]
+   ],
+   "Nationalpark Garajonay": [
+    [
+     "3.948 hectares",
+     "3.984 hectares"
+    ]
+   ],
+   "Quebrada de Humahuaca": [
+    [
+     "Tem à volta de 1.649 km",
+     "Tem cerca de 155 km de comprimento"
+    ]
+   ],
+   "Tadschikischer Nationalpark": [
+    [
+     "parte ocidental do",
+     "parte oriental do"
+    ],
+    [
+     "Parque Nacional Tajique",
+     "Parque Nacional Tadjique"
+    ]
+   ],
+   "Nanda-Devi-Nationalpark": [
+    [
+     "em 1998 foi declarado",
+     "em 1988 foi declarado"
+    ]
+   ],
+   "Nationalpark Picos de Europa": [
+    [
+     "Afonso XII",
+     "Afonso XIII"
+    ]
+   ],
+   "Hardangerfjord": [
+    [
+     "é o maior fiorde da Noruega e o terceiro maior do mundo",
+     "é o segundo maior fiorde da Noruega e o terceiro maior do mundo"
+    ]
+   ],
+   "Patriarchengräber (Hebron)": [
+    [
+     "situada na Samaria",
+     "situada na Cisjordânia"
+    ]
+   ],
+   "International Commerce Centre": [
+    [
+     "118 andares",
+     "108 andares"
+    ],
+    [
+     "responsável pelas obras no metrô de Hong Kong's e maior companhia envolvida no projeto, respectivamente",
+     "a primeira responsável pelo metrô de Hong Kong e a segunda a maior empresa envolvida no projeto"
+    ]
+   ],
+   "Holyrood Palace": [
+    [
+     "A rainha Isabel II utilizava",
+     "O rei Carlos III utiliza"
+    ]
+   ],
+   "Marienpalast": [
+    [
+     "Nota - se procura o palácio homônimo em São Petersburgo veja Palácio Mariinsky. ",
+     ""
+    ]
+   ],
+   "Olympic-Nationalpark": [
+    [
+     "Península Olympic, o é dominado",
+     "Península Olympic, e é dominado"
+    ]
+   ],
+   "Dom von Helsinki": [
+    [
+     "A Catedral de Helsinque ou Catedral de Helsinque",
+     "A Catedral de Helsinque"
+    ]
+   ],
+   "Qalʿat Salah ed-Din": [
+    [
+     "Cidadela de Saladino ou Cidadela de Saladino",
+     "Cidadela de Saladino"
+    ],
+    [
+     "A Fortaleza de Saladino, Cidadela de Saladino é",
+     "A Fortaleza de Saladino, também chamada Cidadela de Saladino, é"
+    ]
+   ],
+   "Pashupatinath": [
+    [
+     "um completo religioso",
+     "um complexo religioso"
+    ]
+   ],
+   "Wieskirche": [
+    [
+     "rócócó",
+     "rococó"
+    ],
+    [
+     "no olhos",
+     "nos olhos"
+    ]
+   ],
+   "Nationalpark Taï": [
+    [
+     "floresta tropical preliminar",
+     "floresta tropical primária"
+    ],
+    [
+     "contem",
+     "contém"
+    ]
+   ],
+   "Nationalpark Gunung Mulu": [
+    [
+     "contem",
+     "contém"
+    ]
+   ],
+   "Arches-Nationalpark": [
+    [
+     "elevacão",
+     "elevação"
+    ],
+    [
+     "Parque Nacional dos Arcos",
+     "Parque Nacional de Arches"
+    ]
+   ],
+   "Kathedrale von Tournai": [
+    [
+     "sobressalentes",
+     "notáveis"
+    ],
+    [
+     "no litoral sul da Escalda",
+     "na margem sul do Escalda"
+    ],
+    [
+     "pedra giz-azulada",
+     "pedra calcária azulada"
+    ]
+   ],
+   "Palast der Schirwanschahs": [
+    [
+     "o cemitério burial vault, a mesquita de shah",
+     "a cripta funerária, a mesquita do xá"
+    ]
+   ],
+   "Niah-Höhlen": [
+    [
+     "deNiah",
+     "de Niah"
+    ],
+    [
+     "Painted Cave apresenta",
+     "A Caverna Pintada (Painted Cave) apresenta"
+    ]
+   ],
+   "Eldgjá": [
+    [
+     "O Eldgjáe o vulcão",
+     "O Eldgjá e o vulcão"
+    ]
+   ],
+   "Corbett-Nationalpark": [
+    [
+     "nomeado após",
+     "recebeu o nome de"
+    ],
+    [
+     "Jim Corbett National Park é o mais antigo parque nacional da Índia e foi criada",
+     "O Parque Nacional Jim Corbett é o mais antigo parque nacional da Índia e foi criado"
+    ],
+    [
+     "foi recebeu o nome de",
+     "recebeu o nome de"
+    ],
+    [
+     "O parque foi o primeiro a vir sob a proteção do Project Tiger",
+     "O parque foi o primeiro a ser incluído no Projeto Tigre"
+    ]
+   ],
+   "Gombe-Nationalpark": [
+    [
+     "Foi estabelecida",
+     "Foi estabelecido"
+    ]
+   ],
+   "Kaieteur-Fälle": [
+    [
+     "As cataratas",
+     "As cataratas"
+    ]
+   ],
+   "Nationalpark Jaú": [
+    [
+     "Com um área",
+     "Com uma área"
+    ]
+   ],
+   "Faisal-Moschee": [
+    [
+     "mesquita",
+     "mesquita"
+    ]
+   ],
+   "Wat Phu": [
+    [
+     "é complexo",
+     "é um complexo"
+    ]
+   ],
+   "Hōryū-ji": [
+    [
+     "é usando",
+     "é usado"
+    ]
+   ],
+   "Sagarmatha-Nationalpark": [
+    [
+     "no no Nepal",
+     "no Nepal"
+    ]
+   ],
+   "Chitwan-Nationalpark": [
+    [
+     "do Himalaias",
+     "do Himalaia"
+    ]
+   ],
+   "Ġgantija": [
+    [
+     "umas das",
+     "uma das"
+    ]
+   ],
+   "Stufenpyramide von Sakkara": [
+    [
+     "estruturas elementos",
+     "estruturas e elementos"
+    ]
+   ],
+   "Jiuzhaigou": [
+    [
+     "em 1992 como Reserva",
+     "em 1992 e como Reserva"
+    ]
+   ],
+   "KZ Mauthausen": [
+    [
+     "Linz, Inicialmente consistindo",
+     "Linz. Inicialmente composto"
+    ]
+   ],
+   "Nan Madol": [
+    [
+     "freqüentemente",
+     "frequentemente"
+    ]
+   ],
+   "Quiriguá": [
+    [
+     "contém magnificos",
+     "contêm magníficos"
+    ]
+   ],
+   "Mausoleum von Hodscha Ahmad Yasawi": [
+    [
+     "edificio",
+     "edifício"
+    ]
+   ],
+   "Purnululu-Nationalpark": [
+    [
+     "periodo",
+     "período"
+    ]
+   ],
+   "Ostia Antica": [
+    [
+     "plur. De",
+     "plur. de"
+    ]
+   ],
+   "Mount-Cook-Nationalpark": [
+    [
+     "quilômetros quadrado",
+     "km²"
+    ]
+   ],
+   "Ouzoud-Fälle": [
+    [
+     "nodeste",
+     "nordeste"
+    ],
+    [
+     "Situam-se poucos",
+     "Situam-se a poucos"
+    ]
+   ],
+   "Rhonegletscher": [
+    [
+     "atravessas",
+     "atravessar"
+    ]
+   ],
+   "Nationalpark Chiribiquete": [
+    [
+     "sub-tropicais",
+     "subtropicais"
+    ]
+   ],
+   "Sierra Nevada de Santa Marta": [
+    [
+     "semi-áridas",
+     "semiáridas"
+    ]
+   ],
+   "Calakmul": [
+    [
+     "alguma vez descobertas",
+     "já descobertas"
+    ]
+   ],
+   "Turning Torso": [
+    [
+     "um arranha-céus",
+     "um arranha-céu"
+    ]
+   ],
+   "Semeru": [],
+   "Geirangerfjord": [
+    [
+     "quintas abandonadas",
+     "fazendas abandonadas"
+    ]
+   ],
+   "Trolltunga": [],
+   "Burg Hohenzollern": [],
+   "Belize Barrier Reef": [],
+   "Schloss Chenonceau": [
+    [
+     "a Sul de Chambord",
+     "ao sul de Chambord"
+    ]
+   ],
+   "Shwedagon": [
+    [
+     "Birmânia (também conhecido como Myanmar)",
+     "Mianmar"
+    ]
+   ],
+   "Merapi": [
+    [
+     "Monte Merapi(Indonesia) O monte Merapi",
+     "O Monte Merapi"
+    ],
+    [
+     "mais 1300 pessoas",
+     "mais de 1.300 pessoas"
+    ]
+   ],
+   "Tschoga Zanbil": [
+    [
+     "centrado",
+     "centrada"
+    ]
+   ],
+   "Makalu": [
+    [
+     "elevandos-e a 8.462 de altitude",
+     "elevando-se a 8.462 m de altitude"
+    ]
+   ],
+   "Nimrud": [
+    [
+     "Ninrude ou Nemrod é",
+     "Nimrud (também Ninrude ou Nemrod) é"
+    ]
+   ],
+   "KZ Majdanek": [
+    [
+     "Konzentrationslager Majdanek é",
+     "O campo de concentração de Majdanek é"
+    ]
+   ],
+   "Hawa Mahal": [
+    [
+     "Deli",
+     "Délhi"
+    ]
+   ],
+   "Gros-Morne-Nationalpark": [
+    [
+     "no costa",
+     "na costa"
+    ]
+   ],
+   "Santa Maria delle Grazie": [
+    [
+     "pintura da A Última Ceia",
+     "pintura A Última Ceia"
+    ]
+   ],
+   "Shangdu": [
+    [
+     "a«cidade",
+     "a «cidade"
+    ]
+   ],
+   "Mekka-Uhrturm": [
+    [
+     "complexo de arranha-céu ",
+     "complexo de arranha-céus "
+    ]
+   ],
+   "Nationalpark W": [
+    [
+     "Benin",
+     "Benim"
+    ]
+   ],
+   "Burg Karlštejn": [
+    [
+     "Castelo de Karlštejne, Castelo de Karlstein' é um grande gótico castelo fundado em 1348 AD por",
+     "O Castelo de Karlštejn (Karlstein) é um grande castelo gótico fundado em 1348 por"
+    ],
+    [
+     "jóias",
+     "joias"
+    ],
+    [
+     "assim como a Regalia Imperial e para se eleger o Rei da Boêmia",
+     "assim como as insígnias imperiais, e servia também para a eleição do Rei da Boêmia"
+    ]
+   ],
+   "Nationalpark Timanfaya": [
+    [
+     "em 9 de agosto 1974 por isso é a terceira",
+     "em 9 de agosto de 1974, sendo a terceira"
+    ],
+    [
+     "o primeiro e único da toda a províncias de Las Palmas",
+     "o primeiro e único de toda a província de Las Palmas"
+    ],
+    [
+     "uma área de 51,07 km quadrados sudoeste da ilha",
+     "uma área de 51,07 km² no sudoeste da ilha"
+    ]
+   ],
+   "Djémila": [
+    [
+     "Localizada na costa Norte e a Este de Argel",
+     "Localizada no norte da Argélia, a leste de Argel"
+    ],
+    [
+     "originária de um assentamento de Berberes no final do século I, durante o curto reinado do imperador Nerva, um veterano da colônia romana, entre 96 e 98",
+     "originária de uma colônia romana de veteranos, fundada no final do século I, durante o curto reinado do imperador Nerva (96–98)"
+    ]
+   ],
+   "Cahokia Mounds": [
+    [
+     "entre Saint Louis Leste e Collinsville no Sudoeste de Illinois, através do Rio Mississippi, de St. Louis, Missouri",
+     "entre East St. Louis e Collinsville, no sudoeste de Illinois, do outro lado do rio Mississippi em relação a St. Louis, Missouri"
+    ],
+    [
+     "(c. 600 - 1400 dC)",
+     "(c. 600–1400 d.C.)"
+    ],
+    [
+     "15,5 quilômetros quadrados",
+     "15,5 km²"
+    ]
+   ],
+   "Brihadishvara-Tempel": [
+    [
+     "templo de Râjarâjeshvaram, nome do seu construtor, situado",
+     "templo de Râjarâjeshvaram (nome do seu construtor), situado"
+    ],
+    [
+     "primeiro grande templo do granito do mundo",
+     "primeiro grande templo de granito do mundo"
+    ],
+    [
+     "apogeu do Império Chola de Vishwakarmas",
+     "apogeu do Império Chola"
+    ]
+   ],
+   "Murchison Falls": [
+    [
+     "Murchison Falls, também conhecidas como Kabalega Falls ou Kabarega Falls, é um conjunto",
+     "As Murchison Falls, também conhecidas como Kabalega Falls ou Kabarega Falls, são um conjunto"
+    ],
+    [
+     ", dentro do Parque Nacional Murchison Falls, em Uganda.",
+     ", dentro do Parque Nacional Murchison Falls."
+    ]
+   ],
+   "Große Moschee von Kairouan": [
+    [
+     "Mesquita de Uqueba ibne Nafi (Oqba ibn Nafi), Mesquita de Uqueba ibne Nafi ou",
+     "Mesquita de Uqueba ibne Nafi (Oqba ibn Nafi) ou"
+    ]
+   ]
+  }
+ }
+}

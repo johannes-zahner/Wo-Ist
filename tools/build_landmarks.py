@@ -172,6 +172,7 @@ def clean_extract(t):
     t = re.sub(r'[\u200b\u200e\u200f\ufeff]', '', t)
     t = re.sub(r'\s+', ' ', t).replace(' ,', ',').strip()
     t = re.sub(r'^(?:i\d)+i?\d*\s+|^f\s+', '', t)  # Reste von Wikipedia-Vorlagen („i3i6 Der …“)
+    t = re.sub(r'^Vorlage:\S+\s+', '', t)  # Wartungs-Vorlagen („Vorlage:Infobox …“)
     if re.search(r'steht für|Begriffsklärung|folgende|enthält\.?$', t[:200]):  # Seite ist nur eine Auswahl, kein Artikel
         return ''
     # Abkürzungen und Initialen („St. Lawrence“, „z. B.“) enden keinen Satz
