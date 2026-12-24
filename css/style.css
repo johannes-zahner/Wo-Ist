@@ -1,4 +1,4 @@
-/* VOICE   occasion: a family guessing game played around one iPad (landscape) on the table
+/* VOICE   occasion: a family guessing game around one iPad on the table, or alone on a phone
    IDEA    a big sea-blue world map you tap like a pin board; postcards with landmark names
    COLOUR  navy frame #0f2c63, sea #a8dcf2, card paper #fffdf8, map colours, five player colours
    TYPE    Fredoka (rounded) + Nunito; SF Rounded on the iPad as fallback
@@ -90,7 +90,7 @@ button:disabled{cursor:default}
 /* screens */
 .game,.setup{margin:0 max(8px,1.1vw) max(8px,1.1vw);border-radius:22px;background-color:var(--sea);background-image:radial-gradient(ellipse at 50% 35%,rgba(255,255,255,.45),rgba(255,255,255,0) 65%)}
 .setup{overflow:auto;-webkit-overflow-scrolling:touch;padding:clamp(14px,3vw,40px) clamp(14px,3vw,40px) 0}
-.game{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;padding:10px clamp(10px,1.4vw,18px) clamp(10px,1.4vw,18px);overflow:hidden}
+.game{position:relative;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;padding:10px clamp(10px,1.4vw,18px) clamp(10px,1.4vw,18px);overflow:hidden}
 
 /* players */
 .players{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
@@ -207,8 +207,8 @@ legend .muted{font-weight:700;margin-left:6px}
 .mode .seg{flex-wrap:wrap}
 .mode .seg button{min-width:0;padding:0 10px;font-size:18px;height:42px}
 .mode:not(.on) .seg{opacity:.65}
-.setup-actions{display:flex;flex-direction:column;gap:10px;align-items:stretch;max-width:560px;margin:14px calc(-1 * clamp(18px,2.6vw,32px)) calc(-1 * clamp(18px,2.6vw,32px));padding:12px clamp(18px,2.6vw,32px) clamp(18px,2.6vw,32px);position:sticky;bottom:0;background:var(--paper);border-radius:0 0 22px 22px}
-.setup-actions .btn.big{min-height:62px;font-size:21px}
+.setup-actions{display:flex;flex-direction:column;gap:10px;align-items:stretch;margin:14px calc(-1 * clamp(18px,2.6vw,32px)) calc(-1 * clamp(18px,2.6vw,32px));padding:12px clamp(18px,2.6vw,32px) clamp(18px,2.6vw,32px);position:sticky;bottom:0;background:var(--paper);border-radius:0 0 22px 22px}
+.setup-actions .btn.big{min-height:62px;font-size:21px;width:100%;max-width:560px}
 
 /* postcard on the start screen */
 .postcard{align-self:center;display:grid;place-items:center;padding:20px 0}
@@ -229,7 +229,7 @@ legend .muted{font-weight:700;margin-left:6px}
 .dialog-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:18px;flex-wrap:wrap}
 .dialog.end{width:min(100%,560px)}
 .tag.cap{background:#fdecd6;color:#8a4a00}
-.players{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.players{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-block:3px;margin-block:-3px}
 .players.many .pn{max-width:6.5em}
 .players.many .pl{gap:6px;padding-right:10px}
 .final{list-style:none;margin:0;padding:0;display:grid;gap:6px}
@@ -248,16 +248,6 @@ legend .muted{font-weight:700;margin-left:6px}
   .postcard{display:none}
   .tray{flex-wrap:wrap}
   .q{max-width:none;flex:1 1 100%;border-right:0;padding-right:0}
-}
-@media (max-width:600px){
-  .brand{font-size:22px}
-  .goal{order:3;flex-basis:100%;text-align:left;white-space:normal}
-  .langs{order:1;margin-left:auto}
-  .top-actions{order:2;flex-basis:100%;justify-content:flex-end}
-  .round{display:none}
-  .modes{grid-template-columns:1fr}
-  .acts{width:100%;margin-left:0}
-  .acts .btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important}
@@ -368,7 +358,7 @@ legend .muted{font-weight:700;margin-left:6px}
 .btn.sm{min-height:44px;padding:0 14px;font-size:15px}
 .fine{font-size:14px;margin:10px 0 0}
 .turn.wait .tok{background:#e7eef8;font-size:22px}
-.toast{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;max-width:min(92vw,520px);background:var(--ink);color:#fff;font-weight:800;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.toast{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;pointer-events:none;width:max-content;max-width:min(92vw,520px);background:var(--ink);color:#fff;font-weight:800;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .toast[hidden]{display:none}
 .region-seg{flex-wrap:wrap;max-width:100%}
 .region-seg button{font-size:17px;padding:0 14px}
@@ -404,7 +394,7 @@ legend .muted{font-weight:700;margin-left:6px}
 
 /* Mehr erfahren */
 .q.revealed{cursor:pointer;padding:0 22px 0 0}
-.q.revealed .qn.ln{font-size:clamp(20px,2.2vw,27px)}
+.q.revealed .qn.ln,.q.revealed .qn.xn{font-size:clamp(20px,2.2vw,27px)}
 .qlearn{align-self:flex-start;margin-top:4px;padding:3px 10px;border-radius:999px;background:#e6f0fb;color:var(--navy2);font:800 13px/1.3 var(--text);border:0;white-space:nowrap}
 .q.rq .qlearn{cursor:pointer}
 .dialog.learn{width:min(100%,640px);padding:0;overflow:auto}
@@ -419,3 +409,202 @@ legend .muted{font-weight:700;margin-left:6px}
 .ltx:empty{display:none}
 a.btn{display:inline-flex;align-items:center;text-decoration:none}
 a.btn[hidden]{display:none}
+/* Lange Dialoge öffnen oben; die Knöpfe bleiben unten sichtbar */
+#learn .dialog-actions,#rules .dialog-actions{position:sticky;bottom:0;background:var(--paper);padding:10px 0;margin-bottom:-10px}
+#rules .dialog{padding-bottom:0}
+#rules .dialog-actions{margin:0 0 0 -14px;padding:10px 0 clamp(18px,3vw,32px) 14px}
+
+/* ---------- Handy ----------
+   Ab 4 Zoll (320 x 568). Hochkant: Karte oben, Leiste unten. Quer: Karte links, Leiste rechts.
+   Regeln, Neues Spiel und Sprache liegen im Spiel im Menü. */
+.menu-b,.gr{display:none}
+.dialog.menu{display:grid;gap:10px}
+.dialog.menu h2{margin-bottom:4px}
+.menu-l{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:800}
+.menu .lang{width:54px;height:44px;border-color:var(--line);background:#fff;opacity:1}
+.menu .lang[aria-pressed="true"]{border-color:var(--navy);background:#f4f8ff;box-shadow:inset 0 0 0 1px var(--navy)}
+.menu .lang::after{content:none}
+
+@media (max-width:600px),(max-height:520px){
+  .app{height:100dvh}
+  .top{padding:6px 12px;gap:8px;flex-wrap:nowrap;min-height:52px}
+  .brand{font-size:21px;gap:8px}
+  .brand svg{width:30px;height:30px}
+  .goal{min-width:0;font-size:14px;text-align:left}
+  .goal b{font-size:16px}
+  .langs{gap:2px;margin-left:auto}
+  .langs .lang{width:44px}
+  .in-game .brand span,.in-game .top .langs,.in-game .round,.in-game #btnRules,.in-game #btnNew{display:none}
+  .in-game .gr{display:inline;font-weight:800}
+  .in-game .top-actions{margin-left:0}
+  .menu-b{display:grid;place-items:center;width:44px;padding:0}
+  .room-b{padding:0 10px;font-size:14px;white-space:nowrap}
+
+  .game,.setup{margin:0 6px 6px;border-radius:18px}
+  .game{gap:6px;padding:6px}
+  .pl{gap:6px;padding:3px 9px 3px 3px;border-width:2px;flex:none}
+  .pl.cur{transform:none}
+  .pl .tok{width:28px;height:28px;font-size:14px}
+  .pn{font-size:15px;max-width:6.5em}
+  .ps{font-size:17px}
+  .meter,.players.many .meter{width:52px;height:4px}
+  .meter i,.meter.pts i{background-size:52px 100%}
+  .players{justify-content:safe center}
+  .players.many .pl{flex:none}
+
+  .map{border-radius:14px}
+  .zoom{left:8px;bottom:8px;gap:5px}
+  .zoom .btn{min-height:44px;min-width:44px;padding:0 8px;border-radius:12px}
+  .zoom .btn[data-z="all"]{font-size:14px}
+  .zoom:not(.zoomed) [data-z="all"],.zoom:not(.zoomed) [data-z="out"],.map:not(.can-tap) [data-z="in"],.map:not(.can-tap) [data-z="out"]{display:none}
+
+  .tray{padding:10px;gap:8px 10px;min-height:0;border-radius:16px;overflow-y:auto}
+  .q,button.q,.q.revealed{gap:10px;padding:0;border:0}
+  .qimg{width:58px;height:58px}
+  .qk{font-size:12px;letter-spacing:.02em}
+  .q.revealed .qk{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+  .qn{font-size:22px;gap:8px}
+  .qn.long{font-size:17px;line-height:1.15}
+  .q.revealed .qn.ln{font-size:19px}
+  .q.revealed .qn.xn{font-size:16px}
+  .qp{font-size:14px}
+  .turn{gap:8px;flex:1 1 0}
+  .turn .tok{width:36px;height:36px;font-size:17px}
+  .turn .tok .ic.robot{width:20px;height:20px}
+  .who-t{font-size:18px;overflow:hidden;text-overflow:ellipsis}
+  .hint{font-size:13px;line-height:1.2}
+  .timer{width:100%;height:20px;margin:2px 0}
+  .timer b{font-size:14px;padding:0 8px;white-space:nowrap}
+  .acts{gap:4px}
+  .acts .left{font-size:12px}
+  .acts .left:empty{display:none}
+  .acts .btn,.acts .btn.big{min-height:50px;padding:0 16px;font-size:17px}
+  #btnGuess{min-width:0}
+  .res{grid-template-columns:minmax(0,1fr);gap:4px;flex:1 1 100%}
+  .rc{flex-wrap:nowrap;gap:7px;padding:3px 9px 3px 4px}
+  .rc .rn{min-width:2em}
+  .rkm,.rc .gain,.rc .tag{flex:none}
+  .rc .tok{width:26px;height:26px}
+  .place{font-size:15px;flex:none}
+  .rkm{font-size:16px}
+  .rv-b{min-height:48px}
+  .q.rq{flex:1 1 100%;max-width:none}
+  .q.rq .qn{font-size:19px}
+  .rounds{flex:1 1 100%}
+  .q.rq .qlearn{padding:9px 14px}
+  /* „Nächste Runde“ bleibt sichtbar, auch wenn die Leiste scrollt */
+  .res~.acts,.rounds~.acts{flex:1 1 100%;flex-direction:row;justify-content:flex-end;position:sticky;bottom:-10px;margin:0 0 -10px;padding:4px 0 10px;background:var(--paper)}
+
+  /* Bildkarte und „Los!“ über den ganzen Bildschirm */
+  .intro,.handover{position:fixed;z-index:20;padding:max(10px,env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px))}
+  .intro{background:rgba(15,44,99,.6)}
+  .ic-card{width:min(94cqw,440px);padding:10px 10px 14px;overflow:auto}
+  .ic-photo{flex:none}
+  .ic-t b{font-size:27px}
+  .ic-t b.long{font-size:22px;line-height:1.15}
+  .ic-card.no-photo .ic-t b,.ic-card.no-photo .ic-t b.long{font-size:30px}
+  .ho-card{padding:20px 28px;gap:8px;max-width:100%}
+  .ho-card b{font-size:28px;text-align:center}
+
+  /* Einrichten */
+  .setup{padding:8px 8px 0}
+  .box-text{padding:14px;border-radius:18px;margin-bottom:8px}
+  h1{font-size:34px}
+  .lead{font-size:15px;line-height:1.35;margin-bottom:14px}
+  .name select,.name input{font-size:16px}
+  .name .who{display:none}
+  .seg{flex-wrap:wrap;max-width:100%}
+  .seg.wide{display:flex;width:100%}
+  .seg.wide button{flex:1 1 auto}
+  .add-row{flex-wrap:nowrap}
+  .btn.add{flex:1 1 auto;padding:0 8px;white-space:nowrap}
+  .btn.add span{font-size:17px}
+  .seg button,.mode .seg button,.seg.wide button,.mode-seg button,.goal-seg button,.region-seg button{height:44px;min-width:44px;padding:0 8px;font-size:16px}
+  .catgrid{grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:6px}
+  .catchip{gap:8px;min-height:50px;padding:5px 8px 5px 5px;font-size:14px}
+  .catchip .cicon{width:32px;height:32px;font-size:18px}
+  .online-row>.btn,.join-row .btn{padding:0 18px}
+  .setup-actions{margin:14px -14px -14px;padding:10px 14px 14px;border-radius:0 0 18px 18px}
+  .setup-actions .btn.big{min-height:54px;max-width:none}
+
+  /* Dialoge */
+  .overlay{padding:max(10px,env(safe-area-inset-top,0px)) max(10px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px))}
+  .dialog{padding:18px 16px;max-height:100%;border-radius:18px}
+  .dialog h2{font-size:25px;margin-bottom:10px}
+  .dialog-actions .btn{flex:1 1 auto;justify-content:center}
+  .dialog.end .dialog-actions{flex-wrap:wrap}
+  .final li{gap:8px;padding:5px 10px 5px 5px}
+  .final .rkm{white-space:normal;text-align:right}
+  .final .rn{min-width:3em}
+  #learn .btn{padding:0 12px;font-size:16px;min-height:48px}
+  .credits ul{columns:1}
+  .dialog.learn{padding:0}
+  .learn .lb{padding:14px 16px 16px}
+  .seat{flex-wrap:wrap}
+  .roomcode b{font-size:38px}
+}
+
+@media (max-width:400px){.turn:not(.wait) .hint{display:none}}
+@media (max-width:359px){#btnGuess,.res~.acts .btn{padding:0 8px;font-size:15px}.res~.acts .btn{padding:0 14px}}
+/* hochkant auf kleinen Handys: Ergebnisliste scrollt, damit die Karte sichtbar bleibt */
+@media (max-width:600px) and (max-height:740px) and (orientation:portrait){
+  .res{max-height:112px;overflow-y:auto}
+  .tray{max-height:54dvh}
+}
+
+/* Handy quer: Karte links, alles andere rechts daneben */
+@media (max-height:520px) and (orientation:landscape){
+  .top{min-height:44px;padding:0 12px}
+  .in-game .menu-b,.in-game .room-b{min-height:40px}
+  .game{grid-template-columns:minmax(0,1fr) clamp(214px,34vw,310px);grid-template-rows:auto minmax(0,1fr)}
+  .map{grid-area:1/1/3/2}
+  .players{grid-area:1/2;justify-content:safe center}
+  .q.revealed .qn.ln{font-size:17px}
+  .q.revealed .qn.xn{font-size:16px}
+  .ps small,.meter,.players.many .meter{display:none}
+  .tray{grid-area:2/2;flex-flow:column;align-items:stretch;gap:8px}
+  .q,.q.rq{flex:none;max-width:none;width:100%}
+  .turn{flex:none}
+  .qimg,.q.revealed .qk{display:none}
+  /* Wer dran ist, steht schon in der Spielerleiste; hier nur die Uhr und Hinweise */
+  .turn:not(.wait):not(:has(.timer)):not(:has(.for)){display:none}
+  .turn:not(.wait){order:-1}
+  .turn:has(.timer):not(:has(.for)){position:absolute;left:14px;top:14px;width:170px;z-index:3;pointer-events:none}
+  .turn:not(.wait) .tok,.turn:not(.wait) .hint,.turn:not(:has(.for)):not(.wait) .who-t{display:none}
+  .turn>div{width:100%}
+  .setup-actions{padding:6px 14px 8px}
+  .setup-actions .btn.big{min-height:46px;font-size:18px}
+  .res,.rounds{flex:none}
+  .res{max-height:none}
+  .acts,.acts:has(#btnRvDone){margin:auto 0 0;position:sticky;bottom:-10px;padding:6px 0 10px;margin-bottom:-10px;background:var(--paper);flex-flow:column;align-items:stretch;text-align:center}
+  .acts .left{display:none}
+  .res~.acts,.rounds~.acts{flex:none;flex-direction:column;margin-top:auto}
+  .ic-card{flex-direction:row;align-items:center;gap:14px;width:min(94cqw,720px);padding:10px}
+  .ic-photo{flex:0 0 46%;max-height:calc(100cqh - 24px)}
+  .ic-t{padding:0 0 20px;flex:1 1 0}
+  .ic-t b{font-size:26px}
+  .ic-t b.long{font-size:20px}
+  .ic-go{position:absolute;right:14px;bottom:8px;margin:0}
+  .learn .lp .ic-photo{max-height:44vh}
+}
+/* 4 Zoll quer: Knöpfe nebeneinander und flacher, Land und „Mehr erfahren“ in einer Zeile */
+@media (max-height:400px) and (orientation:landscape){
+  .turn:has(.for){position:absolute;left:14px;top:14px;width:auto;max-width:230px;z-index:3;pointer-events:none;background:var(--paper);border-radius:12px;padding:4px 8px}
+  .turn:has(.for) .who-t{font-size:14px}
+  /* Platzziffer entfällt (die Reihenfolge zeigt den Platz), damit Name, km und Punkte in die Zeile passen */
+  .rc{gap:5px;padding-right:7px}
+  .rc .place{display:none}
+  .rc .tag.cap:has(+.tag.out){display:none}
+  .rc .rn{min-width:0}
+  .rkm{font-size:15px}
+  .acts,.acts:has(#btnRvDone),.res~.acts,.rounds~.acts{flex-flow:row;gap:6px}
+  .acts .btn,.acts .btn.big{flex:1 1 0;min-width:0;min-height:44px;padding:0 8px;font-size:15px;line-height:1.1;white-space:normal}
+  .q.revealed .qtx{flex-flow:row wrap;align-items:center;gap:2px 8px}
+  .q.revealed .qn{flex:1 1 100%;font-size:19px}
+  .q.revealed .qlearn{margin:0;align-self:center}
+}
+@media (max-height:300px) and (orientation:landscape){
+  .game:has(.res) .players,.q:not(.revealed):not(.rq) .qk{display:none}
+  .qn.long{font-size:15px}
+  .tray{gap:4px}
+}

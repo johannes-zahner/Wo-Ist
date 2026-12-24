@@ -28,6 +28,7 @@
       <button type="button" class="ghost room-b" id="btnRoom" hidden></button>
       <button type="button" class="ghost" id="btnRules" data-i18n="top.rules">Regeln</button>
       <button type="button" class="ghost" id="btnNew" data-i18n="top.new">Neues Spiel</button>
+      <button type="button" class="ghost menu-b" id="btnMenu" aria-label="Menü" data-i18n-attr="aria-label:top.menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
     </div>
     <nav class="langs" id="langs" aria-label="Sprache" data-i18n-attr="aria-label:aria.lang">
       <button type="button" class="lang" data-lang="de" lang="de" aria-label="Deutsch" title="Deutsch"><img src="flags/de.svg" alt="" draggable="false"></button>
@@ -40,7 +41,7 @@
     <div class="box">
       <div class="box-text">
         <h1 id="setupTitle" data-i18n="app.title">Wo ist …?</h1>
-        <p class="lead" data-i18n="setup.lead">Eine Sehenswürdigkeit wird gezogen, alle tippen auf der Weltkarte, wo sie liegt. Wer am nächsten dran ist, gewinnt die Runde.</p>
+        <p class="lead" data-i18n="setup.lead">Eine Sehenswürdigkeit wird gezogen, alle tippen auf der Weltkarte, wo sie liegt. Wer am nächsten dran ist, gewinnt die Runde. Geht auch allein.</p>
         <fieldset class="field">
           <legend><span data-i18n="setup.who">Wer spielt mit?</span> <span class="muted" id="countNote"></span></legend>
           <div class="names" id="names"></div>
@@ -76,6 +77,7 @@
               <button type="submit" class="btn big" data-i18n="online.join">Beitreten</button>
             </form>
           </div>
+          <p class="muted fine" id="onlineNote" data-i18n="online.two" hidden>Online geht es ab zwei Spielern.</p>
         </div>
         <div class="setup-actions">
           <button type="button" class="btn primary big" id="btnStart" data-i18n="setup.start">Spiel starten</button>
@@ -110,8 +112,9 @@
       <li data-i18n-html="rules.5"><b>Spielende:</b> Das Spiel endet, sobald das Ziel erreicht ist – oder wenn alle Sehenswürdigkeiten der gewählten Kategorien gespielt sind. Keine kommt zweimal dran. Dann gewinnt, wer vorne liegt.</li>
       <li data-i18n-html="rules.6"><b>Unbegrenzt:</b> Es gibt kein Ziel und kein Limit. Ihr spielt, so lange ihr wollt; mit <b>Spiel beenden</b> gewinnt, wer vorne liegt (meiste Punkte bzw. wenigste Kilometer).</li>
       <li data-i18n-html="rules.7"><b>Wertung Kilometer:</b> Die Kilometer daneben werden zusammengezählt, pro Runde höchstens 2000 km. Wer über dem Limit (2000, 5000 oder 15000 km) liegt, scheidet aus. Wer als Letzter übrig bleibt, gewinnt.</li>
+      <li data-i18n-html="rules.15"><b>Allein spielen:</b> Ein Spieler genügt. Bei Punkten zählt die Entfernung (bis 300 km: 3, bis 1000 km: 2, bis 2500 km: 1), bei Kilometern spielst du, bis das Limit überschritten ist. Mit Zeitlimit läuft die Uhr gleich nach der Bildkarte los.</li>
       <li data-i18n-html="rules.8"><b>Online:</b> Jeder tippt gleichzeitig auf seinem eigenen Gerät. Aufgedeckt wird, sobald alle getippt haben.</li>
-      <li data-i18n-html="rules.9"><b>Zeit pro Tipp</b> (10 oder 30 Sekunden): Vor jedem Zug gibt man das iPad weiter und drückt <b>Los!</b>. Ist die Zeit um, zählt die gesetzte Nadel. Wer keine gesetzt hat, wird Letzter der Runde (0 Punkte bzw. 2000 km).</li>
+      <li data-i18n-html="rules.9"><b>Zeit pro Tipp</b> (10 oder 30 Sekunden): Vor jedem Zug gibt man das Gerät weiter und drückt <b>Los!</b>. Ist die Zeit um, zählt die gesetzte Nadel. Wer keine gesetzt hat, wird Letzter der Runde (0 Punkte bzw. 2000 km).</li>
       <li data-i18n-html="rules.10"><b>Rätsel-Kategorien</b> (Extremorte, Schauplätze der Geschichte, Superlativ-Städte, Tiere und Pflanzen, Filmschauplätze, Erfindungen) werden als Frage gestellt, z. B. „Wo ist … der kälteste bewohnte Ort der Erde?“ oder „… der Fundort des ältesten Homo sapiens?“. Den Namen gibt es erst beim Auflösen.</li>
       <li data-i18n-html="rules.11"><b>Kontinente:</b> Wer nur einen oder einige Kontinente wählt, bekommt nur Sehenswürdigkeiten von dort; die Karte zeigt dann diesen Ausschnitt.</li>
       <li data-i18n-html="rules.12">Nach dem Auflösen gibt es unter <b>ⓘ Mehr erfahren</b> das Foto, Wissenswertes und bei Extremorten den Rekord.</li>
@@ -120,6 +123,16 @@
     </ol>
     <details class="credits"><summary data-i18n="rules.credits">Bildnachweise</summary><p class="muted" data-i18n="rules.creditsText">Fotos von Wikimedia Commons unter freien Lizenzen. Antippen öffnet die Bildseite mit allen Angaben.</p><ul id="credits"></ul></details>
     <div class="dialog-actions"><button type="button" class="btn primary" data-close data-i18n="rules.ok">Verstanden</button></div>
+  </div>
+</div>
+
+<div class="overlay" id="menu" hidden>
+  <div class="dialog small menu" role="dialog" aria-modal="true" aria-labelledby="menuTitle">
+    <h2 id="menuTitle" data-i18n="top.menu">Menü</h2>
+    <button type="button" class="btn" id="menuRules" data-i18n="top.rules">Regeln</button>
+    <button type="button" class="btn" id="menuNew">Neues Spiel</button>
+    <div class="menu-l"><span data-i18n="menu.lang">Sprache</span><nav class="langs" id="menuLangs" aria-label="Sprache" data-i18n-attr="aria-label:aria.lang"><button type="button" class="lang" data-lang="de" lang="de" aria-label="Deutsch"><img src="flags/de.svg" alt="" draggable="false"></button><button type="button" class="lang" data-lang="pt" lang="pt-BR" aria-label="Português (Brasil)"><img src="flags/br.svg" alt="" draggable="false"></button><button type="button" class="lang" data-lang="en" lang="en" aria-label="English"><img src="flags/eic.svg" alt="" draggable="false"></button></nav></div>
+    <button type="button" class="btn primary" data-close data-i18n="learn.close">Schließen</button>
   </div>
 </div>
 

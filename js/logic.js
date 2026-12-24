@@ -9,14 +9,18 @@
      (10, 30 oder 50 Punkte) erreicht, gewinnt.
    - km: Die Kilometer daneben werden addiert (höchstens 2000 km pro Runde). Wer über dem Limit
      (2000, 5000 oder 15000 km) liegt, scheidet aus. Der letzte Spieler im Spiel gewinnt.
-   Ziel bzw. Limit 0 = unbegrenzt: Man spielt, bis jemand „Spiel beenden“ drückt (finish). */
+   Ziel bzw. Limit 0 = unbegrenzt: Man spielt, bis jemand „Spiel beenden“ drückt (finish).
+
+   Allein (ein Spieler): Punkte gibt es nach Entfernung (SOLO_BANDS) statt nach Platz; bei Kilometern
+   spielt man, bis das Limit überschritten ist. Vorbei ist es in beiden Fällen mit winners = [0]. */
 (function (root) {
   'use strict';
 
   var VERSION = 1;
-  var MIN_PLAYERS = 2;
+  var MIN_PLAYERS = 1;
   var MAX_PLAYERS = 5;
   var POINTS = [3, 2, 1];
+  var SOLO_BANDS = [[300, 3], [1000, 2], [2500, 1]]; // allein: bis so viele km gibt es so viele Punkte
   var KM_CAP = 2000;
   var GOALS = { points: [10, 30, 50, 0], km: [2000, 5000, 15000, 0] }; // 0 = unbegrenzt
   var CPU_LEVELS = ['easy', 'medium', 'hard'];
@@ -148,7 +152,7 @@
     var mode = o.mode === 'km' ? 'km' : 'points';
     var goal = GOALS[mode].indexOf(o.goal) >= 0 ? o.goal : GOALS[mode][1];
     var n = setup.players ? setup.players.length : 0;
-    if (n < MIN_PLAYERS || n > MAX_PLAYERS) throw new Error('2 bis 5 Spieler');
+    if (n < MIN_PLAYERS || n > MAX_PLAYERS) throw new Error('1 bis 5 Spieler');
     var all = allCategories(landmarks);
     var cats = (o.categories || []).filter(function (c, i, a) { return all.indexOf(c) >= 0 && a.indexOf(c) === i; });
     var regs = REGIONS.filter(function (r) { return (o.regions || REGIONS).indexOf(r) >= 0; });
@@ -245,6 +249,12 @@
     return sorted;
   }
 
+  function soloPoints(km) {
+    for (var i = 0; i < SOLO_BANDS.length; i++) if (Math.round(km) <= SOLO_BANDS[i][0]) return SOLO_BANDS[i][1];
+    return 0;
+  }
+  var isSolo = function (state) { return state.players.length === 1; };
+
   function reveal(prev, landmarks) {
     if (!allGuessed(prev)) throw new Error('Noch nicht alle haben getippt');
     var state = clone(prev);
@@ -260,7 +270,7 @@
         p.km += r.counted;
         if (state.options.goal && p.km > state.options.goal) { p.out = true; r.out = true; }
       } else {
-        r.points = r.none ? 0 : POINTS[r.place - 1] || 0;
+        r.points = r.none ? 0 : isSolo(state) ? soloPoints(r.km) : POINTS[r.place - 1] || 0;
         p.score += r.points;
       }
     });
@@ -282,6 +292,7 @@
       var top = Math.max.apply(null, reached.map(function (p) { return p.score; }));
       return reached.filter(function (p) { return p.score === top; }).map(function (p) { return p.id; });
     }
+    if (isSolo(state)) return players[0].out ? [0] : null; // allein: weiter, bis das Limit überschritten ist
     var alive = players.filter(function (p) { return !p.out; });
     if (alive.length > 1) return null;
     if (alive.length === 1) return [alive[0].id];
@@ -367,7 +378,7 @@
   }
 
   root.WoIstLogic = {
-    VERSION: VERSION, MIN_PLAYERS: MIN_PLAYERS, MAX_PLAYERS: MAX_PLAYERS, POINTS: POINTS, KM_CAP: KM_CAP,
+    VERSION: VERSION, MIN_PLAYERS: MIN_PLAYERS, MAX_PLAYERS: MAX_PLAYERS, POINTS: POINTS, SOLO_BANDS: SOLO_BANDS, KM_CAP: KM_CAP, isSolo: isSolo,
     GOALS: GOALS, CPU_LEVELS: CPU_LEVELS, TIMES: TIMES, REGIONS: REGIONS, regionOf: regionOf,
     shuffle: shuffle, distanceKm: distanceKm, targetKm: targetKm, destination: destination, pool: pool, allCategories: allCategories,
     newGame: newGame, startRound: startRound, currentPlayerId: currentPlayerId, pending: pending, allGuessed: allGuessed,

@@ -519,7 +519,7 @@
    "country": "China (Xinjiang)",
    "lat": 46.2833,
    "lon": 86.6667,
-   "q": "der meerfernste Punkt an Land (Eurasien)",
+   "q": "der meerfernste Punkt an Land",
    "fame": 70
   },
   {
@@ -1023,7 +1023,7 @@
    "country": "Marshallinseln",
    "lat": 11.5833,
    "lon": 165.3833,
-   "q": "das Atoll im Pazifik, auf dem die USA nach dem Zweiten Weltkrieg Atombomben testeten",
+   "q": "das Atoll, auf dem die USA ab 1946 Atombomben testeten",
    "reg": "oz"
   },
   {
@@ -1048,7 +1048,7 @@
    "country": "Nordatlantik",
    "lat": 41.7325,
    "lon": -49.9469,
-   "q": "die Stelle im Nordatlantik, an der das Wrack der „Titanic“ liegt",
+   "q": "die Stelle, an der das Wrack der „Titanic“ liegt",
    "reg": "na"
   },
   {
@@ -1145,7 +1145,7 @@
    "country": "Vereinigtes Königreich",
    "lat": 50.9145,
    "lon": 0.4873,
-   "q": "der Ort, an dem 1066 Wilhelm der Eroberer die englische Krone gewann"
+   "q": "der Ort, an dem Wilhelm der Eroberer 1066 die entscheidende Schlacht gewann"
   },
   {
    "cats": [
@@ -1341,7 +1341,7 @@
    "country": "Ägypten",
    "lat": 29.8713,
    "lon": 31.2164,
-   "q": "die älteste Pyramide Ägyptens und das erste große Steinbauwerk des Landes (um 2650 v. Chr.)"
+   "q": "die Stufenpyramide, die Imhotep vor rund 4700 Jahren für König Djoser gebaut haben soll"
   },
   {
    "cats": [
@@ -1961,7 +1961,7 @@
    "lat": 46.2333,
    "lon": 6.055,
    "fame": 120,
-   "q": "die Forschungseinrichtung bei Genf, an der Tim Berners-Lee 1989 das World Wide Web erfand"
+   "q": "die Forschungseinrichtung, an der Tim Berners-Lee 1989 das World Wide Web erfand"
   },
   {
    "cats": [
@@ -1987,7 +1987,7 @@
    "lat": 51.6909,
    "lon": -2.4577,
    "fame": 40,
-   "q": "der Ort in England, an dem Edward Jenner 1796 die erste wissenschaftlich erprobte Impfung gegen die Pocken durchführte"
+   "q": "der Ort, an dem Edward Jenner 1796 die erste wissenschaftlich erprobte Impfung gegen die Pocken durchführte"
   },
   {
    "cats": [
@@ -2000,7 +2000,7 @@
    "lat": 51.5172,
    "lon": -0.1731,
    "fame": 60,
-   "q": "das Krankenhaus in London, in dem Alexander Fleming 1928 das Penicillin entdeckte"
+   "q": "das Krankenhaus, in dem Alexander Fleming 1928 das Penicillin entdeckte"
   },
   {
    "cats": [
@@ -2026,7 +2026,7 @@
    "lat": 47.6542,
    "lon": 9.4792,
    "fame": 100,
-   "q": "die Stadt am Bodensee, in der 1900 der erste Zeppelin aufstieg"
+   "q": "die Stadt, in der 1900 der erste Zeppelin aufstieg"
   },
   {
    "cats": [
@@ -2065,7 +2065,7 @@
    "lat": 45.7451,
    "lon": 4.8699,
    "fame": 60,
-   "q": "der Ort in Lyon, an dem die Brüder Lumière 1895 Filmkamera und Filmprojektor in einem Gerät entwickelten"
+   "q": "der Ort, an dem die Brüder Lumière 1895 Filmkamera und Filmprojektor in einem Gerät entwickelten"
   },
   {
    "cats": [
@@ -2117,7 +2117,7 @@
    "lat": 55.8656,
    "lon": -3.1983,
    "fame": 60,
-   "q": "das Forschungsinstitut bei Edinburgh, an dem 1996 das Klonschaf Dolly geboren wurde"
+   "q": "das Forschungsinstitut, an dem 1996 das Klonschaf Dolly geboren wurde"
   },
   {
    "cats": [
@@ -2130,7 +2130,7 @@
    "lat": 55.7306,
    "lon": 9.1161,
    "fame": 100,
-   "q": "die dänische Kleinstadt, in der 1958 der heutige LEGO-Stein entstand"
+   "q": "die Kleinstadt, in der 1958 der heutige LEGO-Stein entstand"
   },
   {
    "cats": [
@@ -2169,7 +2169,7 @@
    "lat": 45.24,
    "lon": 4.6708,
    "fame": 40,
-   "q": "die französische Kleinstadt, in der die Brüder Montgolfier 1783 ihren Heißluftballon vorführten"
+   "q": "die Kleinstadt, in der die Brüder Montgolfier 1783 ihren Heißluftballon erstmals öffentlich vorführten"
   },
   {
    "cats": [
@@ -2182,7 +2182,7 @@
    "lat": 44.4314,
    "lon": 11.2675,
    "fame": 40,
-   "q": "das Landhaus bei Bologna, in dem Guglielmo Marconi 1895 seine ersten erfolgreichen Funkversuche machte"
+   "q": "das Landhaus, in dem Guglielmo Marconi 1895 seine ersten erfolgreichen Funkversuche machte"
   },
   {
    "cats": [
@@ -2195,7 +2195,7 @@
    "lat": 46.7286,
    "lon": 4.8614,
    "fame": 40,
-   "q": "das Dorf in Burgund, in dem Nicéphore Niépce 1826 oder 1827 die älteste erhaltene Fotografie aufnahm"
+   "q": "das Dorf, in dem Nicéphore Niépce 1826 oder 1827 die älteste erhaltene Fotografie aufnahm"
   },
   {
    "cats": [
@@ -2208,7 +2208,7 @@
    "lat": -33.9411,
    "lon": 18.4619,
    "fame": 60,
-   "q": "das Krankenhaus in Kapstadt, in dem 1967 die erste Herztransplantation von Mensch zu Mensch gelang"
+   "q": "das Krankenhaus, in dem 1967 die erste Herztransplantation von Mensch zu Mensch gelang"
   },
   {
    "cats": [
@@ -2221,7 +2221,7 @@
    "lat": 52.6275,
    "lon": -2.4852,
    "fame": 60,
-   "q": "die Brücke über den Severn, die 1779 als erste große Brücke der Welt aus Gusseisen gebaut wurde"
+   "q": "die Brücke, die 1779 als erste große Brücke der Welt aus Gusseisen gebaut wurde"
   },
   {
    "cats": [
@@ -2234,7 +2234,7 @@
    "lat": 34.8167,
    "lon": 135.4333,
    "fame": 40,
-   "q": "die japanische Stadt bei Osaka, in der Momofuku Ando 1958 die Instant-Nudeln erfand"
+   "q": "die Stadt, in der Momofuku Ando 1958 die Instant-Nudeln erfand"
   },
   {
    "cats": [
@@ -2260,7 +2260,7 @@
    "lat": 40.6834,
    "lon": -74.4007,
    "fame": 60,
-   "q": "das Forschungslabor in New Jersey, in dem 1947 der Transistor erfunden wurde"
+   "q": "das Forschungslabor, in dem 1947 der Transistor erfunden wurde"
   },
   {
    "cats": [
@@ -2273,7 +2273,7 @@
    "lat": -45.009,
    "lon": 168.899,
    "fame": 60,
-   "q": "die Brücke in Neuseeland, an der 1988 die erste dauerhafte kommerzielle Bungee-Anlage der Welt eröffnete"
+   "q": "die Brücke, an der 1988 die erste dauerhafte kommerzielle Bungee-Anlage der Welt eröffnete"
   }
  ],
  "lines": {
@@ -2815,13 +2815,13 @@
   "Denali": "der höchste Berg Nordamerikas",
   "Elbrus": "der höchste Berg Europas (Grenze am Kaukasus-Hauptkamm)",
   "Carstensz-Pyramide": "der höchste Berg Ozeaniens",
-  "Mount Kosciuszko": "der höchste Berg des australischen Festlands",
+  "Mount Kosciuszko": "der höchste Berg auf dem Festland des kleinsten Kontinents",
   "Victoriasee": "der größte See Afrikas",
   "Chinesische Mauer": "das längste Bauwerk der Erde",
   "Angkor Wat": "das größte religiöse Bauwerk der Erde",
   "Verbotene Stadt": "der größte Palastkomplex der Welt",
   "Heilige Moschee": "die größte Moschee der Welt",
-  "Kontinentaler Pol der Unzugänglichkeit": "der meerfernste Punkt an Land (Eurasien)"
+  "Kontinentaler Pol der Unzugänglichkeit": "der meerfernste Punkt an Land"
  },
  "country_names": {
   "Vereinigte Staaten": "USA",
@@ -2865,7 +2865,7 @@
   "Tristan da Cunha": "Rund 220 Einwohner, kein Flughafen. Bis zum nächsten bewohnten Ort, St. Helena, sind es rund 2400 km.",
   "Bouvetinsel": "Unbewohnt und fast ganz von Eis bedeckt. Das nächste Land, die Antarktis, ist rund 1700 km entfernt.",
   "Point Nemo": "Rund 2700 km bis zur nächsten Küste. Oft sind die Astronauten der Raumstation ISS die nächsten Menschen – ausgediente Raumstationen werden hier versenkt.",
-  "Kontinentaler Pol der Unzugänglichkeit": "Im Nordwesten Chinas, rund 2650 km vom nächsten Meer entfernt.",
+  "Kontinentaler Pol der Unzugänglichkeit": "Im Nordwesten Chinas, je nach Berechnung rund 2500 bis 2650 km vom nächsten Meer entfernt.",
   "Grönland": "Rund 2,2 Millionen km² groß und zu etwa 80 % von Eis bedeckt; es leben dort nur rund 57.000 Menschen.",
   "La Paz": "Auf rund 3600 m Höhe. Hauptstadt laut Verfassung ist zwar Sucre, Regierung und Parlament sitzen aber in La Paz.",
   "Reykjavík": "Auf 64° Nord. Im Sommer wird es nachts kaum dunkel, im Winter ist es nur rund vier Stunden hell.",
@@ -3691,7 +3691,7 @@
   "Kawarau-Brücke": "Die Kawarau-Brücke ist eine alte Hängebrücke über den Kawarau-Fluss bei Queenstown auf der Südinsel Neuseelands. Sie wurde 1880 gebaut. Hier eröffnete 1988 die erste dauerhafte kommerzielle Bungee-Anlage der Welt."
  },
  "inventions": {
-  "Gyeongbokgung": "der Palast in Seoul, in dem im 15. Jahrhundert unter König Sejong die koreanische Schrift Hangul entwickelt wurde"
+  "Gyeongbokgung": "der Palast, in dem im 15. Jahrhundert unter König Sejong die Schrift Hangul entwickelt wurde"
  },
  "photo_pos": {
   "Annonay": "50% 5%",
@@ -3712,5 +3712,96 @@
    "en",
    "Kawarau Gorge Suspension Bridge"
   ]
+ },
+ "ask": {
+  "Leuchtturm von Alexandria": "der antike Leuchtturm auf der Insel Pharos",
+  "Chinesische Mauer": "Große Mauer",
+  "Moskauer Kreml": "Kreml",
+  "Notre-Dame de Paris": "Notre-Dame",
+  "Schiefer Turm von Pisa": "der schiefe Glockenturm, an dem Galilei Fallversuche gemacht haben soll",
+  "Kölner Dom": "die gotische Kathedrale mit dem Schrein der Heiligen Drei Könige",
+  "British Museum": "das Museum, in dem der Stein von Rosette ausgestellt ist",
+  "Schloss Versailles": "das Prunkschloss des „Sonnenkönigs“ mit dem berühmten Spiegelsaal",
+  "Heilige Moschee von Mekka": "die Moschee, in deren Innenhof die Kaaba steht",
+  "Malawisee": "Njassasee",
+  "Mount-Kenya-Massiv": "der zweithöchste Berg Afrikas",
+  "Sydney Opera House": "das Opernhaus mit den weißen Segeldächern",
+  "Israel-Museum": "das Museum mit dem weißen Kuppelbau „Schrein des Buches“",
+  "Buddha-Statuen von Bamiyan": "das Tal, in dem 2001 zwei riesige Buddha-Statuen gesprengt wurden",
+  "Taipei 101": "der erste Wolkenkratzer der Welt, der höher als 500 Meter war",
+  "Windsor Castle": "die größte bewohnte Burg der Welt",
+  "Kathedrale von Florenz": "Santa Maria del Fiore",
+  "Burg Himeji": "Burg des Weißen Reihers",
+  "Mailänder Dom": "der weiße Marmordom mit der goldenen Madonnina-Statue auf der Spitze",
+  "Groß-Simbabwe": "die Ruinenstadt mit der „Großen Einfriedung“, nach der ein Staat benannt ist",
+  "Guggenheim-Museum Bilbao": "das Guggenheim-Museum mit der geschwungenen Titanfassade von Frank Gehry",
+  "Kathedrale von Santiago de Compostela": "die Kathedrale am Ziel des Jakobswegs",
+  "Prager Burg": "die Burganlage, in deren Mitte der Veitsdom steht",
+  "Museu de Arte de São Paulo": "das Kunstmuseum, das an zwei riesigen roten Betonrahmen über einem Platz schwebt",
+  "Aachener Dom": "die Kathedrale mit dem Thron und dem Grab Karls des Großen",
+  "Nationalstadion Peking": "das Olympiastadion mit dem Spitznamen „Vogelnest“",
+  "Nordost-Grönland-Nationalpark": "der größte Nationalpark der Welt",
+  "Shanghai World Financial Center": "der 492 Meter hohe Wolkenkratzer mit dem Spitznamen „Flaschenöffner“",
+  "Mausoleum von Halikarnassos": "das antike Grabmal, nach dem alle Mausoleen benannt sind",
+  "Koloss von Rhodos": "das antike Weltwunder in Gestalt einer Riesenstatue des Sonnengottes Helios",
+  "Pyramiden von Gizeh": "das einzige noch erhaltene der sieben antiken Weltwunder",
+  "Mekka-Uhrturm": "Abraj Al Bait",
+  "Imam-Moschee (Isfahan)": "Imam-Moschee",
+  "Kamerunberg": "der aktive Vulkan, der zugleich der höchste Berg Westafrikas ist",
+  "Luxor-Tempel": "der Tempel, von dessen zwei Obelisken einer heute in Paris steht",
+  "Glacier-Nationalpark (USA)": "der Nationalpark mit der Panoramastraße „Going-to-the-Sun Road“",
+  "Edinburgh Castle": "die Burg auf dem Vulkanfelsen, vor der jeden Sommer das Military Tattoo stattfindet",
+  "Große Moschee von Djenné": "die Moschee, die als größtes Lehmgebäude der Welt gilt",
+  "Sonnentempel von Konark": "der Sonnentempel in Form eines riesigen Wagens mit 24 Steinrädern",
+  "Lusail-Stadion": "das Stadion, in dem Argentinien 2022 Fußball-Weltmeister wurde",
+  "Olympiastadion München": "das Stadion der Olympischen Spiele 1972 mit dem durchsichtigen Zeltdach",
+  "Rostow Arena": "das Stadion, in dem Belgien bei der Fußball-WM 2018 gegen Japan aus einem 0:2 noch ein 3:2 machte",
+  "Stufenpyramide von Sakkara": "Djoser-Pyramide",
+  "Hawaiʻi-Volcanoes-Nationalpark": "der Nationalpark mit den Vulkanen Kīlauea und Mauna Loa",
+  "Kathedrale von Burgos": "die gotische Kathedrale mit dem Grab des Ritters El Cid",
+  "Mutter Heimat (Wolgograd)": "die Kolossalstatue „Mutter Heimat ruft“",
+  "Schloss Caserta": "das Königsschloss, das in „Star Wars“ als Palast von Königin Amidala diente",
+  "Patriarchengräber (Hebron)": "Höhle der Patriarchen",
+  "Auditorio de Tenerife": "das Konzerthaus am Atlantik mit dem Dach wie eine brechende Welle",
+  "Nationalpark Unterirdischer Fluss bei Puerto-Princesa": "der Nationalpark mit dem schiffbaren unterirdischen Fluss, der direkt ins Meer mündet",
+  "Kulturpalast Warschau": "Palast der Kultur und Wissenschaft",
+  "Ulmer Münster": "die gotische Kirche, die bis 2025 den höchsten Kirchturm der Welt hatte",
+  "Dom von Helsinki": "der weiße klassizistische Dom mit den grünen Kuppeln am Senatsplatz",
+  "Qal'at al-Bahrain": "die Festung auf den Ruinen der Hauptstadt des alten Reiches Dilmun",
+  "Kathedrale von Tournai": "die Kathedrale, deren fünf Türme dicht gedrängt über dem Querschiff stehen",
+  "Frauenkirche Dresden": "die barocke Frauenkirche, die bis 2005 aus Trümmern wiederaufgebaut wurde",
+  "Budaer Burg": "der Burgpalast über der Donau, zu dem von der Kettenbrücke eine Standseilbahn fährt",
+  "Große Moschee von Aleppo": "die Große Moschee, deren Minarett von 1090 im Jahr 2013 im Krieg einstürzte",
+  "Bratislavaer Burg": "die weiße Burg über der Donau, die wie ein umgedrehter Tisch aussieht",
+  "Tempel von Edfu": "Horus-Tempel",
+  "Belize Barrier Reef": "das Barriereriff mit dem kreisrunden „Great Blue Hole“",
+  "Würzburger Residenz": "die Barockresidenz mit Tiepolos riesigem Deckenfresko über dem Treppenhaus",
+  "Durham Castle": "die heute als Studentenwohnheim genutzte normannische Burg neben einer Kathedrale",
+  "Bank of China Tower": "das Hochhaus von I. M. Pei mit dem Dreiecksmuster auf der Glasfassade",
+  "Königspalast Madrid": "der Königspalast mit 3418 Räumen, in dem die Königsfamilie heute nicht wohnt",
+  "Große Moschee von Kairouan": "Uqba-ibn-Nafi-Moschee",
+  "Tatra-Nationalpark": "der Nationalpark mit der Gerlsdorfer Spitze, dem höchsten Gipfel der Karpaten",
+  "Ali-Mausoleum": "das blau gekachelte Ali-Heiligtum mit den vielen weißen Tauben",
+  "Blaue Moschee": "die Blaue Moschee, die heute die einzige aktive Moschee ihres Landes ist",
+  "Opernhaus Oslo": "das Opernhaus, auf dessen schräges weißes Dach man hinaufspazieren kann",
+  "Arena von Verona": "das römische Amphitheater, in dem seit 1913 im Sommer Opernfestspiele stattfinden",
+  "Nairobi-Nationalpark": "der Nationalpark, in dem Löwen und Nashörner vor der Skyline einer Hauptstadt leben",
+  "Malawisee-Nationalpark": "der Nationalpark am drittgrößten See Afrikas, berühmt für seine Buntbarsche",
+  "Schweizerischer Nationalpark": "der älteste Nationalpark der Alpen, gegründet 1914",
+  "Tadschikischer Nationalpark": "der Nationalpark mit dem See hinter dem höchsten natürlichen Staudamm der Erde",
+  "Nationalpark von Amerikanisch-Samoa": "der einzige US-Nationalpark südlich des Äquators",
+  "Nationalpark Slowakisches Paradies": "der Nationalpark mit der Schlucht Suchá Belá und ihren Leitern an Wasserfällen",
+  "Nationalpark Réunion": "der Nationalpark mit dem aktiven Vulkan Piton de la Fournaise",
+  "Glacier-Nationalpark (Kanada)": "der Nationalpark mit dem Rogers Pass und dem Illecillewaet-Gletscher",
+  "Virgin-Islands-Nationalpark": "der Nationalpark mit dem Unterwasser-Lehrpfad für Schnorchler in der Trunk Bay",
+  "Kristallhöhle von Naica": "Höhle der Kristalle",
+  "Imam-Ali-Moschee": "die Moschee mit der goldenen Kuppel, in der nach schiitischem Glauben Imam Ali begraben liegt",
+  "Alexander-Newski-Kathedrale": "die 1912 fertiggestellte Alexander-Newski-Kathedrale mit der vergoldeten Kuppel",
+  "Sophienkathedrale": "die Sophienkathedrale mit dem Sarkophag Jaroslaws des Weisen",
+  "Schloss Belvedere": "das Barockschloss des Prinzen Eugen, in dem Klimts „Der Kuss“ hängt",
+  "Kathedrale von Etschmiadsin": "die Kathedrale, die oft als älteste der Welt gilt",
+  "Abtei Cluny": "die Abtei, deren Kirche bis zum Bau des Petersdoms die größte der Christenheit war",
+  "Jama Masjid": "die Jama Masjid, die Großmogul Shah Jahan bis 1656 bauen ließ",
+  "Pella": "die Geburtsstadt Alexanders des Großen"
  }
 }

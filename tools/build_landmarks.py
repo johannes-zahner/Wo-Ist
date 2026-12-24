@@ -331,6 +331,8 @@ def main():
             item['kind'] = e['kind']
         if e.get('q'):
             item['q'] = e['q']
+        if e['name'] in man.get('ask', {}):  # Name verrät Stadt oder Land: so wird vor der Auflösung gefragt
+            item['ask'] = man['ask'][e['name']]
         item['cats'] = list(dict.fromkeys(item['cats']))
         if e.get('reg'):
             item['reg'] = e['reg']

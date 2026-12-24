@@ -1,4 +1,4 @@
-/* Wo ist …? – Oberfläche: Pass-and-Play auf einem iPad (Querformat), mit Computer-Gegnern. */
+/* Wo ist …? – Oberfläche: allein oder Pass-and-Play auf iPad und Handy, mit Computer-Gegnern. */
 {
   'use strict';
   const L = window.WoIstLogic;
@@ -26,7 +26,7 @@
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const motion = () => !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const num = I.num;
-  const kmText = (km) => (km === 0 ? t('km.in') : km < 1 ? t('km.lt1') : `${num(km)} km`);
+  const kmText = (km) => (km === 0 ? t('km.in') : km < 1 ? t('km.lt1') : `${num(km)}\u00a0km`);
   const pal = (i) => COLORS[i] || COLORS[0];
   const pvars = (i) => `--pc:${pal(i).hex};--pt:${pal(i).text}`;
   const defaultName = (i) => colorName(i); // Computer erkennt man am Roboter
@@ -385,6 +385,7 @@
     $('setup').hidden = inGame;
     $('game').hidden = !inGame;
     $('topActions').hidden = !inGame;
+    $('app').classList.toggle('in-game', inGame);
     if (inGame) renderGame(); else { $('goalLabel').innerHTML = ''; renderSetup(); }
   }
 
@@ -407,9 +408,10 @@
     $('addCpu').disabled = full;
     const nCpu = d.cpu.slice(0, d.count).filter(Boolean).length;
     $('countNote').textContent = t('setup.count', { n: d.count, c: nCpu, full });
+    const solo = d.count === 1;
     const MODES = [
-      { id: 'points', title: t('mode.points'), icon: '🏆', text: t('mode.points.text') },
-      { id: 'km', title: t('mode.km'), icon: '📏', text: t('mode.km.text') }
+      { id: 'points', title: t('mode.points'), icon: '🏆', text: t(solo ? 'mode.points.solo' : 'mode.points.text') },
+      { id: 'km', title: t('mode.km'), icon: '📏', text: t(solo ? 'mode.km.solo' : 'mode.km.text') }
     ];
     // Umschalter Punkte | Kilometer; darunter nur die Ziele der gewählten Wertung
     const m = MODES.find((x) => x.id === d.mode);
@@ -419,7 +421,7 @@
         const sel = d.goal[m.id] === v;
         return `<button type="button" role="radio" class="${sel ? 'on' : ''}" aria-checked="${sel}" data-mode="${m.id}" data-goal="${v}">${v ? num(v) + (m.id === 'km' ? '<small> km</small>' : '') : t('unlimited')}</button>`;
       }).join('')}</div>
-      <p class="muted mode-t">${m.text}</p>`;
+      <p class="muted mode-t">${solo && !d.goal[m.id] ? m.text.replace(/\s[^.]*\?$/, '') : m.text}</p>`;
     // Kategorie-Kacheln zum An- und Abwählen (mindestens eine bleibt an)
     $('catPick').innerHTML = CATS.map((c) => {
       const on = d.categories.includes(c.id);
@@ -429,7 +431,8 @@
     const short = d.mode === 'points' && d.goal.points && nPool * 3 < d.goal.points;
     $('catCount').textContent = !nPool ? t('cats.none') : short ? t('cats.short', { n: nPool, max: nPool * 3, goal: d.goal.points }) : nPool < 20 ? t('cats.few', { n: nPool }) : t('cats.n', { n: nPool });
     $('btnStart').disabled = !nPool;
-    $('btnOnline').disabled = !nPool;
+    $('btnOnline').disabled = !nPool || solo;
+    $('onlineNote').hidden = !solo;
     schedulePhotos();
     const allR = d.regions.length === L.REGIONS.length;
     $('regionSeg').innerHTML = `<button type="button" class="${allR ? 'on' : ''}" aria-pressed="${allR}" data-reg="all">${t('reg.all')}</button>` +
@@ -437,7 +440,7 @@
     $('catAll').textContent = t(d.categories.length === ALL_CATS.length ? 'cats.one' : 'cats.all');
     $('timeSeg').innerHTML = L.TIMES.map((v) =>
       `<button type="button" role="radio" aria-checked="${v === d.time}" class="${v === d.time ? 'on' : ''}" data-time="${v}">${v ? t('secs', { n: v }) : t('unlimited')}</button>`).join('');
-    $('timeNote').textContent = t(d.time ? 'time.note.on' : 'time.note.off');
+    $('timeNote').textContent = t(d.time ? (solo ? 'time.note.solo' : 'time.note.on') : solo ? 'time.note.offSolo' : 'time.note.off');
     if (!$('postcard').childElementCount) renderPostcard();
   }
 
@@ -460,7 +463,7 @@
 
   function renderGame() {
     const g = S.game;
-    $('goalLabel').innerHTML = goalText(g.options) + (g.options.time ? t('goal.time', { n: g.options.time }) : '');
+    $('goalLabel').innerHTML = `<span class="gr">${t('top.round', { n: g.round.number })} · </span>` + goalText(g.options) + (g.options.time ? t('goal.time', { n: g.options.time }) : '');
     $('roundLabel').textContent = t('top.round', { n: g.round.number });
     const regs = g.options.regions || L.REGIONS;
     $('zoom').querySelector('[data-z="all"]').textContent = regs.length === L.REGIONS.length ? t('zoom.world') : regs.length === 1 ? regName(regs[0]) : t('zoom.overview');
@@ -480,7 +483,7 @@
     $('players').innerHTML = g.players.map((p) => {
       const done = r.phase === 'guessing' && r.guesses.some((x) => x.player === p.id);
       const res = r.phase === 'revealed' && !S.review ? r.results.find((x) => x.player === p.id) : null;
-      const win = g.winners && g.winners.includes(p.id);
+      const win = g.winners && g.winners.includes(p.id) && !soloLost(g);
       let tag = '';
       if (p.out && !(res && res.out)) tag = `<span class="tag out">${t('tag.out')}</span>`;
       else if (res && res.out) tag = `<span class="tag out">${t('tag.dropsOut')}</span>`;
@@ -495,6 +498,9 @@
       const over = km && g.options.goal && p.km > g.options.goal;
       return `<li class="pl${p.id === cur ? ' cur' : ''}${p.out ? ' is-out' : ''}${win ? ' win' : ''}${over ? ' over' : ''}" style="${pvars(p.color)}"><span class="tok" aria-hidden="true">${p.cpu ? ROBOT : pal(p.color).sym}</span><span class="pnt"><span class="pn">${esc(pn(p))}</span>${tag}</span><span class="pscore">${score}</span></li>`;
     }).join('');
+    // passt die Leiste nicht auf den Bildschirm (Handy): den Spieler am Zug ins Bild rücken
+    const box = $('players'), now = box.querySelector('.pl.cur');
+    if (now && box.scrollWidth > box.clientWidth) box.scrollLeft = now.offsetLeft - box.offsetLeft - (box.clientWidth - now.offsetWidth) / 2;
   }
 
   /* Extremorte werden als Rätsel gefragt („Wo ist … der höchste Berg der Erde?“), der Name kommt erst beim Auflösen.
@@ -502,12 +508,16 @@
      sonst heißt Mount Everest einfach Mount Everest. */
   const RIDDLE = new Set(CATS.filter((c) => c.riddle).map((c) => c.id));
   const qOf = (l) => (l.q && S.game && l.cats.some((c) => RIDDLE.has(c) && S.game.options.categories.includes(c)) ? l.q : null);
+  /* „ask“: So wird nach dem Ort gefragt, wenn sein Name Stadt oder Land verraten würde (voller Name erst beim Auflösen).
+     Beschreibungen („das Opernhaus mit …“) beginnen klein, Namen („Imam-Moschee“) groß. */
+  const descOf = (l) => qOf(l) || (l.ask && /^\p{Ll}/u.test(l.ask) ? l.ask : null);
+  const askOf = (l) => qOf(l) || l.ask || l.name;
   const cap1 = (t) => t.charAt(0).toUpperCase() + t.slice(1);
   function questionHtml(revealed) {
-    const l = lm(), q = qOf(l);
+    const l = lm(), q = descOf(l), ask = askOf(l);
     return revealed
-      ? `<button type="button" class="q revealed" data-learn="${l.id}" aria-label="${esc(t('q.learnAria', { name: l.name }))}">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">${q ? esc(cap1(q)) : t('q.solved', { n: S.game.round.number })}</span><span class="qn${l.name.split(/[\s-]+/).some((w) => w.length > 14) ? ' ln' : ''}">${flagHtml(l.iso, 'qf')}<span>${esc(l.name)}</span></span><span class="qp">${esc(where(l))}</span><span class="qlearn">${t('q.learn')}</span></span></button>`
-      : `<button type="button" class="q" id="btnIntro" aria-label="${esc(t('q.showAria', { name: q || l.name }))}">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">${t('q.where')}</span><span class="qn${q ? ' long' : ''}">${q ? `<span>${esc(q)}<span class="qm">?</span></span>` : `<span>${esc(l.name)}<span class="qm">?</span></span>`}</span></span></button>`;
+      ? `<button type="button" class="q revealed" data-learn="${l.id}" aria-label="${esc(t('q.learnAria', { name: l.name }))}">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">${q ? esc(cap1(q)) : t('q.solved', { n: S.game.round.number })}</span><span class="qn${l.name.split(/[\s-]+/).some((w) => w.length > 13) ? ' ln' : ''}${l.name.length > 32 ? ' xn' : ''}">${flagHtml(l.iso, 'qf')}<span>${esc(l.name)}</span></span><span class="qp">${esc(where(l))}</span><span class="qlearn">${t('q.learn')}</span></span></button>`
+      : `<button type="button" class="q" id="btnIntro" aria-label="${esc(t('q.showAria', { name: ask }))}">${photoHtml(l, 'qimg')}<span class="qtx"><span class="qk">${t('q.where')}</span><span class="qn${q ? ' long' : ''}"><span>${esc(ask)}<span class="qm">?</span></span></span></span></button>`;
   }
 
   function renderTray() {
@@ -518,7 +528,7 @@
       html = `<div class="q rq"><span class="qtx"><span class="qk">${t('rv.title', { n: g.history.length })}</span><span class="qn">${sel == null ? t('rv.all') : esc(LM[g.history[sel].landmark].name)}</span>${sel == null ? `<span class="qp">${t('rv.hint')}</span>` : `<span class="qp">${esc(where(LM[g.history[sel].landmark]))}</span><button type="button" class="qlearn" data-learn="${g.history[sel].landmark}">${t('q.learn')}</button>`}</span></div>
         <ol class="rounds">${g.history.map((h, i) => {
           const best = h.results.filter((x) => x.place === 1 && !x.none);
-          const who = best.length ? `${best.map((x) => esc(pn(player(x.player)))).join(', ')} · ${kmText(best[0].km)}` : t('noguess');
+          const who = best.length ? (L.isSolo(g) ? '' : `${best.map((x) => esc(pn(player(x.player)))).join(', ')} · `) + kmText(best[0].km) : t('noguess');
           return `<li><button type="button" class="rv-b${sel === i ? ' on' : ''}" data-rv="${i}"><span class="rv-n">${h.number}</span><span class="rv-t"><b>${esc(LM[h.landmark].name)}</b><small>${who}</small></span></button></li>`;
         }).join('')}</ol>
         <div class="acts">${sel == null ? '' : `<button type="button" class="btn" id="btnRvAll">${t('rv.allRounds')}</button>`}<button type="button" class="btn primary big" id="btnRvDone">${t('rv.done')}</button></div>`;
@@ -546,7 +556,7 @@
       const left = L.pending(g).length;
       html = `${questionHtml(false)}
         <div class="turn" style="${pvars(p.color)}" id="turn"><span class="tok" aria-hidden="true">${cpu ? ROBOT : pal(p.color).sym}</span><div><div class="who-t">${esc(pn(p))}${S.online && seatOf(id) !== S.online.me ? `<small class="for"> – ${t(seatGone(id) ? 'turn.away' : 'turn.noSeat')}</small>` : ''}</div>${!cpu && g.options.time ? '<div class="timer" id="timer"><i></i><b></b></div>' : ''}<div class="hint">${t(cpu ? 'turn.cpu' : S.pin ? 'turn.move' : 'turn.tap')}</div></div></div>
-        <div class="acts">${cpu ? '' : `<button type="button" class="btn primary big${S.pin ? ' ready' : ''}" id="btnGuess" style="${pvars(p.color)}" ${S.pin ? '' : 'disabled'}>${t('turn.submit')}</button>`}<span class="muted left">${left > 1 ? t('wait.left', { n: left }) : t('turn.last')}</span></div>`;
+        <div class="acts">${cpu ? '' : `<button type="button" class="btn primary big${S.pin ? ' ready' : ''}" id="btnGuess" style="${pvars(p.color)}" ${S.pin ? '' : 'disabled'}>${t('turn.submit')}</button>`}<span class="muted left">${left > 1 ? t('wait.left', { n: left }) : L.isSolo(g) ? '' : t('turn.last')}</span></div>`;
     } else {
       const km = g.options.mode === 'km';
       const rows = r.results.map((x) => {
@@ -554,7 +564,7 @@
         const gain = km
           ? `${Math.round(x.km) > L.KM_CAP ? `<span class="tag cap" title="${esc(t('maxTitle', { n: num(L.KM_CAP) }))}">${t('max')}</span>` : ''}${x.out ? `<span class="tag out">${t('tag.out')}</span>` : ''}`
           : `<span class="gain">${x.points ? '+' + x.points : '±0'}</span>`;
-        return `<li class="rc${x.place === 1 ? ' first' : ''}" style="${pvars(p.color)}"><span class="place">${x.place}.</span><span class="tok" aria-hidden="true">${p.cpu ? ROBOT : pal(p.color).sym}</span><span class="rn">${esc(pn(p))}</span><span class="rkm">${x.none ? t('noguess') : kmText(x.km)}</span>${gain}</li>`;
+        return `<li class="rc${x.place === 1 ? ' first' : ''}" style="${pvars(p.color)}">${L.isSolo(g) ? '' : `<span class="place">${x.place}.</span>`}<span class="tok" aria-hidden="true">${p.cpu ? ROBOT : pal(p.color).sym}</span><span class="rn">${esc(pn(p))}</span><span class="rkm">${x.none ? t('noguess') : kmText(x.km)}</span>${gain}</li>`;
       }).join('');
       html = `${questionHtml(true)}<ol class="res">${rows}</ol>
         <div class="acts">${g.winners ? `<button type="button" class="btn primary big" id="btnResult">${t('res.result')}</button>` : `<button type="button" class="btn primary big" id="btnNext">${t('res.next')}</button>${g.options.goal ? '' : `<button type="button" class="btn" id="btnFinish">${t('res.finish')}</button>`}`}</div>`;
@@ -687,6 +697,7 @@
     return [project(l.lat, l.lon)].concat(near.map((r) => project(r.lat, r.lon)));
   };
   function revealRound() {
+    if (S.intro) { S.intro = false; $('intro').hidden = true; } // Zeit abgelaufen, während die Bildkarte noch einmal offen war
     S.game = L.reveal(S.game, LM);
     save();
     showReveal();
@@ -696,7 +707,8 @@
     const l = lm();
     animateView(viewFor(revealPts()), 900);
     const best = S.game.round.results.filter((r) => r.place === 1).map((r) => r.player);
-    say(t('say.reveal', { place: l.name, where: where(l), names: names(best) }));
+    const solo = L.isSolo(S.game) && S.game.round.results[0];
+    say(solo ? t('say.revealSolo', { place: l.name, where: where(l), km: solo.none ? t('noguess') : kmText(solo.km) }).replace(/!\.$/, '!') : t('say.reveal', { place: l.name, where: where(l), names: names(best) }));
     if (S.game.winners) {
       const gen = S.gen;
       setTimeout(() => { if (gen === S.gen && S.game && S.game.winners) openEnd(); }, 2200);
@@ -720,7 +732,7 @@
   const photoHtml = (l, cls = '') => (l.photo ? `<img class="${cls}" src="${esc(l.photo.src)}"${l.photo.pos ? ` style="object-position:${esc(l.photo.pos)}"` : ''} alt="" draggable="false" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.ic-photo') ? this.closest('.ic-photo').remove() : this.remove()">` : '');
   function introHtml() {
     const l = lm();
-    return `<div class="ic-card${l.photo ? '' : ' no-photo'}">${l.photo ? `<div class="ic-photo">${photoHtml(l)}</div>` : ''}<div class="ic-t"><span>${t('intro.round', { n: S.game.round.number })}</span><b${qOf(l) ? ' class="long"' : ''}>${esc(qOf(l) || l.name)}?</b></div><span class="ic-go">${t('intro.go')}</span></div>`;
+    return `<div class="ic-card${l.photo ? '' : ' no-photo'}">${l.photo ? `<div class="ic-photo">${photoHtml(l)}</div>` : ''}<div class="ic-t"><span>${t('intro.round', { n: S.game.round.number })}</span><b${descOf(l) ? ' class="long"' : ''}>${esc(askOf(l))}?</b></div><span class="ic-go">${t('intro.go')}</span></div>`;
   }
   function showIntro() {
     const l = lm();
@@ -740,7 +752,14 @@
     $('intro').hidden = true;
     lock();
     if (S.timerLeft) { const left = S.timerLeft; S.timerLeft = 0; runTimer(left); return; }
+    zoomTip();
     afterChange();
+  }
+  /* Auf dem Handy ist die Weltkarte klein: einmal sagen, dass man hineinzoomen kann */
+  function zoomTip() {
+    if (rect().width > 620) return;
+    try { if (localStorage.getItem('woist.zoomtip')) return; localStorage.setItem('woist.zoomtip', '1'); } catch (e) { return; }
+    toast(t('toast.zoom'));
   }
 
   /* Computer am Zug: kurz „überlegen“, dann tippen */
@@ -752,7 +771,10 @@
     const id = L.currentPlayerId(g);
     if (!isCpu(id)) {
       const key = g.round.number + ':' + g.round.guesses.length;
-      if (g.options.time && !S.timerEnd && S.timerFor !== key) showHandover();
+      if (g.options.time && !S.timerEnd && S.timerFor !== key) {
+        // allein gibt es niemanden, dem man das Gerät weitergibt: die Uhr läuft gleich los
+        if (L.isSolo(g)) { S.handover = true; startTurn(); } else showHandover();
+      }
       return;
     }
     const gen = S.gen;
@@ -765,6 +787,18 @@
   }
 
   const outRound = (g, id) => (g.history.find((h) => h.results.some((r) => r.player === id && r.out)) || {}).number || '?';
+  /* Allein mit Kilometer-Limit endet das Spiel, wenn das Limit überschritten ist */
+  const soloLost = (g) => L.isSolo(g) && g.players[0].out;
+  function soloEnd(g) {
+    const p = g.players[0], km = g.options.mode === 'km', done = !km && g.options.goal && p.score >= g.options.goal;
+    const hits = g.history.map((h) => h.results[0]).filter((r) => !r.none);
+    const stat = [g.exhausted ? t('end.note', { n: g.history.length }) : '', p.out ? t('end.soloRounds', { n: g.history.length - 1 }) : '',
+      hits.length ? t('end.soloAvg', { km: num(hits.reduce((a, r) => a + r.km, 0) / hits.length), best: kmText(Math.min(...hits.map((r) => r.km))) }) : ''];
+    $('endTitle').textContent = t(p.out ? 'end.soloOver' : done ? 'end.soloGoal' : 'end.soloEnd');
+    $('endNote').textContent = stat.filter(Boolean).join(' ').replace(/!\./g, '!');
+    $('endNote').hidden = !$('endNote').textContent;
+    $('final').innerHTML = `<li style="${pvars(p.color)}" class="${done ? 'win' : ''}"><span class="tok" aria-hidden="true">${pal(p.color).sym}</span><span class="rn">${esc(pn(p))}</span><span class="rkm">${km ? `${num(p.km)} km` : t('end.points', { n: p.score })} · ${t('end.rounds', { n: g.history.length })}</span></li>`;
+  }
   function openEnd() {
     S.endShown = true;
     fillEnd();
@@ -773,10 +807,11 @@
   function fillEnd() {
     const g = S.game;
     const w = g.winners;
+    $('btnEndSetup').textContent = t(S.online ? 'end.leave' : 'end.new');
+    if (L.isSolo(g)) { soloEnd(g); return; }
     $('endTitle').textContent = t(w.length > 1 ? 'end.wins' : 'end.win', { names: names(w) });
     $('endNote').hidden = !g.exhausted;
     $('endNote').textContent = t('end.note', { n: g.history.length });
-    $('btnEndSetup').textContent = t(S.online ? 'end.leave' : 'end.new');
     const km = g.options.mode === 'km';
     const st = L.standings(g);
     const same = (a, b) => (km ? a.out === b.out && a.km === b.km && (!a.out || outRound(g, a.id) === outRound(g, b.id)) : a.score === b.score);
@@ -989,6 +1024,7 @@
 
   async function createOnline() {
     const d = S.draft;
+    if (d.count < 2) return; // online braucht mindestens zwei
     const players = COLORS.slice(0, d.count).map((c, i) => {
       const p = { name: (d.names[i] || '').trim() || defaultName(i, d.cpu[i]), color: i };
       if (d.cpu[i]) p.cpu = d.cpu[i];
@@ -1099,7 +1135,7 @@
   function renderRoomBtn() {
     const o = S.online, b = $('btnRoom');
     b.hidden = !o;
-    $('btnNew').textContent = t(o ? 'top.leave' : 'top.new');
+    $('btnNew').textContent = $('menuNew').textContent = t(o ? 'top.leave' : 'top.new');
     if (o) b.innerHTML = `<span class="dot${o.conn ? '' : ' off'}" aria-hidden="true"></span>${esc(t('top.room', { code: o.code }))}`;
   }
   function openRoom() {
@@ -1151,7 +1187,6 @@
     learnLm = l;
     fillLearn(l);
     openDialog('learn');
-    $('learn').querySelector('.dialog').scrollTop = 0;
   }
   function fillLearn(l) {
     $('learnPhoto').innerHTML = l.photo ? `<div class="ic-photo">${photoHtml(l)}</div>` : '';
@@ -1259,7 +1294,9 @@
     lastFocus = document.activeElement;
     $(id).hidden = false;
     const b = $(id).querySelector('.btn.primary') || $(id).querySelector('button');
-    if (b) b.focus();
+    if (b) b.focus({ preventScroll: true }); // lange Dialoge sollen oben beginnen
+    const box = $(id).querySelector('.dialog');
+    if (box) box.scrollTop = 0;
   }
   function closeDialog(o) {
     o.hidden = true;
@@ -1365,11 +1402,15 @@
       }
     });
     $('btnRules').addEventListener('click', () => openDialog('rules'));
-    $('langs').addEventListener('click', (e) => { const b = e.target.closest('[data-lang]'); if (b) setLang(b.dataset.lang); });
-    $('btnNew').addEventListener('click', () => {
-      fillConfirm();
-      openDialog('confirmNew');
-    });
+    const askNew = () => { fillConfirm(); openDialog('confirmNew'); };
+    const pickLang = (e) => { const b = e.target.closest('[data-lang]'); if (b) setLang(b.dataset.lang); };
+    $('langs').addEventListener('click', pickLang);
+    $('btnNew').addEventListener('click', askNew);
+    // Handy: Regeln, Neues Spiel und Sprache liegen im Menü (oben ist kein Platz)
+    $('btnMenu').addEventListener('click', () => openDialog('menu'));
+    $('menuRules').addEventListener('click', () => { closeDialog($('menu')); openDialog('rules'); });
+    $('menuNew').addEventListener('click', () => { closeDialog($('menu')); askNew(); });
+    $('menuLangs').addEventListener('click', pickLang);
     $('btnConfirmNew').addEventListener('click', () => { closeDialog($('confirmNew')); backToSetup(); });
     $('btnRematch').addEventListener('click', () => {
       const g = S.game;

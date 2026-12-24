@@ -4,7 +4,7 @@
 Liest js/landmarks.js (deutsche Daten), holt über die Wikipedia-Sprachlinks die Titel und Einleitungen der
 englischen bzw. portugiesischen Artikel und mischt tools/i18n_manual.json (von Hand übersetzte Namen, Rätsel, Fakten,
 Länder) dazu. Ergebnis: js/lang-en.js und js/lang-pt.js, je Eintrag unter dem deutschen Namen:
-  n = Name, c = Land, q = Rätsel, f = Fakt, i = Einleitung, w = Wikipedia-Titel (in dieser Sprache)
+  n = Name, c = Land, q = Rätsel, a = Frage statt des Namens (wenn der Stadt oder Land verrät), f = Fakt, i = Einleitung, w = Wikipedia-Titel (in dieser Sprache)
 Zwischenstände liegen in tools/i18n_cache.json (Netz nur für neue Titel)."""
 import json, os, re, sys, time, urllib.parse, urllib.request
 
@@ -235,6 +235,8 @@ def main():
                 e['c'] = c
             if nm in mm.get('q', {}):
                 e['q'] = mm['q'][nm]
+            if nm in mm.get('ask', {}):
+                e['a'] = mm['ask'][nm]
             if nm in mm.get('fact', {}):
                 e['f'] = mm['fact'][nm]
             if not e.get('w') and outs.get('en', {}).get(nm, {}).get('w'):  # kein Artikel in dieser Sprache: Link zum englischen

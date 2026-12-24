@@ -26,7 +26,14 @@
     'unlimited': 'unbegrenzt', 'secs': '{n} Sek.',
     'setup.human': 'Mensch', 'setup.nameHuman': 'Name Spieler {n} ({color})', 'setup.nameCpu': 'Name Computer {n} ({color})',
     'setup.cpuLevel': 'Stärke Computer {color}', 'setup.remove': '{name} entfernen',
-    'setup.count': function (p) { return p.n + ' Spieler' + (p.c ? ', davon ' + p.c + ' Computer' : '') + (p.full ? ' · voll' : ''); },
+    'setup.count': function (p) { return p.n === 1 ? 'du spielst allein' : p.n + ' Spieler' + (p.c ? ', davon ' + p.c + ' Computer' : '') + (p.full ? ' · voll' : ''); },
+    'toast.zoom': 'Tipp: Mit zwei Fingern in die Karte zoomen, dann triffst du genauer.',
+    'mode.points.solo': 'Allein zählt die Entfernung: bis 300 km gibt es 3 Punkte, bis 1000 km 2, bis 2500 km 1. Wie viele Runden brauchst du bis zum Ziel?',
+    'mode.km.solo': 'Allein: Die Kilometer daneben werden addiert (höchstens 2000 pro Runde). Wie viele Runden schaffst du, bis das Limit überschritten ist?',
+    'time.note.solo': 'Ohne Nadel gibt es 0 Punkte bzw. 2000 km.', 'time.note.offSolo': 'Lass dir Zeit.',
+    'end.soloGoal': '🏆 Ziel erreicht!', 'end.soloOver': 'Limit überschritten', 'end.soloEnd': 'Dein Ergebnis',
+    'end.soloRounds': function (p) { return 'Du hast ' + p.n + ' ' + plural(p.n, 'Runde', 'Runden') + ' unter dem Limit geschafft.'; }, 'end.soloAvg': 'Deine Tipps lagen im Schnitt {km} km daneben, der beste: {best}.',
+    'end.rounds': function (p) { return p.n + ' ' + plural(p.n, 'Runde', 'Runden'); }, 'say.revealSolo': '{place} liegt in {where}. Dein Tipp: {km}.',
     'mode.points': 'Punkte', 'mode.km': 'Kilometer',
     'mode.points.text': 'Der Nächste bekommt 3 Punkte, der Zweite 2, der Dritte 1. Wer zuerst das Ziel erreicht, gewinnt – oder ihr spielt unbegrenzt.',
     'mode.km.text': 'Die Kilometer daneben werden addiert (höchstens 2000 pro Runde). Wer über dem Limit liegt, ist raus. Der Letzte gewinnt – oder ihr spielt unbegrenzt.',
@@ -61,12 +68,12 @@
     'end.win': '🏆 {names} gewinnt!', 'end.wins': '🏆 {names} gewinnen!',
     'end.note': 'Alle {n} Sehenswürdigkeiten sind gespielt – das Spiel ist zu Ende.',
     'end.leave': 'Raum verlassen', 'end.new': 'Neues Spiel',
-    'end.outIn': 'raus in Runde {n}', 'end.points': '{n} Punkte',
+    'end.outIn': 'raus in Runde {n}', 'end.points': function (p) { return p.n + ' ' + plural(p.n, 'Punkt', 'Punkte'); },
     'online.late': 'Zu spät: Für {name} wurde in der Zwischenzeit schon getippt.',
     'online.gone': 'Den Raum gibt es nicht mehr.', 'online.bad': 'Dieses Gerät versteht den Spielstand nicht. Bitte die Seite neu laden.',
     'online.newGame': '{name} hat ein neues Spiel gestartet.', 'online.nextRound': '{name} hat die nächste Runde gestartet.', 'online.ended': '{name} hat das Spiel beendet.',
     'online.someone': 'Ein Mitspieler', 'online.failed': 'Das hat nicht geklappt – keine Verbindung?',
-    'online.createFail': 'Online-Spiel ließ sich nicht starten. Ist das iPad mit dem Internet verbunden?',
+    'online.createFail': 'Online-Spiel ließ sich nicht starten. Ist das Gerät mit dem Internet verbunden?',
     'online.codeBad': 'Der Raum-Code hat 4 Zeichen, z. B. K7MX.',
     'online.noRoom': 'Den Raum {code} gibt es nicht.', 'online.noConn': 'Keine Verbindung zum Raum {code}.', 'online.willRejoin': ' Sobald das Netz da ist, geht es zurück.',
     'online.lost': 'Verbindung zum Raum verloren.', 'lang.fail': 'Die Sprache konnte nicht geladen werden.',
@@ -83,6 +90,7 @@
   /* ---------- Englisch ---------- */
   D.en = {
     'app.title': 'Where is …?', 'app.short': 'Where is?', 'q.where': 'Where is …',
+    'top.menu': 'Menu', 'online.two': 'Playing online takes at least two players.', 'menu.lang': 'Language',
     'top.rules': 'Rules', 'top.new': 'New game', 'top.leave': 'Leave', 'top.room': 'Room {code}', 'top.round': 'Round {n}',
     'color.0': 'Red', 'color.1': 'Blue', 'color.2': 'Green', 'color.3': 'Yellow', 'color.4': 'Purple',
     'cpu.easy': 'easy', 'cpu.medium': 'medium', 'cpu.hard': 'hard',
@@ -95,7 +103,14 @@
     'unlimited': 'unlimited', 'secs': '{n} sec.',
     'setup.human': 'Human', 'setup.nameHuman': 'Name of player {n} ({color})', 'setup.nameCpu': 'Name of computer {n} ({color})',
     'setup.cpuLevel': 'Difficulty of the {color} computer', 'setup.remove': 'Remove {name}',
-    'setup.count': function (p) { return p.n + ' ' + plural(p.n, 'player', 'players') + (p.c ? ', ' + 'incl. ' + p.c + ' ' + plural(p.c, 'computer', 'computers') : '') + (p.full ? ' · full' : ''); },
+    'setup.count': function (p) { return p.n === 1 ? 'you are playing solo' : p.n + ' ' + plural(p.n, 'player', 'players') + (p.c ? ', ' + 'incl. ' + p.c + ' ' + plural(p.c, 'computer', 'computers') : '') + (p.full ? ' · full' : ''); },
+    'toast.zoom': 'Tip: zoom into the map with two fingers to place your pin more precisely.',
+    'mode.points.solo': 'Solo, distance counts: up to 300 km gives 3 points, up to 1000 km 2, up to 2500 km 1. How many rounds do you need to reach the goal?',
+    'mode.km.solo': 'Solo: the kilometres you are off are added up (at most 2000 per round). How many rounds can you last before you go over the limit?',
+    'time.note.solo': 'Without a pin you get 0 points or 2000 km.', 'time.note.offSolo': 'Take all the time you like.',
+    'end.soloGoal': '🏆 Goal reached!', 'end.soloOver': 'Over the limit', 'end.soloEnd': 'Your result',
+    'end.soloRounds': function (p) { return 'You stayed under the limit for ' + p.n + ' ' + plural(p.n, 'round', 'rounds') + '.'; }, 'end.soloAvg': 'Your guesses were {km} km off on average, the best: {best}.',
+    'end.rounds': function (p) { return p.n + ' ' + plural(p.n, 'round', 'rounds'); }, 'say.revealSolo': '{place} – {where}. Your guess: {km}.',
     'mode.points': 'Points', 'mode.km': 'Kilometres',
     'mode.points.text': 'The closest gets 3 points, second place 2, third place 1. The first to reach the goal wins – or play unlimited.',
     'mode.km.text': 'The kilometres you are off are added up (at most 2000 per round). Anyone over the limit is out. The last one left wins – or play unlimited.',
@@ -148,7 +163,7 @@
     'photo.done': '📷 All {n} photos are saved for offline use.', 'photo.saving': '📷 Saving photos for offline use … {have} / {n}',
     'photo.offline': '📷 No internet: {have} of {n} photos saved – the rest are missing.',
     /* feste Texte aus index.html */
-    'setup.lead': 'A place is drawn and everyone taps on the world map to show where it is. Whoever is closest wins the round.',
+    'setup.lead': 'A place is drawn and everyone taps on the world map to show where it is. Whoever is closest wins the round. You can also play on your own.',
     'setup.who': 'Who is playing?', 'setup.addHuman': 'Player', 'setup.addCpu': 'Computer',
     'setup.scoring': 'Scoring', 'setup.time': 'Time per guess', 'setup.regions': 'Continents', 'setup.places': 'Places',
     'online.title': '<b>Play online</b> – everyone guesses on their own device.', 'online.start': 'Start online game', 'online.join': 'Join',
@@ -159,12 +174,13 @@
     'rules.1': 'Each round, one <b>place</b> is drawn.',
     'rules.2': 'Players tap <b>in turn</b> on the world map to show where it is. Zoom with two fingers, drag with one. You can move your pin until you press <b>Submit guess</b>. After that it is hidden from the others.',
     'rules.3': 'Once everyone has guessed, the answer is <b>revealed</b>: whoever is closest wins the round.',
+    'rules.15': '<b>Playing solo:</b> One player is enough. For points, distance counts (up to 300 km: 3, up to 1000 km: 2, up to 2500 km: 1); for kilometres you play until you go over the limit. With a time limit, the clock starts right after the picture card.',
     'rules.4': '<b>Scoring – points:</b> 1st place gets 3 points, 2nd place gets 2, 3rd place gets 1. The first to reach the goal (10, 30 or 50 points) wins. If several reach it in the same round, the one with more points wins.',
     'rules.5': '<b>End of the game:</b> The game ends as soon as the goal is reached – or when every place in the chosen categories has been played. No place comes up twice. Then whoever is ahead wins.',
     'rules.6': '<b>Unlimited:</b> There is no goal and no limit. You play as long as you like; when you press <b>End game</b>, whoever is ahead wins (most points or fewest kilometres).',
     'rules.7': '<b>Scoring – kilometres:</b> The kilometres you are off are added up, at most 2000 km per round. Anyone over the limit (2000, 5000 or 15000 km) is out. The last one left wins.',
     'rules.8': '<b>Online:</b> Everyone guesses at the same time on their own device. The answer is revealed as soon as everyone has guessed.',
-    'rules.9': '<b>Time per guess</b> (10 or 30 seconds): Before each turn you hand over the iPad and press <b>Go!</b>. When time is up, the pin you have placed counts. If you have not placed one, you finish last in the round (0 points or 2000 km).',
+    'rules.9': '<b>Time per guess</b> (10 or 30 seconds): Before each turn you hand over the device and press <b>Go!</b>. When time is up, the pin you have placed counts. If you have not placed one, you finish last in the round (0 points or 2000 km).',
     'rules.10': '<b>Riddle categories</b> (Extreme Places, Scenes of History, Superlative Cities, Animals and Plants, Film Locations, Inventions) are asked as a question, e.g. “Where is … the coldest inhabited place on Earth?” or “… the site where the oldest Homo sapiens was found?”. The name is only revealed with the answer.',
     'rules.11': '<b>Continents:</b> If you choose only one or a few continents, you only get places from there; the map then shows that area.',
     'rules.12': 'After the reveal, <b>ⓘ Learn more</b> shows the photo, interesting facts and, for extreme places, the record.',
@@ -181,6 +197,7 @@
   /* ---------- Portugiesisch (Brasilien) ---------- */
   D.pt = {
     'app.title': 'Onde fica …?', 'app.short': 'Onde fica?', 'q.where': 'Onde fica …',
+    'top.menu': 'Menu', 'online.two': 'Para jogar online são necessários pelo menos dois jogadores.', 'menu.lang': 'Idioma',
     'top.rules': 'Regras', 'top.new': 'Novo jogo', 'top.leave': 'Sair', 'top.room': 'Sala {code}', 'top.round': 'Rodada {n}',
     'color.0': 'Vermelho', 'color.1': 'Azul', 'color.2': 'Verde', 'color.3': 'Amarelo', 'color.4': 'Roxo',
     'cpu.easy': 'fácil', 'cpu.medium': 'médio', 'cpu.hard': 'difícil',
@@ -193,7 +210,14 @@
     'unlimited': 'ilimitado', 'secs': '{n} s',
     'setup.human': 'Humano', 'setup.nameHuman': 'Nome do jogador {n} ({color})', 'setup.nameCpu': 'Nome do computador {n} ({color})',
     'setup.cpuLevel': 'Nível do computador {color}', 'setup.remove': 'Remover {name}',
-    'setup.count': function (p) { return p.n + ' ' + plural(p.n, 'jogador', 'jogadores') + (p.c ? ', ' + p.c + ' ' + plural(p.c, 'deles é computador', 'deles são computadores') : '') + (p.full ? ' · lotado' : ''); },
+    'setup.count': function (p) { return p.n === 1 ? 'você joga sozinho' : p.n + ' ' + plural(p.n, 'jogador', 'jogadores') + (p.c ? ', ' + p.c + ' ' + plural(p.c, 'deles é computador', 'deles são computadores') : '') + (p.full ? ' · lotado' : ''); },
+    'toast.zoom': 'Dica: aproxime o mapa com dois dedos para acertar melhor.',
+    'mode.points.solo': 'Sozinho, o que conta é a distância: até 300 km valem 3 pontos, até 1000 km 2, até 2500 km 1. De quantas rodadas você precisa para chegar à meta?',
+    'mode.km.solo': 'Sozinho: os quilômetros de erro são somados (no máximo 2000 por rodada). Quantas rodadas você aguenta até passar do limite?',
+    'time.note.solo': 'Sem pino, você fica com 0 pontos ou 2000 km.', 'time.note.offSolo': 'Jogue no seu tempo.',
+    'end.soloGoal': '🏆 Meta alcançada!', 'end.soloOver': 'Limite ultrapassado', 'end.soloEnd': 'Seu resultado',
+    'end.soloRounds': function (p) { return 'Você ficou abaixo do limite por ' + p.n + ' ' + plural(p.n, 'rodada', 'rodadas') + '.'; }, 'end.soloAvg': 'Em média, seus palpites ficaram a {km} km do alvo; o melhor: {best}.',
+    'end.rounds': function (p) { return p.n + ' ' + plural(p.n, 'rodada', 'rodadas'); }, 'say.revealSolo': '{place} – {where}. Seu palpite: {km}.',
     'mode.points': 'Pontos', 'mode.km': 'Quilômetros',
     'mode.points.text': 'O mais próximo ganha 3 pontos, o segundo 2, o terceiro 1. Quem chegar primeiro à meta vence – ou joguem sem limite.',
     'mode.km.text': 'Os quilômetros de erro são somados (no máximo 2000 por rodada). Quem passar do limite está fora. O último que restar vence – ou joguem sem limite.',
@@ -245,7 +269,7 @@
     'confirm.leaveTitle': 'Sair da sala?', 'confirm.leaveText': 'Os outros podem continuar sem você. Com o código você volta para a sala.', 'confirm.leaveBtn': 'Sair',
     'photo.done': '📷 Todas as {n} fotos estão salvas para uso offline.', 'photo.saving': '📷 Salvando fotos para uso offline … {have} / {n}',
     'photo.offline': '📷 Sem internet: {have} de {n} fotos salvas – as outras estão faltando.',
-    'setup.lead': 'Um lugar é sorteado e todos tocam no mapa-múndi para mostrar onde ele fica. Quem chegar mais perto vence a rodada.',
+    'setup.lead': 'Um lugar é sorteado e todos tocam no mapa-múndi para mostrar onde ele fica. Quem chegar mais perto vence a rodada. Também dá para jogar sozinho.',
     'setup.who': 'Quem vai jogar?', 'setup.addHuman': 'Jogador', 'setup.addCpu': 'Computador',
     'setup.scoring': 'Pontuação', 'setup.time': 'Tempo por palpite', 'setup.regions': 'Continentes', 'setup.places': 'Lugares',
     'online.title': '<b>Jogar online</b> – cada um palpita no seu próprio aparelho.', 'online.start': 'Iniciar jogo online', 'online.join': 'Entrar',
@@ -256,12 +280,13 @@
     'rules.1': 'A cada rodada, um <b>lugar</b> é sorteado.',
     'rules.2': 'Cada um toca <b>na sua vez</b> no mapa-múndi para mostrar onde ele fica. Dê zoom com dois dedos e arraste com um. Dá para mover o pino até apertar <b>Confirmar palpite</b>. Depois disso, ele fica invisível para os outros.',
     'rules.3': 'Quando todos tiverem palpitado, a resposta é <b>revelada</b>: quem estiver mais perto vence a rodada.',
+    'rules.15': '<b>Jogar sozinho:</b> basta um jogador. Nos pontos, conta a distância (até 300 km: 3, até 1000 km: 2, até 2500 km: 1); nos quilômetros, você joga até passar do limite. Com limite de tempo, o relógio começa logo depois do cartão com a foto.',
     'rules.4': '<b>Pontuação por pontos:</b> o 1º lugar ganha 3 pontos, o 2º ganha 2 e o 3º ganha 1. Quem primeiro alcançar a meta (10, 30 ou 50 pontos) vence. Se vários a alcançarem na mesma rodada, vence quem tiver mais pontos.',
     'rules.5': '<b>Fim do jogo:</b> o jogo termina assim que a meta é alcançada – ou quando todos os lugares das categorias escolhidas foram jogados. Nenhum lugar aparece duas vezes. Aí vence quem estiver na frente.',
     'rules.6': '<b>Ilimitado:</b> não há meta nem limite. Vocês jogam o tempo que quiserem; ao apertar <b>Encerrar jogo</b>, vence quem estiver na frente (mais pontos ou menos quilômetros).',
     'rules.7': '<b>Pontuação por quilômetros:</b> os quilômetros de erro são somados, no máximo 2000 km por rodada. Quem passar do limite (2000, 5000 ou 15000 km) está fora. Vence o último que restar.',
     'rules.8': '<b>Online:</b> todos palpitam ao mesmo tempo, cada um no seu aparelho. A resposta é revelada assim que todos tiverem palpitado.',
-    'rules.9': '<b>Tempo por palpite</b> (10 ou 30 segundos): antes de cada vez, passe o iPad adiante e aperte <b>Começar!</b>. Quando o tempo acaba, vale o pino que foi colocado. Quem não colocou nenhum fica em último na rodada (0 pontos ou 2000 km).',
+    'rules.9': '<b>Tempo por palpite</b> (10 ou 30 segundos): antes de cada vez, passe o aparelho adiante e aperte <b>Começar!</b>. Quando o tempo acaba, vale o pino que foi colocado. Quem não colocou nenhum fica em último na rodada (0 pontos ou 2000 km).',
     'rules.10': '<b>Categorias de adivinhação</b> (Lugares Extremos, Cenários da História, Cidades Superlativas, Animais e Plantas, Locações de Filmes, Invenções) são apresentadas como pergunta, por exemplo “Onde fica … o lugar habitado mais frio da Terra?” ou “… o local onde foi achado o Homo sapiens mais antigo?”. O nome só aparece na resposta.',
     'rules.11': '<b>Continentes:</b> quem escolher só um ou alguns continentes recebe apenas lugares de lá; o mapa então mostra essa região.',
     'rules.12': 'Depois da revelação, em <b>ⓘ Saiba mais</b> há a foto, curiosidades e, nos lugares extremos, o recorde.',
@@ -340,11 +365,12 @@
   function applyData(LM) {
     var d = lang === 'de' ? null : DATA[lang];
     LM.forEach(function (l) {
-      var src = l.src || (l.src = { name: l.name, country: l.country, q: l.q, fact: l.fact, info: l.info, wiki: l.wiki, wikiLang: l.wikiLang || 'de' });
+      var src = l.src || (l.src = { name: l.name, country: l.country, q: l.q, fact: l.fact, info: l.info, wiki: l.wiki, wikiLang: l.wikiLang || 'de', ask: l.ask });
       var o = d && d[src.name];
       l.name = (o && o.n) || src.name;
       l.country = (o && o.c) || src.country;
       l.q = (o && o.q) || src.q; // fehlt eine Übersetzung, bleibt das Rätsel deutsch (sonst verriete der Name die Lösung)
+      l.ask = o ? o.a : src.ask;
       l.fact = (o && o.f) || src.fact;
       l.info = o ? o.i : src.info;
       l.wiki = o && o.w ? o.w : o ? '' : src.wiki;
