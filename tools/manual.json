@@ -2274,6 +2274,815 @@
    "lon": 168.899,
    "fame": 60,
    "q": "die Brücke, an der 1988 die erste dauerhafte kommerzielle Bungee-Anlage der Welt eröffnete"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Boulders Beach",
+   "dewiki": "Boulders Beach",
+   "iso": "ZA",
+   "country": "Südafrika",
+   "lat": -34.1973,
+   "lon": 18.4512,
+   "fame": 60,
+   "q": "der Strand mitten in einem Wohnort, an dem seit 1982 Brillenpinguine leben"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Jigokudani-Affenpark",
+   "dewiki": "Jigokudani Yaen Kōen",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 36.7327,
+   "lon": 138.4622,
+   "fame": 60,
+   "q": "das Tal, in dem wilde Affen im Winter in einer heißen Quelle baden"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Churchill",
+   "dewiki": "Churchill (Manitoba)",
+   "iso": "CA",
+   "country": "Kanada",
+   "lat": 58.7692,
+   "lon": -94.1663,
+   "fame": 60,
+   "q": "die Kleinstadt mit einem „Gefängnis“ für Eisbären, die ihr zu nahe kommen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Weihnachtsinsel",
+   "dewiki": "Weihnachtsinsel-Krabbe",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -10.49,
+   "lon": 105.63,
+   "fame": 60,
+   "q": "die Insel, auf der Straßen gesperrt werden, wenn Millionen rote Krabben zum Meer wandern",
+   "r": 6
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Rottnest Island",
+   "dewiki": "Rottnest Island",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -32.0058,
+   "lon": 115.515,
+   "fame": 60,
+   "q": "die Insel, auf der ein Seefahrer 1696 kleine Kängurus für riesige Ratten hielt",
+   "r": 2
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Ilha da Queimada Grande",
+   "dewiki": "Queimada Grande",
+   "iso": "BR",
+   "country": "Brasilien",
+   "lat": -24.4861,
+   "lon": -46.675,
+   "fame": 30,
+   "q": "die Insel voller hochgiftiger Schlangen, die Besucher nicht betreten dürfen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Big Major Cay",
+   "dewiki": "Exuma",
+   "iso": "BS",
+   "country": "Bahamas",
+   "lat": 24.1836,
+   "lon": -76.4564,
+   "fame": 60,
+   "q": "die unbewohnte Insel, an deren Strand Schweine zu den Booten hinausschwimmen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Bwindi-Nationalpark",
+   "dewiki": "Bwindi Impenetrable National Park",
+   "iso": "UG",
+   "country": "Uganda",
+   "lat": -1.05,
+   "lon": 29.68,
+   "fame": 60,
+   "q": "der dichte Bergwald, in dem fast die Hälfte aller Berggorillas lebt",
+   "r": 10
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Kasanka-Nationalpark",
+   "dewiki": "Kasanka-Nationalpark",
+   "iso": "ZM",
+   "country": "Sambia",
+   "lat": -12.56,
+   "lon": 30.2,
+   "fame": 30,
+   "q": "der Sumpfwald, in dem sich jedes Jahr Millionen Flughunde treffen",
+   "r": 11
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Xochimilco",
+   "dewiki": "Axolotl",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 19.2592,
+   "lon": -99.1075,
+   "fame": 60,
+   "q": "die alten Kanäle, in denen die letzten wilden Axolotl leben"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Mauritius",
+   "dewiki": "Dodo",
+   "iso": "MU",
+   "country": "Mauritius",
+   "lat": -20.28,
+   "lon": 57.55,
+   "fame": 110,
+   "q": "die Insel, auf der der Dodo lebte, bis er im 17. Jahrhundert ausstarb",
+   "r": 25
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Loch Ness",
+   "dewiki": "Loch Ness",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 57.31,
+   "lon": -4.45,
+   "fame": 110,
+   "q": "der See, in dem ein berühmtes Ungeheuer hausen soll",
+   "line": [
+    [
+     57.15,
+     -4.67
+    ],
+    [
+     57.23,
+     -4.55
+    ],
+    [
+     57.31,
+     -4.45
+    ],
+    [
+     57.41,
+     -4.34
+    ]
+   ]
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Ōkunoshima",
+   "dewiki": "Ōkunoshima",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 34.309,
+   "lon": 132.993,
+   "fame": 60,
+   "q": "die einst geheime Giftgas-Insel, auf der heute Hunderte zahme Kaninchen leben"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Nara-Park",
+   "dewiki": "Nara-Park",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 34.685,
+   "lon": 135.843,
+   "fame": 60,
+   "q": "der Stadtpark, in dem mehr als 1000 Hirsche frei herumlaufen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Bahnhof Shibuya (Hachikō)",
+   "dewiki": "Hachikō",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 35.6591,
+   "lon": 139.7006,
+   "fame": 110,
+   "q": "der Bahnhof, an dem ein Hund fast zehn Jahre lang auf sein totes Herrchen wartete"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Nome",
+   "dewiki": "Diphtherieepidemie in Nome",
+   "iso": "US",
+   "country": "USA",
+   "lat": 64.501,
+   "lon": -165.406,
+   "fame": 60,
+   "q": "die Stadt, der Schlittenhunde 1925 eilige Medizin gegen eine Seuche brachten"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Hameln",
+   "dewiki": "Rattenfänger von Hameln",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 52.1036,
+   "lon": 9.3561,
+   "fame": 60,
+   "q": "die Stadt, aus der ein Pfeifer der Sage nach erst die Ratten und dann die Kinder lockte"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Bremen",
+   "dewiki": "Die Bremer Stadtmusikanten",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 53.0762,
+   "lon": 8.8075,
+   "fame": 110,
+   "q": "die Stadt, zu der im Märchen ein Esel, ein Hund, eine Katze und ein Hahn aufbrechen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Punxsutawney",
+   "dewiki": "Punxsutawney",
+   "iso": "US",
+   "country": "USA",
+   "lat": 40.9437,
+   "lon": -78.9709,
+   "fame": 60,
+   "q": "die Kleinstadt, in der jedes Jahr am 2. Februar ein Murmeltier das Wetter vorhersagt"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Pier 39",
+   "dewiki": "Pier 39",
+   "iso": "US",
+   "country": "USA",
+   "lat": 37.8087,
+   "lon": -122.4098,
+   "fame": 60,
+   "q": "der Jachthafen, dessen Stege Seelöwen seit 1989 für sich beanspruchen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Gibraltar",
+   "dewiki": "Berberaffe",
+   "iso": "GI",
+   "country": "Gibraltar (Vereinigtes Königreich)",
+   "lat": 36.1322,
+   "lon": -5.3489,
+   "fame": 110,
+   "q": "der Felsen mit den einzigen frei lebenden Affen Europas",
+   "reg": "eu"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Lop Buri",
+   "dewiki": "Lop Buri",
+   "iso": "TH",
+   "country": "Thailand",
+   "lat": 14.8029,
+   "lon": 100.6141,
+   "fame": 60,
+   "q": "die Stadt, deren alte Tempel und Straßen jahrelang Tausende Affen beherrschten"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Sepilok",
+   "dewiki": "Sepilok Orangutan Rehabilitation Centre",
+   "iso": "MY",
+   "country": "Malaysia",
+   "lat": 5.865,
+   "lon": 117.9494,
+   "fame": 60,
+   "q": "die wohl älteste Station der Welt, in der verwaiste Orang-Utans lernen, wieder in der Wildnis zu leben"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Pinnawala",
+   "dewiki": "Kegalle",
+   "iso": "LK",
+   "country": "Sri Lanka",
+   "lat": 7.3006,
+   "lon": 80.3883,
+   "fame": 60,
+   "q": "das Waisenhaus für Elefanten, deren Herde zum Baden durch den Ort zum Fluss zieht"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Phillip Island",
+   "dewiki": "Phillip Island (Victoria)",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -38.48,
+   "lon": 145.23,
+   "fame": 60,
+   "q": "die Insel, auf der jeden Abend Zwergpinguine vor Zuschauern über den Strand watscheln",
+   "r": 6
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Monkey Mia",
+   "dewiki": "Monkey Mia",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -25.7947,
+   "lon": 113.7172,
+   "fame": 30,
+   "q": "der Strand, an dem wilde Delfine seit den 1960er-Jahren die Menschen im flachen Wasser besuchen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Ball’s Pyramid",
+   "dewiki": "Baumhummer",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -31.7542,
+   "lon": 159.2517,
+   "fame": 30,
+   "q": "die Felsnadel im Meer, auf der 2001 ein ausgestorben geglaubtes Rieseninsekt wiederentdeckt wurde"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Whenua Hou",
+   "dewiki": "Codfish Island / Whenua Hou",
+   "iso": "NZ",
+   "country": "Neuseeland",
+   "lat": -46.78,
+   "lon": 167.633,
+   "fame": 30,
+   "q": "die rattenfreie Insel, auf der der Kakapo gerettet wird, ein Papagei, der nicht fliegen kann",
+   "r": 2
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Aldabra",
+   "dewiki": "Aldabra",
+   "iso": "SC",
+   "country": "Seychellen",
+   "lat": -9.42,
+   "lon": 46.37,
+   "fame": 60,
+   "q": "das abgelegene Atoll, auf dem mehr Riesenschildkröten leben als irgendwo sonst auf der Erde",
+   "r": 14
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "St. Helena",
+   "dewiki": "Jonathan (Schildkröte)",
+   "iso": "GB",
+   "country": "St. Helena (Vereinigtes Königreich)",
+   "lat": -15.95,
+   "lon": -5.71,
+   "fame": 60,
+   "q": "die Insel, auf der die wohl älteste Schildkröte der Welt lebt",
+   "r": 6,
+   "reg": "af"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Kreuzkap",
+   "dewiki": "Kreuzkap",
+   "iso": "NA",
+   "country": "Namibia",
+   "lat": -21.773,
+   "lon": 13.951,
+   "fame": 60,
+   "q": "das Kap an einer Wüstenküste mit einer der größten Robbenkolonien der Welt"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Natronsee",
+   "dewiki": "Natronsee (Tansania)",
+   "iso": "TZ",
+   "country": "Tansania",
+   "lat": -2.4167,
+   "lon": 36.0,
+   "fame": 60,
+   "q": "der ätzende See, an dem die meisten Zwergflamingos der Welt schlüpfen",
+   "r": 12
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Harar",
+   "dewiki": "Harar",
+   "iso": "ET",
+   "country": "Äthiopien",
+   "lat": 9.3111,
+   "lon": 42.1278,
+   "fame": 60,
+   "q": "die alte Stadt, vor deren Mauern Männer abends wilde Hyänen füttern"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Pantanal",
+   "dewiki": "Pantanal",
+   "iso": "BR",
+   "country": "Brasilien u. a.",
+   "lat": -17.7,
+   "lon": -57.0,
+   "fame": 110,
+   "q": "das riesige Sumpfgebiet, in dem besonders viele und besonders große Jaguare leben",
+   "r": 190
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Halbinsel Valdés",
+   "dewiki": "Valdés (Halbinsel)",
+   "iso": "AR",
+   "country": "Argentinien",
+   "lat": -42.5,
+   "lon": -63.93,
+   "fame": 60,
+   "q": "die Halbinsel, an der Orcas sich auf den Strand werfen, um junge Robben zu fangen",
+   "r": 32
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Tortuguero",
+   "dewiki": "Nationalpark Tortuguero",
+   "iso": "CR",
+   "country": "Costa Rica",
+   "lat": 10.5411,
+   "lon": -83.5022,
+   "fame": 60,
+   "q": "der Regenwaldstrand, an dem jedes Jahr Tausende Grüne Meeresschildkröten ihre Eier vergraben",
+   "r": 10
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "San-Ignacio-Lagune",
+   "dewiki": "Grauwal",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 26.83,
+   "lon": -113.2,
+   "fame": 30,
+   "q": "die Lagune, in der Grauwale ihre Kälber zur Welt bringen und sich manchmal sogar streicheln lassen",
+   "r": 8
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Stingray City",
+   "dewiki": "Grand Cayman",
+   "iso": "KY",
+   "country": "Kaimaninseln (Vereinigtes Königreich)",
+   "lat": 19.3757,
+   "lon": -81.3048,
+   "fame": 60,
+   "q": "die Sandbank, auf der Stachelrochen den Badegästen um die Beine schwimmen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Hemingway-Haus",
+   "dewiki": "Hemingway-Haus",
+   "iso": "US",
+   "country": "USA",
+   "lat": 24.5512,
+   "lon": -81.8006,
+   "fame": 60,
+   "q": "das ehemalige Haus eines Schriftstellers, in dem Dutzende Katzen leben, viele davon mit sechs Zehen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Heimaey",
+   "dewiki": "Heimaey",
+   "iso": "IS",
+   "country": "Island",
+   "lat": 63.44,
+   "lon": -20.27,
+   "fame": 60,
+   "q": "die Insel, auf der Kinder verirrte junge Papageitaucher einsammeln und am Meer wieder fliegen lassen",
+   "r": 2
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Camargue",
+   "dewiki": "Camargue",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 43.5,
+   "lon": 4.55,
+   "fame": 60,
+   "q": "das Flussdelta, in dem weiße Pferde, schwarze Rinder und rosa Flamingos leben",
+   "r": 18
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Lipica",
+   "dewiki": "Gestüt Lipica",
+   "iso": "SI",
+   "country": "Slowenien",
+   "lat": 45.668,
+   "lon": 13.882,
+   "fame": 60,
+   "q": "das Gestüt, nach dem die weißen Lipizzaner-Pferde benannt sind"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Großer St. Bernhard",
+   "dewiki": "Großer St. Bernhard",
+   "iso": "CH",
+   "country": "Schweiz",
+   "lat": 45.869,
+   "lon": 7.1706,
+   "fame": 60,
+   "q": "der Gebirgspass, an dem Mönche mit großen Hunden nach verirrten Reisenden suchten"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Sable Island",
+   "dewiki": "Sable Island",
+   "iso": "CA",
+   "country": "Kanada",
+   "lat": 43.9333,
+   "lon": -59.9,
+   "fame": 60,
+   "q": "die schmale Sandinsel weit draußen im Atlantik, auf der seit dem 18. Jahrhundert verwilderte Pferde leben",
+   "line": [
+    [
+     43.935,
+     -60.08
+    ],
+    [
+     43.925,
+     -59.92
+    ],
+    [
+     43.955,
+     -59.75
+    ]
+   ]
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Bohol",
+   "dewiki": "Bohol",
+   "iso": "PH",
+   "country": "Philippinen",
+   "lat": 9.85,
+   "lon": 124.15,
+   "fame": 60,
+   "q": "die Insel mit einem Schutzgebiet für Koboldmakis, faustgroße Tierchen mit riesigen Augen",
+   "r": 32
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Karni-Mata-Tempel",
+   "dewiki": "Karni-Mata-Tempel",
+   "iso": "IN",
+   "country": "Indien",
+   "lat": 27.7906,
+   "lon": 73.3408,
+   "fame": 60,
+   "q": "der Tempel, in dem Tausende Ratten verehrt und gefüttert werden"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Hustai-Nationalpark",
+   "dewiki": "Nationalpark Chustain Nuruu",
+   "iso": "MN",
+   "country": "Mongolei",
+   "lat": 47.7,
+   "lon": 105.88,
+   "fame": 30,
+   "q": "die Steppe, in der seit 1992 wieder Przewalski-Pferde leben, die in der Natur schon ausgestorben waren",
+   "r": 13
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Wrangelinsel",
+   "dewiki": "Wrangelinsel",
+   "iso": "RU",
+   "country": "Russland",
+   "lat": 71.23,
+   "lon": -179.4,
+   "fame": 60,
+   "q": "die Insel, auf der noch Mammuts lebten, als in Ägypten schon die Pyramiden standen",
+   "r": 45,
+   "reg": "as"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Tower of London",
+   "dewiki": "Tower of London",
+   "iso": "GB",
+   "country": "Vereinigtes Königreich",
+   "lat": 51.5081,
+   "lon": -0.0761,
+   "fame": 110,
+   "q": "die Festung, in der immer mindestens sechs Raben leben müssen, damit das Reich nicht untergeht"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Helgoland",
+   "dewiki": "Lummenfelsen",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 54.187,
+   "lon": 7.8725,
+   "fame": 60,
+   "q": "die rote Felseninsel, auf der junge Vögel in die Tiefe springen, bevor sie fliegen können"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Krokodilteich von Paga",
+   "dewiki": "Ghana",
+   "iso": "GH",
+   "country": "Ghana",
+   "lat": 10.985,
+   "lon": -1.115,
+   "fame": 30,
+   "q": "der heilige Teich in einem Grenzort, dessen Krokodile so zahm sind, dass Besucher sie anfassen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Hacienda Nápoles",
+   "dewiki": "Pablo Escobar",
+   "iso": "CO",
+   "country": "Kolumbien",
+   "lat": 5.926,
+   "lon": -74.722,
+   "fame": 60,
+   "q": "das Landgut eines Drogenbosses, aus dem Flusspferde ausbrachen und sich in freier Natur vermehrten"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Congress Avenue Bridge",
+   "dewiki": "Austin",
+   "iso": "US",
+   "country": "USA",
+   "lat": 30.2617,
+   "lon": -97.7451,
+   "fame": 60,
+   "q": "die Brücke mitten in einer Großstadt, unter der im Sommer bis zu 1,5 Millionen Fledermäuse wohnen"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Schlangenhöhlen von Narcisse",
+   "dewiki": "Manitoba",
+   "iso": "CA",
+   "country": "Kanada",
+   "lat": 50.7336,
+   "lon": -97.5283,
+   "fame": 30,
+   "q": "die Erdlöcher, in denen Zehntausende Schlangen gemeinsam überwintern"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Zakynthos",
+   "dewiki": "Zakynthos",
+   "iso": "GR",
+   "country": "Griechenland",
+   "lat": 37.79,
+   "lon": 20.78,
+   "fame": 60,
+   "q": "die Badeinsel mit dem ersten Meeres-Nationalpark im Mittelmeer für Schildkröten, die nachts am Strand ihre Eier vergraben",
+   "r": 11
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Van",
+   "dewiki": "Van (Türkei)",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 38.5,
+   "lon": 43.38,
+   "fame": 60,
+   "q": "die Stadt an einem Salzsee, deren weiße Katzen oft zwei verschiedenfarbige Augen haben"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Bubastis",
+   "dewiki": "Bubastis",
+   "iso": "EG",
+   "country": "Ägypten",
+   "lat": 30.5717,
+   "lon": 31.5108,
+   "fame": 60,
+   "q": "die antike Stadt, in der eine Göttin mit Katzenkopf verehrt wurde"
+  },
+  {
+   "cats": [
+    "tiere"
+   ],
+   "name": "Falkenklinik Abu Dhabi",
+   "dewiki": "Abu Dhabi",
+   "iso": "AE",
+   "country": "Vereinigte Arabische Emirate",
+   "lat": 24.408,
+   "lon": 54.699,
+   "fame": 60,
+   "q": "das wohl größte Krankenhaus der Welt für Falken"
   }
  ],
  "lines": {
@@ -2669,7 +3478,68 @@
   "Ikeda (Osaka)": "240810 Cupnoodles Museum Osaka Ikeda Ikeda Osaka pref Japan01s3.jpg",
   "Antikythera": "NAMA Machine d'Anticythère 1.jpg",
   "Kawarau-Brücke": "Kawarau Gorge Suspension Bridge 001.jpg",
-  "Bell Labs": "AT&T Murray Hill.jpg"
+  "Bell Labs": "AT&T Murray Hill.jpg",
+  "Boulders Beach": "Boulder Beach Wikimania 2018 019.jpg",
+  "Jigokudani-Affenpark": "Japanese macaque - Flickr - GregTheBusker (2).jpg",
+  "Churchill": "Chocolate the polar bear and her cubs (6355897885).jpg",
+  "Weihnachtsinsel": "Christmas Island Crabs on annual migration.JPG",
+  "Rottnest Island": "Quokka sonriendo.jpg",
+  "Ilha da Queimada Grande": "Bothrops insularis.jpg",
+  "Big Major Cay": "Bahamas 375.JPG",
+  "Bwindi-Nationalpark": "Mountain gorilla (Gorilla beringei beringei) eating.jpg",
+  "Kasanka-Nationalpark": "Kasanka National Park Bat feast-2.jpg",
+  "Xochimilco": "Ambystoma mexicanum (6337858006).jpg",
+  "Mauritius": "Dodos being hunted.jpg",
+  "Loch Ness": "20210818 Urquhart Castle-9535.jpg",
+  "Ōkunoshima": "Rabbits of Okunoshima, March 2019.jpg",
+  "Nara-Park": "August 2009 Nara tourism -74107.jpeg",
+  "Nome": "Estatua de Balto.jpg",
+  "Hameln": "Bruno Jakobus Hoffmann - 2001 - Rattenfängerbrunnen - Pied Piper fountain (2).jpg",
+  "Punxsutawney": "Punxsutawney Phil Groundhog Day 2022 Pennsylvania (51858868720).jpg",
+  "Pier 39": "California Sea Lions IMG 4558.JPG",
+  "Gibraltar": "A family of Gibraltarian apes (3).JPG",
+  "Lop Buri": "Lopburi.jpg",
+  "Sepilok": "Sandakan Sabah Sepilok-Orangutan-Rehabilitation-Centre-15.jpg",
+  "Pinnawala": "Herd Of Elephants.jpg",
+  "Phillip Island": "Eudyptula minor Phillip Island.JPG",
+  "Monkey Mia": "00 1560 Monkey Mia - Western Australia.jpg",
+  "Ball’s Pyramid": "Balls Pyramid, Lord Howe Marine Park 1008.jpg",
+  "Whenua Hou": "Kākāpō (42241578612).jpg",
+  "Aldabra": "Aldabra Atoll-108993.jpg",
+  "St. Helena": "Jonathan Tortoise 2020.jpg",
+  "Kreuzkap": "Cape Cross Seal Reserve (Jul 2018) 16.jpg",
+  "Harar": "Feeding the Hyenas 13.jpg",
+  "Pantanal": "Jaguar (Panthera onca palustris) female Piquiri River.JPG",
+  "Halbinsel Valdés": "Orcas in Punta Norte Valdes Peninsula - panoramio.jpg",
+  "San-Ignacio-Lagune": "Ballena gris adulta con su ballenato.jpg",
+  "Stingray City": "Southern stingrays at stingray city.jpg",
+  "Hemingway-Haus": "ErnestHemingwayHouse032.JPG",
+  "Lipica": "Mare & Foal 3 (7361664544).jpg",
+  "Großer St. Bernhard": "Stbernardinsnow.jpg",
+  "Sable Island": "Stallion and harem on Sable Island.jpg",
+  "Bohol": "Bohol Tarsier.jpg",
+  "Karni-Mata-Tempel": "Deshnok, Karni Mata Temple (6271597223).jpg",
+  "Hustai-Nationalpark": "Group of Takhi at Hustai.jpg",
+  "Wrangelinsel": "A Herd of Mammoths - Kira Sokolovskaia.jpg",
+  "Tower of London": "London tower ravens.jpg",
+  "Helgoland": "Heligoland 07-2016 photo13.jpg",
+  "Krokodilteich von Paga": "Paga Crocodile Pond (tourist).jpg",
+  "Hacienda Nápoles": "Hipopótamo Vanessa PTHN.jpg",
+  "Congress Avenue Bridge": "Austin - bats watching 3.jpg",
+  "Schlangenhöhlen von Narcisse": "Narcisse Snake Dens (48241169681).jpg",
+  "Van": "VAN CAT.png",
+  "Bubastis": "British Museum - Room 4 (16420760469).jpg",
+  "Bremen": "Bremen-1610-Bremer Stadtmusikanten-2008-gje.jpg",
+  "Falkenklinik Abu Dhabi": "Al Tayer Motors Dubai - Desert Ride and Drive event (9180376377).jpg",
+  "Tortuguero": "Green Turtle Hatchlings (Chelonia mydas) (7087268043).jpg",
+  "Natronsee": "2021 sep kenia-84 (51677218728).jpg",
+  "Heimaey": "Atlantic puffins (Fratercula arctica arctica) Flatey 2.jpg",
+  "Zakynthos": "Acuario Sevilla Tortuga careta.JPG",
+  "Camargue": "BH5U0977 chevaux de Camargue dans les flots près des Saintes Maries de la Mer.jpg",
+  "Bahnhof Shibuya (Hachikō)": "Hachiko (49994232413).jpg",
+  "Katmai-Nationalpark": "07302017 BrooksFalls NearMiss3 RTaylorNPS (35580261744).jpg",
+  "Chobe-Nationalpark": "Elephants in Chobe.JPG",
+  "Ningaloo Reef": "Jonathan Green whale shark.jpg"
  },
  "allow_in": {
   "historisch": [
@@ -2943,7 +3813,7 @@
   "Redwood-Nationalpark": "Der Küstenmammutbaum „Hyperion“ ist rund 116 m hoch. Wo er genau steht, wird geheim gehalten.",
   "Fukushima Daiichi": "Am 11. März 2011 löste ein Seebeben einen Tsunami aus, der die Kühlung des Kraftwerks ausfallen ließ. Über 100.000 Menschen mussten zeitweise ihre Häuser verlassen.",
   "Methusalem (Langlebige Kiefer)": "Eine Langlebige Kiefer in den White Mountains, über 4800 Jahre alt. Wo sie genau steht, verrät die Forstbehörde nicht, damit sie nicht beschädigt wird.",
-  "Serengeti-Nationalpark": "Rund 1,5 Millionen Gnus und hunderttausende Zebras und Gazellen wandern jedes Jahr durch Tansania und Kenia.",
+  "Serengeti-Nationalpark": "Wohl über eine Million Gnus und hunderttausende Zebras und Gazellen wandern jedes Jahr durch Tansania und Kenia.",
   "Hobbiton": "Für den Film wurde das Dorf auf einer Schaffarm gebaut. Heute kann man die Hobbit-Höhlen besuchen.",
   "Glenfinnan-Viadukt": "Der Viadukt ist rund 380 m lang und hat 21 Bögen. Heute fährt hier ein Dampfzug mit Touristen.",
   "Dubrovnik": "Die Stadtmauer ist knapp 2 km lang, die Altstadt ist UNESCO-Welterbe.",
@@ -2990,7 +3860,71 @@
   "Antikythera": "Der „Mechanismus von Antikythera“ hat Zahnräder aus Bronze und berechnete die Bewegung von Sonne und Mond sowie Finsternisse. Etwas so Kompliziertes kennt man erst Jahrhunderte später wieder: aus mechanischen Uhren. Heute steht er im Nationalmuseum in Athen.",
   "Bell Labs": "Der Transistor ist der winzige Schalter in jedem Computer und Handy. In einem einzigen Chip stecken heute Milliarden davon. 1956 gab es dafür den Nobelpreis für Physik für Bardeen, Brattain und Shockley.",
   "Kawarau-Brücke": "Der Neuseeländer A. J. Hackett machte Bungee-Springen zum Geschäft, nachdem er 1987 vom Eiffelturm gesprungen war. Die Brücke ist rund 43 m hoch.",
-  "Gyeongbokgung": "Hier wurde um 1443 unter König Sejong die Schrift Hangul entwickelt. Sie hat nur 24 Grundbuchstaben; die Formen der Grundkonsonanten ahmen nach, wie Zunge, Mund, Zähne und Kehle beim Sprechen stehen. Der Hangul-Tag am 9. Oktober ist in Südkorea ein Feiertag."
+  "Gyeongbokgung": "Hier wurde um 1443 unter König Sejong die Schrift Hangul entwickelt. Sie hat nur 24 Grundbuchstaben; die Formen der Grundkonsonanten ahmen nach, wie Zunge, Mund, Zähne und Kehle beim Sprechen stehen. Der Hangul-Tag am 9. Oktober ist in Südkorea ein Feiertag.",
+  "Katmai-Nationalpark": "Bei der „Fat Bear Week“ treten Braunbären an, die sich für den Winter dick gefressen haben, vor allem mit Lachs. Große Männchen wiegen dann über 450 Kilogramm.",
+  "Gombe-Nationalpark": "Die Schimpansen angelten mit Grashalmen und Zweigen Termiten aus ihrem Bau. Bis dahin glaubten viele Forscher, nur Menschen könnten Werkzeuge herstellen. Goodall gab den Tieren Namen statt Nummern.",
+  "Gir-Nationalpark": "Um 1900 waren nur noch wenige Tiere übrig, bis der Fürst der Gegend sie schützte. 2025 zählte man in der Region wieder 891 Asiatische Löwen. Ihre Mähne ist kürzer als die der Löwen in Afrika.",
+  "Kaziranga-Nationalpark": "2022 zählte man hier 2613 Panzernashörner, weltweit waren es rund 4000. Anders als die meisten Nashörner haben sie nur ein Horn. Bei Hochwasser flüchten die Tiere auf höher gelegene Hügel.",
+  "Chobe-Nationalpark": "In der Trockenzeit kommen die Elefanten zum Trinken und Baden an den Fluss Chobe. Beim Schwimmen halten sie den Rüssel wie einen Schnorchel aus dem Wasser.",
+  "Ningaloo Reef": "Walhaie werden oft über zehn Meter lang, fressen aber fast nur winziges Plankton. Von März bis August kommen sie hierher, und Taucher dürfen mit Abstand neben ihnen schwimmen.",
+  "Boulders Beach": "1982 ließen sich hier zwei Pinguinpaare nieder, später wurden daraus zeitweise rund 3000 Vögel. Von Holzstegen aus kommt man ihnen bis auf wenige Meter nahe.",
+  "Jigokudani-Affenpark": "Die Japanmakaken kommen tagsüber aus dem Bergwald und kehren abends dorthin zurück. Jigokudani heißt „Höllental“, weil hier überall heißes Wasser und Dampf aus dem Boden kommen.",
+  "Churchill": "Im Herbst warten hier viele Eisbären darauf, dass die Hudson Bay zufriert. Aufdringliche Bären werden betäubt, eine Weile eingesperrt und dann wieder freigelassen.",
+  "Weihnachtsinsel": "Zu Beginn der Regenzeit, meist im Oktober oder November, verlassen die Krabben den Wald und laufen zur Küste, um sich fortzupflanzen. Den Zeitpunkt bestimmt auch der Mond.",
+  "Rottnest Island": "Willem de Vlamingh nannte die Insel deshalb „Rattennest“. Die Tiere heißen Quokkas, werden nur etwa so groß wie eine Katze und scheinen auf Fotos zu lächeln.",
+  "Ilha da Queimada Grande": "Die Insel-Lanzenotter lebt nur hier; Schätzungen gehen von 2000 bis 4000 Tieren aus. Als der Meeresspiegel nach der Eiszeit stieg, wurden ihre Vorfahren vom Festland abgeschnitten.",
+  "Big Major Cay": "Wie die Schweine auf die Insel kamen, weiß niemand sicher. Mal sollen Seeleute sie als Vorrat zurückgelassen haben, mal sollen sie sich von einem gesunkenen Schiff gerettet haben.",
+  "Bwindi-Nationalpark": "Bei der Zählung 2018 waren es im Gebiet 459 von weltweit 1063 Berggorillas. Forscher erkennen jedes Tier an den Falten über seiner Nase – sie sind so einmalig wie ein Fingerabdruck.",
+  "Kasanka-Nationalpark": "Von Oktober bis Dezember hängen in einem kleinen Waldstück bis zu zehn Millionen Palmenflughunde. Nach der Zahl der Tiere gilt das als größte Säugetierwanderung der Erde.",
+  "Xochimilco": "Axolotl bleiben ihr Leben lang eine Art Kaulquappe und können verlorene Beine nachwachsen lassen. In Aquarien und Laboren gibt es viele, in den Kanälen nur noch sehr wenige.",
+  "Mauritius": "Der Dodo konnte nicht fliegen und wurde rund 70 Zentimeter groß. Die letzte sichere Beobachtung stammt von 1662 – nur 64 Jahre, nachdem niederländische Seeleute auf der Insel gelandet waren.",
+  "Loch Ness": "Weltweit bekannt wurde „Nessie“ 1933 durch Zeitungsberichte. 2018 suchten Forscher im Wasser nach Erbgut: Von einem Reptil fanden sie keine Spur, dafür sehr viel von Aalen.",
+  "Ōkunoshima": "Bis 1945 stellte die Armee hier Giftgas her und hielt die Insel streng geheim. Die heutigen Kaninchen stammen wohl von wenigen Tieren ab, die eine Schule um 1970 aussetzte.",
+  "Nara-Park": "Die Sikahirsche galten früher als heilig; wer einen tötete, dem drohte bis ins 17. Jahrhundert die Todesstrafe. Heute nicken viele mit dem Kopf, um einen Hirschkeks zu bekommen.",
+  "Bahnhof Shibuya (Hachikō)": "Der Professor Hidesaburō Ueno starb 1925 bei der Arbeit. Sein Hund Hachikō kam bis zu seinem eigenen Tod 1935 immer wieder zum Bahnhof. Dort steht heute eine Statue von ihm.",
+  "Nome": "Rund 150 Hunde schafften das Mittel gegen Diphtherie in fünfeinhalb Tagen über 1085 Kilometer durch Eis und Sturm. Berühmt wurde Balto, der letzte Leithund; das längste Stück lief das Gespann von Togo.",
+  "Hameln": "Die Sage spielt im Jahr 1284; 130 Kinder sollen damals verschwunden sein. In den ältesten Berichten fehlen die Ratten noch, sie kamen erst im 16. Jahrhundert dazu.",
+  "Bremen": "Im Märchen der Brüder Grimm kommen die vier nie an: Sie verjagen Räuber aus einem Haus im Wald und bleiben einfach dort. Neben dem Rathaus stehen sie trotzdem, als Bronzefigur.",
+  "Punxsutawney": "Sieht „Phil“ seinen Schatten, soll der Winter noch sechs Wochen dauern. Das Fest gibt es seit 1887. Mit seinen Vorhersagen liegt das Tier allerdings öfter falsch als richtig.",
+  "Pier 39": "Erst kamen nur ein paar Tiere, bald waren es Hunderte, und die Boote mussten ausweichen. Der Rekord liegt bei rund 1700 Seelöwen im Jahr 2009.",
+  "Gibraltar": "Die Berberaffen klauen Touristen gern das Essen aus der Tasche. Eine Legende sagt: Solange Affen auf dem Felsen leben, bleibt er britisch. Winston Churchill ließ deshalb Nachschub holen.",
+  "Lop Buri": "Die Affen plünderten Taschen, Läden und sogar Autos. 2024 ließ die Stadt viele von ihnen einfangen und in große Gehege bringen.",
+  "Sepilok": "Die Station auf Borneo gibt es seit 1964. Viele der Tiere verloren ihre Mutter, als Wald abgeholzt wurde oder Wilderer kamen. Hier üben sie klettern und Futter suchen, bis sie allein zurechtkommen.",
+  "Pinnawala": "1975 fing es mit fünf verwaisten Elefantenkindern an. 2023 lebten hier 71 Tiere. 2021 kamen sogar Zwillinge zur Welt, was bei Elefanten sehr selten ist.",
+  "Phillip Island": "Zwergpinguine sind die kleinsten Pinguine der Welt, nur gut 30 Zentimeter groß. Rund 40.000 leben auf der Insel. Nach Sonnenuntergang kommen sie vom Fischen zurück zu ihren Höhlen.",
+  "Monkey Mia": "Alles begann damit, dass ein Fischer und seine Frau den Delfinen etwas von ihrem Fang abgaben. Heute füttern nur noch Ranger, und nur wenige ausgewählte Weibchen bekommen etwas.",
+  "Ball’s Pyramid": "Der Baumhummer ist eine bis zu 15 Zentimeter lange Gespenstschrecke. Auf der Nachbarinsel hatten ihn Ratten von einem gestrandeten Schiff ausgerottet. Auf dem Felsen überlebten nur ein paar Dutzend Tiere.",
+  "Whenua Hou": "1995 gab es nur noch 51 Kakapos. 2026 waren es nach einem Rekordjahr mit vielen Küken wieder 325, verteilt auf mehrere Inseln. Kakapos sind die schwersten Papageien der Welt.",
+  "Aldabra": "Eine neue Auswertung kommt auf rund 183.000 Tiere, das sind mehr, als das ganze Land Einwohner hat. Im 19. Jahrhundert waren sie fast ausgerottet, weil Seeleute sie als Proviant mitnahmen.",
+  "St. Helena": "Jonathan schlüpfte um 1832 und ist damit älter als das Telefon und die Glühbirne. Er ist fast blind und riecht nichts mehr, hört aber gut. Auf derselben Insel starb 1821 Napoleon.",
+  "Kreuzkap": "Zur Paarungszeit drängen sich hier Zehntausende Südafrikanische Seebären, der Lärm und der Gestank sind gewaltig. Seinen Namen hat das Kap von einem Steinkreuz, das ein portugiesischer Seefahrer 1486 aufstellte.",
+  "Natronsee": "Bis zu drei von vier Zwergflamingos kommen hier zur Welt. Das laugenhafte Wasser hält Raubtiere fern. Ihre rosa Farbe bekommen die Vögel von winzigen Lebewesen in ihrem Futter.",
+  "Harar": "Die Tüpfelhyänen holen sich das Fleisch vom Stöckchen, manchmal sogar aus dem Mund des Fütterers. Nachts laufen sie durch die Gassen und fressen Abfälle – die Stadt lebt seit Jahrhunderten mit ihnen.",
+  "Pantanal": "Jaguare schwimmen gut und jagen hier sogar Kaimane. Das Feuchtgebiet ist fast halb so groß wie Deutschland und gilt als das größte tropische der Erde.",
+  "Halbinsel Valdés": "Der Trick ist riskant: Der Orca muss danach zurück ins Wasser robben. Die Jungen lernen ihn von den erwachsenen Tieren. In den Buchten bringen außerdem Südkaper ihre Kälber zur Welt, das sind große Bartenwale.",
+  "Tortuguero": "In ganz Amerika gibt es keinen wichtigeren Brutplatz für diese Art. Ob aus einem Ei ein Männchen oder ein Weibchen schlüpft, entscheidet die Wärme des Sandes: Ist es warm, werden es Weibchen.",
+  "San-Ignacio-Lagune": "Die Wale schwimmen dafür Tausende Kilometer aus dem hohen Norden hierher. Manche Mütter schieben ihre Kälber neugierig an die Boote – obwohl Walfänger sie hier im 19. Jahrhundert fast ausgerottet hätten.",
+  "Stingray City": "Früher putzten Fischer hier ihren Fang und warfen die Reste ins Wasser. So lernten die Rochen: Motorengeräusch bedeutet Futter. Heute kommen sie von selbst zu den Ausflugsbooten.",
+  "Hemingway-Haus": "Hier wohnte Ernest Hemingway. Ein Kapitän soll ihm die erste Katze mit sechs Zehen geschenkt haben. Als 2017 ein Hurrikan über die Insel zog, blieben Mitarbeiter im Haus – alle Katzen überlebten.",
+  "Heimaey": "Im August und September verlassen die Jungvögel nachts ihre Höhlen und fliegen statt zum Mond zu den Lichtern der Stadt. 2024 wurden über 4200 gerettet. 1973 begrub ein Vulkan einen Teil des Ortes.",
+  "Camargue": "Die berittenen Hirten heißen Gardians und treiben auf ihren weißen Pferden die Rinder. Die Camargue ist einer der wenigen Orte in Europa, an denen Flamingos in großer Zahl brüten.",
+  "Lipica": "Es wurde 1580 gegründet, um Pferde für den Hof der Habsburger zu züchten. Lipizzaner kommen dunkel zur Welt und werden meist erst mit sechs bis zehn Jahren weiß.",
+  "Großer St. Bernhard": "Der berühmteste Bernhardiner hieß Barry und soll nach 1800 über 40 Menschen gerettet haben. Das Schnapsfässchen am Hals ist wohl eine Legende. Barry steht heute ausgestopft im Museum in Bern.",
+  "Sable Island": "Rund 400 bis 500 Pferde leben hier ohne Zäune und ohne Ställe. Vor der gut 40 Kilometer langen Insel sanken mehr als 350 Schiffe, deshalb heißt sie auch „Friedhof des Atlantiks“.",
+  "Bohol": "Jedes Auge eines Koboldmakis ist etwa so groß wie sein Gehirn, lässt sich aber nicht bewegen. Dafür kann das Tier den Kopf fast ganz nach hinten drehen. Bekannt ist Bohol auch für die Chocolate Hills.",
+  "Karni-Mata-Tempel": "Die Gläubigen halten die Ratten für wiedergeborene Menschen aus der Familie der Göttin. Besucher gehen barfuß. Eine der seltenen weißen Ratten zu sehen, soll großes Glück bringen.",
+  "Hustai-Nationalpark": "Überlebt hatten diese Wildpferde nur in Zoos und Tierparks. 1992 kamen die ersten per Flugzeug zurück in ihre Heimat, heute sind es im Park mehrere Hundert.",
+  "Wrangelinsel": "Die letzten Mammuts starben hier erst vor rund 4000 Jahren aus. Heute graben auf der Insel besonders viele Eisbärinnen ihre Höhlen, um darin ihre Jungen zu bekommen.",
+  "Tower of London": "So will es eine Legende. Ein eigener Rabenmeister kümmert sich um die Vögel, und zur Sicherheit hält man immer ein paar mehr als sechs.",
+  "Helgoland": "Beim „Lummensprung“ im Juni stürzen sich die etwa drei Wochen alten Trottellummen rund 40 Meter hinunter. Die Eltern rufen sie zu sich aufs Wasser. Weil die Küken leicht und gut gepolstert sind, geht das meist gut.",
+  "Krokodilteich von Paga": "Der Legende nach führte ein Krokodil einst einen verdurstenden Mann zu diesem Teich. Seitdem darf hier niemand ein Krokodil töten.",
+  "Hacienda Nápoles": "1981 holte Pablo Escobar vier Flusspferde in seinen Privatzoo. Nach seinem Tod 1993 kümmerte sich niemand um sie. Inzwischen leben in der Gegend rund 200.",
+  "Congress Avenue Bridge": "Es ist die größte Fledermauskolonie in einer Stadt. An Sommerabenden fliegen die Tiere wie eine dunkle Wolke los, um Insekten zu fangen. Sie hängen in schmalen Spalten im Beton.",
+  "Schlangenhöhlen von Narcisse": "Im Frühjahr kommen die Strumpfbandnattern fast alle auf einmal heraus, um sich zu paaren. Für Menschen sind sie harmlos. Damit sie nicht überfahren werden, gibt es Tunnel unter der Straße.",
+  "Zakynthos": "Die Bucht im Süden der Insel ist seit 1999 Meeres-Nationalpark, denn hier brüten Unechte Karettschildkröten. Nachts sind die Brutstrände gesperrt, damit Licht und Lärm die Tiere nicht verwirren.",
+  "Van": "Ein Auge ist dann blau, das andere bernsteingelb. Anders als die meisten Katzen sollen sie gern schwimmen. Eine Universität in der Stadt züchtet sie, damit sie nicht verschwinden.",
+  "Bubastis": "Die Göttin hieß Bastet. Zu ihrem Fest sollen bis zu 700.000 Menschen gekommen sein, schrieb der Grieche Herodot. Auf dem Friedhof der Stadt wurden viele Katzenmumien bestattet.",
+  "Falkenklinik Abu Dhabi": "Seit 1999 werden hier Falken untersucht und operiert, rund 11.000 im Jahr. Gebrochene Federn ersetzen die Ärzte durch passende Ersatzfedern. Viele Falken haben sogar einen eigenen Reisepass."
  },
  "also": {
   "Longyearbyen": "superstaedte",
@@ -3055,6 +3989,62 @@
    [
     "von 1876 bis 1884 sein erstes Laboratorium und leistete wesentlichen Arbeiten zu Erfindung",
     "ab 1876 sein berühmtes Forschungslabor und leistete wesentliche Arbeiten zur Erfindung"
+   ]
+  ],
+  "Kaziranga-Nationalpark": [
+   [
+    "beherbergt über 70 % des weltweiten Gesamtbestands",
+    "beherbergt den größten Teil des weltweiten Bestands"
+   ]
+  ],
+  "Kasanka-Nationalpark": [
+   [
+    "der kleinste Nationalpark des Landes",
+    "einer der kleinsten Nationalparks des Landes"
+   ]
+  ],
+  "Pantanal": [
+   [
+    "Biosphärenreservat.Das",
+    "Biosphärenreservat. Das"
+   ]
+  ],
+  "Mauritius": [
+   [
+    "ein etwa einen Meter großer flugunfähiger",
+    "ein etwa 70 Zentimeter großer flugunfähiger"
+   ]
+  ],
+  "Wolong": [
+   [
+    "ist ein, zum Schutz",
+    "ist ein zum Schutz"
+   ]
+  ],
+  "Hameln": [
+   [
+    "verbreiteten Version, soll",
+    "verbreiteten Version soll"
+   ]
+  ],
+  "Halbinsel Valdés": [
+   [
+    "derer größter",
+    "deren größter"
+   ]
+  ],
+  "Hustai-Nationalpark": [
+   [
+    " Er wurde im Jahr 2003 ausgewiesen.",
+    ""
+   ],
+   [
+    "Der Nationalpark Chustain Nuruu ist",
+    "Der Hustai-Nationalpark (auch Chustain Nuruu) ist"
+   ],
+   [
+    "der sich 100 Kilometer",
+    "der etwa 100 Kilometer"
    ]
   ]
  },
@@ -3688,7 +4678,16 @@
  },
  "info_text": {
   "Hobbiton": "Hobbiton ist ein Filmset auf einer Schaffarm bei Matamata auf der Nordinsel Neuseelands. Hier wurden Szenen für „Der Herr der Ringe“ und „Der Hobbit“ gedreht. Heute kann man das Auenland mit seinen runden Hobbit-Türen besichtigen.",
-  "Kawarau-Brücke": "Die Kawarau-Brücke ist eine alte Hängebrücke über den Kawarau-Fluss bei Queenstown auf der Südinsel Neuseelands. Sie wurde 1880 gebaut. Hier eröffnete 1988 die erste dauerhafte kommerzielle Bungee-Anlage der Welt."
+  "Kawarau-Brücke": "Die Kawarau-Brücke ist eine alte Hängebrücke über den Kawarau-Fluss bei Queenstown auf der Südinsel Neuseelands. Sie wurde 1880 gebaut. Hier eröffnete 1988 die erste dauerhafte kommerzielle Bungee-Anlage der Welt.",
+  "Big Major Cay": "Big Major Cay ist eine unbewohnte Insel der Exuma-Kette auf den Bahamas, gleich neben der bewohnten Insel Staniel Cay. Bekannt ist sie für ihre halbwilden Schweine, die am „Pig Beach“ leben und zu den Booten schwimmen. Einwohner der Nachbarinseln und Touristen füttern sie.",
+  "Pinnawala": "Das Elefantenwaisenhaus Pinnawala liegt im Hügelland zwischen Colombo und Kandy in Sri Lanka. Es wurde 1975 von der Naturschutzbehörde gegründet, um verwaiste Elefantenkinder aus der Wildnis aufzuziehen. Später wurden dort auch Elefanten gezüchtet.",
+  "San-Ignacio-Lagune": "Die Laguna San Ignacio ist eine Lagune an der Pazifikküste der mexikanischen Halbinsel Niederkalifornien. Im Winter kommen Grauwale hierher, um sich zu paaren und ihre Kälber zur Welt zu bringen. Die Lagune gehört zum Schutzgebiet El Vizcaíno, das seit 1993 UNESCO-Weltnaturerbe ist.",
+  "Stingray City": "Stingray City besteht aus mehreren flachen Sandbänken im North Sound, einer großen Bucht der Insel Grand Cayman in der Karibik. Hier sammeln sich viele Amerikanische Stechrochen. Besucher können im hüfthohen Wasser neben ihnen stehen oder mit ihnen tauchen.",
+  "Krokodilteich von Paga": "Paga ist ein Ort im Norden Ghanas an der Grenze zu Burkina Faso. In seinen Teichen leben Westafrikanische Krokodile, die den Einwohnern als heilig gelten und an Menschen gewöhnt sind. Der Hauptteich ist ein beliebtes Ausflugsziel.",
+  "Hacienda Nápoles": "Die Hacienda Nápoles liegt bei Puerto Triunfo in Kolumbien, zwischen Medellín und Bogotá. Der Drogenboss Pablo Escobar ließ das Landgut mit einem Privatzoo ausbauen. Heute ist es ein Freizeitpark mit Tieren. Die Nachkommen der entlaufenen Flusspferde leben am Río Magdalena und seinen Nebenflüssen.",
+  "Congress Avenue Bridge": "Die Ann W. Richards Congress Avenue Bridge überquert den Lady Bird Lake in Austin, der Hauptstadt von Texas. Unter ihrer Fahrbahn lebt eine Kolonie Mexikanischer Bulldoggfledermäuse. Im Frühjahr kommen vor allem trächtige Weibchen, im Sommer ziehen sie hier ihre Jungen auf.",
+  "Schlangenhöhlen von Narcisse": "Die Schlangenhöhlen von Narcisse liegen in der kanadischen Provinz Manitoba, rund 130 Kilometer nördlich von Winnipeg. In Spalten im Kalkstein überwintern dort Strumpfbandnattern, geschützt vor dem strengen Frost. Es gilt als die größte Ansammlung dieser Schlangen auf der Welt.",
+  "Falkenklinik Abu Dhabi": "Das Abu Dhabi Falcon Hospital ist eine Tierklinik für Falken bei Abu Dhabi in den Vereinigten Arabischen Emiraten. Es wurde 1999 eröffnet. Die Falkenjagd hat in der Region eine lange Tradition. Besucher können bei einer Führung zusehen, wie die Vögel behandelt werden."
  },
  "inventions": {
   "Gyeongbokgung": "der Palast, in dem im 15. Jahrhundert unter König Sejong die Schrift Hangul entwickelt wurde"
@@ -3705,12 +4704,51 @@
   "Antikythera": "Marsyas",
   "Roslin-Institut": "Maltesedog",
   "Villa Griffone": "Paolo Carboni",
-  "Annonay": "Romanet & Cie., Paris"
+  "Annonay": "Romanet & Cie., Paris",
+  "Congress Avenue Bridge": "Peter Potrowl",
+  "Großer St. Bernhard": "Sloberdog",
+  "Big Major Cay": "Angieal24"
  },
  "wiki_other": {
   "Kawarau-Brücke": [
    "en",
    "Kawarau Gorge Suspension Bridge"
+  ],
+  "Big Major Cay": [
+   "en",
+   "Pig Beach"
+  ],
+  "Pinnawala": [
+   "en",
+   "Pinnawala Elephant Orphanage"
+  ],
+  "San-Ignacio-Lagune": [
+   "en",
+   "San Ignacio Lagoon"
+  ],
+  "Stingray City": [
+   "en",
+   "Stingray City, Grand Cayman"
+  ],
+  "Krokodilteich von Paga": [
+   "en",
+   "Paga Crocodile Pond"
+  ],
+  "Hacienda Nápoles": [
+   "en",
+   "Hacienda Nápoles"
+  ],
+  "Congress Avenue Bridge": [
+   "en",
+   "Ann W. Richards Congress Avenue Bridge"
+  ],
+  "Schlangenhöhlen von Narcisse": [
+   "en",
+   "Narcisse Snake Dens"
+  ],
+  "Falkenklinik Abu Dhabi": [
+   "en",
+   "Abu Dhabi Falcon Hospital"
   ]
  },
  "ask": {
@@ -3803,5 +4841,21 @@
   "Abtei Cluny": "die Abtei, deren Kirche bis zum Bau des Petersdoms die größte der Christenheit war",
   "Jama Masjid": "die Jama Masjid, die Großmogul Shah Jahan bis 1656 bauen ließ",
   "Pella": "die Geburtsstadt Alexanders des Großen"
+ },
+ "animals": {
+  "Galápagos-Inseln": "",
+  "Zavodovski": "",
+  "Madagaskar": "",
+  "Komodo": "",
+  "Monarchfalter-Reservat": "",
+  "Wolong": "",
+  "Serengeti-Nationalpark": "",
+  "Białowieża": "",
+  "Katmai-Nationalpark": "der Nationalpark, für den Menschen im Internet jeden Herbst den dicksten Bären wählen",
+  "Gombe-Nationalpark": "der Wald, in dem Jane Goodall ab 1960 beobachtete, wie Schimpansen Werkzeuge benutzen",
+  "Gir-Nationalpark": "der Trockenwald, in dem die letzten wilden Löwen Asiens überlebten",
+  "Kaziranga-Nationalpark": "der Nationalpark, in dem weit über die Hälfte aller Panzernashörner lebt",
+  "Chobe-Nationalpark": "der Nationalpark, der für seine riesigen Elefantenherden berühmt ist, die sogar durch einen Grenzfluss schwimmen",
+  "Ningaloo Reef": "das küstennahe Riff, an dem jedes Jahr Walhaie auftauchen, die größten Fische der Welt"
  }
 }

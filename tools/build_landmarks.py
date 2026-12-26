@@ -24,6 +24,7 @@ CATEGORIES = [
     {'id': 'geschichte', 'name': 'Schauplätze der Geschichte', 'icon': '📜', 'riddle': True},
     {'id': 'superstaedte', 'name': 'Superlativ-Städte', 'icon': '🏙️', 'riddle': True},
     {'id': 'lebewesen', 'name': 'Tiere und Pflanzen', 'icon': '🐧', 'riddle': True},
+    {'id': 'tiere', 'name': 'Wo Tiere das Sagen haben', 'icon': '🐾', 'riddle': True},
     {'id': 'filmorte', 'name': 'Filmschauplätze', 'icon': '🎬', 'riddle': True},
     {'id': 'erfindungen', 'name': 'Erfindungen', 'icon': '💡', 'riddle': True},
 ]
@@ -303,6 +304,15 @@ def main():
     missing = set(inv) - {e['name'] for e in picked.values()}
     if missing:
         print('Erfindungsorte nicht gefunden:', missing)
+    ani = man.get('animals', {})  # bekannte Orte, die auch bei „Wo Tiere das Sagen haben“ mitspielen (leer: Rätselfrage gibt es schon)
+    for e in picked.values():
+        if e['name'] in ani:
+            e['cats'] = e['cats'] + ['tiere']
+            if ani[e['name']]:
+                e.setdefault('q', ani[e['name']])
+    missing = set(ani) - {e['name'] for e in picked.values()}
+    if missing:
+        print('Tierorte nicht gefunden:', missing)
     for e in picked.values():
         e.update(man.get('patch', {}).get(e['name'], {}))
         if e['name'] in man.get('photos', {}):  # Titelbild war eine Landkarte o. Ä.

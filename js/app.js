@@ -504,7 +504,7 @@
   }
 
   /* Extremorte werden als Rätsel gefragt („Wo ist … der höchste Berg der Erde?“), der Name kommt erst beim Auflösen.
-     Nur wenn eine Rätsel-Kategorie (Extremorte, Schauplätze der Geschichte, Superlativ-Städte, Tiere und Pflanzen, Filmschauplätze, Erfindungen) mitspielt, zu der der Ort gehört;
+     Nur wenn eine Rätsel-Kategorie (Extremorte, Schauplätze der Geschichte, Superlativ-Städte, Tiere und Pflanzen, Wo Tiere das Sagen haben, Filmschauplätze, Erfindungen) mitspielt, zu der der Ort gehört;
      sonst heißt Mount Everest einfach Mount Everest. */
   const RIDDLE = new Set(CATS.filter((c) => c.riddle).map((c) => c.id));
   const qOf = (l) => (l.q && S.game && l.cats.some((c) => RIDDLE.has(c) && S.game.options.categories.includes(c)) ? l.q : null);
