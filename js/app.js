@@ -145,11 +145,13 @@
     if (!o || !o.regions || o.regions.length === L.REGIONS.length) return fitWorld();
     // Hawaii & Co. liegen jenseits der Datumsgrenze: sind solche Orte im Spiel, die ganze Welt zeigen
     if (o.regions.includes('oz') && LM.some((l, i) => REG[i] === 'oz' && l.lon < -100 && l.cats.some((c) => o.categories.includes(c)))) return fitWorld();
-    const key = o.regions.join(',');
+    // die Bouvetinsel (bei „Afrika“) weit im Süden nur, wenn sie mitspielt – sonst wäre die Karte unnötig weit
+    const south = o.categories.includes('extremorte');
+    const key = o.regions.join(',') + south;
     if (S.homeKey !== key) {
       S.homeKey = key;
       // alle Orte der Kontinente (nicht nur der gewählten Kategorien: verrät nichts); Hawaii/Samoa nicht (liegen jenseits der Datumsgrenze)
-      S.homePts = LM.filter((l, i) => o.regions.includes(REG[i]) && !(REG[i] === 'oz' && l.lon < -100)).map((l) => project(l.lat, l.lon));
+      S.homePts = LM.filter((l, i) => o.regions.includes(REG[i]) && !(REG[i] === 'oz' && l.lon < -100) && (south || !(REG[i] === 'af' && l.lat < -40))).map((l) => project(l.lat, l.lon));
     }
     if (!S.homePts.length) return fitWorld();
     const v = viewFor(S.homePts);
@@ -504,7 +506,7 @@
   }
 
   /* Extremorte werden als Rätsel gefragt („Wo ist … der höchste Berg der Erde?“), der Name kommt erst beim Auflösen.
-     Nur wenn eine Rätsel-Kategorie (Extremorte, Schauplätze der Geschichte, Superlativ-Städte, Tiere und Pflanzen, Wo Tiere das Sagen haben, Filmschauplätze, Erfindungen) mitspielt, zu der der Ort gehört;
+     Nur wenn eine Rätsel-Kategorie (Extremorte, Schauplätze der Geschichte, Superlativ-Städte, Tiere und Pflanzen, Wo Tiere das Sagen haben, Ursprung, Ureinwohner, Filmschauplätze, Erfindungen) mitspielt, zu der der Ort gehört;
      sonst heißt Mount Everest einfach Mount Everest. */
   const RIDDLE = new Set(CATS.filter((c) => c.riddle).map((c) => c.id));
   const qOf = (l) => (l.q && S.game && l.cats.some((c) => RIDDLE.has(c) && S.game.options.categories.includes(c)) ? l.q : null);

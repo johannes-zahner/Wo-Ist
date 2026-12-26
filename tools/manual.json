@@ -3083,6 +3083,1267 @@
    "lon": 54.699,
    "fame": 60,
    "q": "das wohl größte Krankenhaus der Welt für Falken"
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Ban Non Wat (Haushuhn)",
+   "dewiki": "Haushuhn",
+   "iso": "TH",
+   "country": "Thailand",
+   "lat": 15.27,
+   "lon": 102.27,
+   "fame": 30,
+   "q": "die Gegend, aus der die ältesten sicher erkannten Haushühner stammen",
+   "r": 150
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Zypern (Hauskatze)",
+   "dewiki": "Hauskatze",
+   "iso": "CY",
+   "country": "Zypern",
+   "lat": 35.05,
+   "lon": 33.2,
+   "fame": 110,
+   "q": "die Insel, auf der schon vor rund 9500 Jahren ein Mensch neben einer Katze begraben wurde"
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Bonn-Oberkassel (Haushund)",
+   "dewiki": "Doppelgrab von Oberkassel",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 50.7144,
+   "lon": 7.1746,
+   "fame": 60,
+   "q": "der Ort, an dem vor rund 14.000 Jahren zwei Menschen mit ihrem Hund begraben wurden"
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Wolga-Don-Steppe (Hauspferd)",
+   "dewiki": "Hauspferd",
+   "iso": "RU",
+   "country": "Russland",
+   "lat": 48.3,
+   "lon": 44.5,
+   "fame": 60,
+   "q": "die Steppe zwischen zwei großen Flüssen, aus der die heutigen Hauspferde stammen",
+   "r": 280
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Horn von Afrika (Hausesel)",
+   "dewiki": "Hausesel",
+   "iso": "ET",
+   "country": "Äthiopien u. a.",
+   "lat": 10.0,
+   "lon": 43.5,
+   "fame": 60,
+   "q": "die Gegend, in der Menschen vor rund 7000 Jahren wohl zuerst Esel zähmten",
+   "r": 850
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Mittlerer Euphrat (Hausrind)",
+   "dewiki": "Hausrind",
+   "iso": "SY",
+   "country": "Syrien u. a.",
+   "lat": 36.65,
+   "lon": 38.2,
+   "fame": 60,
+   "q": "die Flusslandschaft, in der vor über 10.000 Jahren aus wilden Auerochsen die ersten Hausrinder wurden",
+   "r": 130
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Mehrgarh (Zebu)",
+   "dewiki": "Zebu",
+   "iso": "PK",
+   "country": "Pakistan",
+   "lat": 29.4058,
+   "lon": 67.5986,
+   "fame": 30,
+   "q": "das Steinzeitdorf, bei dem Menschen wohl zuerst Rinder mit Buckel hielten",
+   "r": 100
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Aşıklı Höyük (Hausschaf)",
+   "dewiki": "Hausschaf",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 38.3492,
+   "lon": 34.2297,
+   "fame": 30,
+   "q": "das Steinzeitdorf, in dem Menschen vor rund 10.000 Jahren von der Jagd zur Schafhaltung wechselten",
+   "r": 100
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Ganj Dareh (Hausziege)",
+   "dewiki": "Hausziege",
+   "iso": "IR",
+   "country": "Iran",
+   "lat": 34.27,
+   "lon": 47.48,
+   "fame": 30,
+   "q": "der Fundort im Zagrosgebirge, an dem Menschen schon vor 10.000 Jahren Ziegen hielten",
+   "r": 100
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Çayönü (Hausschwein)",
+   "dewiki": "Hausschwein",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 38.2181,
+   "lon": 39.7256,
+   "fame": 30,
+   "q": "das Steinzeitdorf am oberen Tigris, in dem aus Wildschweinen langsam Hausschweine wurden",
+   "r": 100
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Hochland von Junín (Alpaka)",
+   "dewiki": "Alpaka",
+   "iso": "PE",
+   "country": "Peru",
+   "lat": -11.1,
+   "lon": -76.0,
+   "fame": 60,
+   "q": "das Hochland, in dem Jäger vor 6000 bis 7000 Jahren begannen, Alpakas zu züchten",
+   "r": 120
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Zentrale Anden (Meerschweinchen)",
+   "dewiki": "Hausmeerschweinchen",
+   "iso": "PE",
+   "country": "Peru",
+   "lat": -13.5,
+   "lon": -73.0,
+   "fame": 60,
+   "q": "der mittlere Teil des längsten Gebirges der Erde, aus dem unsere Meerschweinchen stammen",
+   "r": 250
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Hochland von Mexiko (Truthahn)",
+   "dewiki": "Truthuhn",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 19.3,
+   "lon": -98.8,
+   "fame": 60,
+   "q": "die Heimat des Truthahns, den schon die Azteken züchteten",
+   "r": 300
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Aleppo (Goldhamster)",
+   "dewiki": "Syrischer Goldhamster",
+   "iso": "SY",
+   "country": "Syrien",
+   "lat": 36.2,
+   "lon": 37.16,
+   "fame": 110,
+   "q": "die Stadt, bei der 1930 die Vorfahren fast aller Goldhamster im Kinderzimmer gefangen wurden",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Unterer Jangtse (Goldfisch)",
+   "dewiki": "Goldfisch",
+   "iso": "CN",
+   "country": "China",
+   "lat": 30.6,
+   "lon": 120.3,
+   "fame": 60,
+   "q": "die Flussgegend, in der Menschen vor rund 1000 Jahren aus grauen Karauschen Goldfische züchteten",
+   "r": 200
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Outback (Wellensittich)",
+   "dewiki": "Wellensittich",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -24.0,
+   "lon": 134.0,
+   "fame": 60,
+   "q": "das trockene Buschland, durch das wilde Wellensittiche in riesigen Schwärmen ziehen",
+   "r": 900
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Kanarische Inseln (Kanarienvogel)",
+   "dewiki": "Kanarienvogel",
+   "iso": "ES",
+   "country": "Spanien",
+   "lat": 28.3,
+   "lon": -15.8,
+   "fame": 110,
+   "q": "die Inselgruppe, nach der ein gelber Singvogel heißt",
+   "r": 200
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Henan (Seidenraupe)",
+   "dewiki": "Seidenspinner",
+   "iso": "CN",
+   "country": "China",
+   "lat": 34.7,
+   "lon": 113.3,
+   "fame": 60,
+   "q": "die Gegend am Gelben Fluss, in der Menschen schon vor über 5000 Jahren Seide herstellten",
+   "r": 250
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Südostarabien (Dromedar)",
+   "dewiki": "Dromedar",
+   "iso": "AE",
+   "country": "Vereinigte Arabische Emirate u. a.",
+   "lat": 23.3,
+   "lon": 55.6,
+   "fame": 60,
+   "q": "die heiße Küstengegend, in der Menschen vor rund 3000 Jahren Dromedare zähmten",
+   "r": 300
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Iberische Halbinsel (Kaninchen)",
+   "dewiki": "Wildkaninchen",
+   "iso": "ES",
+   "country": "Spanien u. a.",
+   "lat": 40.2,
+   "lon": -4.3,
+   "fame": 110,
+   "q": "die Halbinsel, auf der nach der Eiszeit die meisten Wildkaninchen Europas lebten"
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Südliche Anden von Peru (Kartoffel)",
+   "dewiki": "Kartoffel",
+   "iso": "PE",
+   "country": "Peru",
+   "lat": -14.9,
+   "lon": -70.6,
+   "fame": 60,
+   "q": "das Bergland nahe einem hochgelegenen See, aus dem die Kartoffel stammt",
+   "r": 220
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Tehuacán-Tal (Tomate)",
+   "dewiki": "Tomate",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 18.46,
+   "lon": -97.39,
+   "fame": 60,
+   "q": "die Gegend, in der wohl aus kleinen Wildfrüchten die großen Tomaten gezüchtet wurden",
+   "r": 250
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Balsas-Tal (Mais)",
+   "dewiki": "Mais",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 18.2,
+   "lon": -99.8,
+   "fame": 60,
+   "q": "das Flusstal, in dem Menschen aus einem Wildgras den Mais züchteten",
+   "r": 170
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Santa Ana-La Florida (Kakao)",
+   "dewiki": "Kakaobaum",
+   "iso": "EC",
+   "country": "Ecuador",
+   "lat": -4.67,
+   "lon": -79.13,
+   "fame": 30,
+   "q": "der Fundort der ältesten Spuren von Kakao, rund 5300 Jahre alt",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Kaffa (Kaffee)",
+   "dewiki": "Arabica-Kaffee",
+   "iso": "ET",
+   "country": "Äthiopien",
+   "lat": 7.3,
+   "lon": 36.2,
+   "fame": 60,
+   "q": "das Bergland, in dessen Wäldern der Kaffee noch wild wächst",
+   "r": 120
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Yunnan (Tee)",
+   "dewiki": "Teestrauch",
+   "iso": "CN",
+   "country": "China",
+   "lat": 23.0,
+   "lon": 100.8,
+   "fame": 60,
+   "q": "das Bergland, in dem uralte wilde Teebäume wachsen",
+   "r": 260
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Shangshan (Reis)",
+   "dewiki": "Reis",
+   "iso": "CN",
+   "country": "China",
+   "lat": 29.45,
+   "lon": 119.97,
+   "fame": 30,
+   "q": "die Gegend, in der Menschen vor rund 10.000 Jahren begannen, Reis anzubauen",
+   "r": 180
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Karacadağ (Einkorn-Weizen)",
+   "dewiki": "Einkorn",
+   "iso": "TR",
+   "country": "Türkei",
+   "lat": 37.75,
+   "lon": 39.83,
+   "fame": 30,
+   "q": "der erloschene Vulkan, an dessen Hängen wohl der erste Weizen gezüchtet wurde",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Almaty (Apfel)",
+   "dewiki": "Asiatischer Wildapfel",
+   "iso": "KZ",
+   "country": "Kasachstan",
+   "lat": 43.1,
+   "lon": 77.1,
+   "fame": 60,
+   "q": "die Stadt am Hochgebirge, in deren Umgebung die Vorfahren unserer Äpfel wild wachsen",
+   "r": 150
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Kuk (Banane)",
+   "dewiki": "Bananen",
+   "iso": "PG",
+   "country": "Papua-Neuguinea",
+   "lat": -5.783,
+   "lon": 144.333,
+   "fame": 30,
+   "q": "das Sumpfgebiet im Hochland einer großen Insel, in dem Menschen schon vor rund 7000 Jahren Bananen anbauten",
+   "r": 150
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Südliches Bolivien (Erdnuss)",
+   "dewiki": "Erdnuss",
+   "iso": "BO",
+   "country": "Bolivien",
+   "lat": -21.5,
+   "lon": -63.8,
+   "fame": 60,
+   "q": "die Gegend am Fuß der Anden, aus der die Erdnuss stammt",
+   "r": 220
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Paraná-Becken (Ananas)",
+   "dewiki": "Ananas",
+   "iso": "PY",
+   "country": "Paraguay u. a.",
+   "lat": -24.5,
+   "lon": -55.0,
+   "fame": 60,
+   "q": "das große Flussgebiet, aus dem die Ananas wohl stammt",
+   "r": 500
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Papantla (Vanille)",
+   "dewiki": "Gewürzvanille",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 20.447,
+   "lon": -97.32,
+   "fame": 60,
+   "q": "die Stadt der Totonaken, in deren Umgebung die Vanille zu Hause ist",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Kordofan (Wassermelone)",
+   "dewiki": "Wassermelone",
+   "iso": "SD",
+   "country": "Sudan",
+   "lat": 13.0,
+   "lon": 30.0,
+   "fame": 60,
+   "q": "die trockene Gegend, in der wohl die nächste wilde Verwandte der Wassermelone wächst",
+   "r": 280
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Mississippi-Tal (Sonnenblume)",
+   "dewiki": "Sonnenblume",
+   "iso": "US",
+   "country": "USA",
+   "lat": 36.5,
+   "lon": -88.5,
+   "fame": 60,
+   "q": "das große Flussgebiet, in dem Ureinwohner vor über 4000 Jahren Sonnenblumen züchteten",
+   "r": 450
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Yichang (Kiwi)",
+   "dewiki": "Kiwifrucht",
+   "iso": "CN",
+   "country": "China",
+   "lat": 30.7,
+   "lon": 111.29,
+   "fame": 60,
+   "q": "die Stadt am Jangtse, von der die Kerne der ersten neuseeländischen Kiwis kamen",
+   "r": 100
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Plougastel (Erdbeere)",
+   "dewiki": "Gartenerdbeere",
+   "iso": "FR",
+   "country": "Frankreich",
+   "lat": 48.373,
+   "lon": -4.37,
+   "fame": 60,
+   "q": "die Gegend am Atlantik, in der um 1750 unsere große Gartenerdbeere entstand",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Afghanistan (Karotte)",
+   "dewiki": "Karotte",
+   "iso": "AF",
+   "country": "Afghanistan",
+   "lat": 34.5,
+   "lon": 66.0,
+   "fame": 60,
+   "q": "das Bergland, aus dem die ersten Zuchtkarotten kamen – sie waren lila und gelb",
+   "r": 400
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Malabarküste (Pfeffer)",
+   "dewiki": "Pfefferstrauch",
+   "iso": "IN",
+   "country": "Indien",
+   "lat": 10.5,
+   "lon": 76.2,
+   "fame": 60,
+   "q": "die tropische Küste, von der der Pfeffer stammt",
+   "line": [
+    [
+     12.5,
+     75.0
+    ],
+    [
+     11.25,
+     75.8
+    ],
+    [
+     10.0,
+     76.4
+    ],
+    [
+     8.7,
+     76.9
+    ]
+   ]
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Banda-Inseln (Muskatnuss)",
+   "dewiki": "Banda-Inseln",
+   "iso": "ID",
+   "country": "Indonesien",
+   "lat": -4.53,
+   "lon": 129.9,
+   "fame": 60,
+   "q": "die winzigen Vulkaninseln, auf denen früher als einzigem Ort der Welt Muskatnüsse wuchsen",
+   "r": 20
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Gympie (Macadamia)",
+   "dewiki": "Macadamia",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -26.19,
+   "lon": 152.66,
+   "fame": 30,
+   "q": "die Gegend, aus der die meisten angebauten Macadamia-Bäume der Welt stammen",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Gadachrili Gora (Weinrebe)",
+   "dewiki": "Edle Weinrebe",
+   "iso": "GE",
+   "country": "Georgien",
+   "lat": 41.39,
+   "lon": 44.82,
+   "fame": 30,
+   "q": "die Gegend südlich des Kaukasus, in der schon vor rund 8000 Jahren Wein gemacht wurde",
+   "r": 100
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Sri Lanka (Zimt)",
+   "dewiki": "Ceylon-Zimtbaum",
+   "iso": "LK",
+   "country": "Sri Lanka",
+   "lat": 7.4,
+   "lon": 80.7,
+   "fame": 110,
+   "q": "die tropische Insel, von der der echte Zimt kommt"
+  },
+  {
+   "cats": [
+    "ursprung"
+   ],
+   "name": "Barbados (Grapefruit)",
+   "dewiki": "Grapefruit",
+   "iso": "BB",
+   "country": "Barbados",
+   "lat": 13.17,
+   "lon": -59.55,
+   "fame": 60,
+   "q": "die Karibikinsel, auf der im 18. Jahrhundert die Grapefruit entstand",
+   "r": 14
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Hallstatt (Kelten)",
+   "dewiki": "Hallstatt",
+   "iso": "AT",
+   "country": "Österreich",
+   "lat": 47.5622,
+   "lon": 13.6497,
+   "fame": 110,
+   "q": "der Ort am See, nach dem die früheste Epoche der Kelten benannt ist"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Haithabu (Wikinger)",
+   "dewiki": "Haithabu",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 54.4911,
+   "lon": 9.5653,
+   "fame": 60,
+   "q": "die große Handelsstadt der Wikinger zwischen Nord- und Ostsee"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Sápmi (Samen)",
+   "dewiki": "Samen (Volk)",
+   "iso": "NO",
+   "country": "Norwegen u. a.",
+   "lat": 68.6,
+   "lon": 23.5,
+   "fame": 60,
+   "q": "die Heimat der Samen, die im hohen Norden Rentiere halten",
+   "r": 300
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Kalkriese (Germanen)",
+   "dewiki": "Varusschlacht",
+   "iso": "DE",
+   "country": "Deutschland",
+   "lat": 52.408,
+   "lon": 8.129,
+   "fame": 30,
+   "q": "der Ort, an dem germanische Krieger im Jahr 9 vermutlich drei römische Legionen besiegten"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Baskenland (Basken)",
+   "dewiki": "Basken",
+   "iso": "ES",
+   "country": "Spanien u. a.",
+   "lat": 43.05,
+   "lon": -2.3,
+   "fame": 60,
+   "q": "die Heimat der Basken, deren Sprache mit keiner anderen lebenden Sprache verwandt ist",
+   "r": 90
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Tarquinia (Etrusker)",
+   "dewiki": "Tarquinia",
+   "iso": "IT",
+   "country": "Italien",
+   "lat": 42.2489,
+   "lon": 11.7561,
+   "fame": 60,
+   "q": "die Stadt mit den bunt bemalten Gräbern der Etrusker"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Steppe am Schwarzen Meer (Skythen)",
+   "dewiki": "Skythen",
+   "iso": "UA",
+   "country": "Ukraine",
+   "lat": 47.6,
+   "lon": 34.3,
+   "fame": 60,
+   "q": "die Steppe am Meer, in der die Skythen lebten, ein Reitervolk mit prächtigem Goldschmuck",
+   "r": 300
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Knossos (Minoer)",
+   "dewiki": "Knossos",
+   "iso": "GR",
+   "country": "Griechenland",
+   "lat": 35.2979,
+   "lon": 25.1632,
+   "fame": 110,
+   "q": "der Palast der Minoer, in dem der Sage nach der Minotaurus im Labyrinth hauste"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Teneriffa (Guanchen)",
+   "dewiki": "Guanchen",
+   "iso": "ES",
+   "country": "Spanien",
+   "lat": 28.27,
+   "lon": -16.6,
+   "fame": 110,
+   "q": "die Vulkaninsel der Guanchen, die ihre Toten zu Mumien machten",
+   "r": 30
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Massailand (Massai)",
+   "dewiki": "Massai",
+   "iso": "KE",
+   "country": "Kenia u. a.",
+   "lat": -2.5,
+   "lon": 36.3,
+   "fame": 110,
+   "q": "die Heimat der Massai, bei deren Tanz junge Männer senkrecht in die Höhe springen",
+   "r": 200
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "KwaZulu-Natal (Zulu)",
+   "dewiki": "Zulu (Volk)",
+   "iso": "ZA",
+   "country": "Südafrika",
+   "lat": -28.4,
+   "lon": 31.2,
+   "fame": 60,
+   "q": "die Heimat der Zulu, die unter ihrem König Shaka ein mächtiges Reich aufbauten",
+   "r": 140
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Kaokoveld (Himba)",
+   "dewiki": "Himba",
+   "iso": "NA",
+   "country": "Namibia",
+   "lat": -18.3,
+   "lon": 13.5,
+   "fame": 60,
+   "q": "die trockene Heimat der Himba, deren Frauen Haut und Haare mit roter Erde einreiben",
+   "r": 140
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Zentralsahara (Tuareg)",
+   "dewiki": "Tuareg",
+   "iso": "DZ",
+   "country": "Algerien u. a.",
+   "lat": 20.8,
+   "lon": 5.8,
+   "fame": 60,
+   "q": "die Wüstengegend der Tuareg, bei denen die Männer das Gesicht verschleiern",
+   "r": 550
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Hoher Atlas (Berber)",
+   "dewiki": "Berber",
+   "iso": "MA",
+   "country": "Marokko",
+   "lat": 31.4,
+   "lon": -6.3,
+   "fame": 60,
+   "q": "das Hochgebirge, in dem viele Berber in Lehmdörfern am Hang leben",
+   "r": 170
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Ituri-Regenwald (Mbuti)",
+   "dewiki": "Pygmäen",
+   "iso": "CD",
+   "country": "Demokratische Republik Kongo",
+   "lat": 1.4,
+   "lon": 28.6,
+   "fame": 60,
+   "q": "der Regenwald der Mbuti, die mit langen Netzen gemeinsam auf die Jagd gehen",
+   "r": 150
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Felsen von Bandiagara (Dogon)",
+   "dewiki": "Dogon",
+   "iso": "ML",
+   "country": "Mali",
+   "lat": 14.4,
+   "lon": -3.4,
+   "fame": 60,
+   "q": "die lange Felswand, an der die Dogon ihre Dörfer aus Lehm bauen",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Hokkaidō (Ainu)",
+   "dewiki": "Ainu",
+   "iso": "JP",
+   "country": "Japan",
+   "lat": 43.4,
+   "lon": 142.7,
+   "fame": 60,
+   "q": "die Insel der Ainu, für die Bären Götter auf Besuch sind",
+   "r": 170
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Jamal-Halbinsel (Nenzen)",
+   "dewiki": "Nenzen",
+   "iso": "RU",
+   "country": "Russland",
+   "lat": 70.0,
+   "lon": 70.0,
+   "fame": 60,
+   "q": "die eisige Halbinsel, über die die Nenzen mit riesigen Rentierherden ziehen",
+   "r": 320
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Khumbu (Sherpa)",
+   "dewiki": "Khumbu",
+   "iso": "NP",
+   "country": "Nepal",
+   "lat": 27.82,
+   "lon": 86.71,
+   "fame": 60,
+   "q": "das Hochtal der Sherpa am Fuß des höchsten Berges der Erde",
+   "r": 20
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "North Sentinel Island (Sentinelesen)",
+   "dewiki": "North Sentinel Island",
+   "iso": "IN",
+   "country": "Indien",
+   "lat": 11.55,
+   "lon": 92.24,
+   "fame": 60,
+   "q": "die Insel eines kleinen Volkes, das jeden Kontakt mit der Außenwelt ablehnt",
+   "r": 5
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Borneo (Dayak)",
+   "dewiki": "Dayak",
+   "iso": "ID",
+   "country": "Indonesien u. a.",
+   "lat": 1.0,
+   "lon": 114.2,
+   "fame": 60,
+   "q": "die große Insel der Dayak, bei denen oft ein ganzes Dorf in einem Langhaus wohnt",
+   "r": 520
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Tana Toraja (Toraja)",
+   "dewiki": "Toraja",
+   "iso": "ID",
+   "country": "Indonesien",
+   "lat": -3.0,
+   "lon": 119.85,
+   "fame": 60,
+   "q": "das Bergland der Toraja, deren Hausdächer wie große Boote geschwungen sind",
+   "r": 40
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Banaue (Ifugao)",
+   "dewiki": "Reisterrassen in den philippinischen Kordilleren",
+   "iso": "PH",
+   "country": "Philippinen",
+   "lat": 16.92,
+   "lon": 121.06,
+   "fame": 60,
+   "q": "die Bergheimat der Ifugao, die ganze Berghänge in Reisterrassen verwandelten",
+   "r": 20
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Arnhemland (Yolngu)",
+   "dewiki": "Yolngu",
+   "iso": "AU",
+   "country": "Australien",
+   "lat": -12.7,
+   "lon": 135.5,
+   "fame": 60,
+   "q": "das Land der Yolngu, die für ihr Spiel auf dem Didgeridoo berühmt sind",
+   "r": 160
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Rotorua (Māori)",
+   "dewiki": "Rotorua",
+   "iso": "NZ",
+   "country": "Neuseeland",
+   "lat": -38.137,
+   "lon": 176.251,
+   "fame": 60,
+   "q": "die Stadt zwischen heißen Quellen, in der viele Māori leben und den Haka tanzen"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Raiatea (Polynesier)",
+   "dewiki": "Raiatea",
+   "iso": "PF",
+   "country": "Französisch-Polynesien (Frankreich)",
+   "lat": -16.82,
+   "lon": -151.44,
+   "fame": 60,
+   "q": "die Insel mit dem wichtigsten Heiligtum der alten polynesischen Seefahrer",
+   "r": 8
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Hochland um Tari (Huli)",
+   "dewiki": "Huli (Volk)",
+   "iso": "PG",
+   "country": "Papua-Neuguinea",
+   "lat": -5.85,
+   "lon": 142.95,
+   "fame": 30,
+   "q": "das Hochland der Huli, deren Männer Perücken aus dem eigenen Haar tragen",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Cusco (Inka)",
+   "dewiki": "Cusco",
+   "iso": "PE",
+   "country": "Peru",
+   "lat": -13.5167,
+   "lon": -71.9781,
+   "fame": 110,
+   "q": "die Hauptstadt der Inka, die sie als Nabel der Welt ansahen"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Tenochtitlan (Azteken)",
+   "dewiki": "Tenochtitlan",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 19.435,
+   "lon": -99.1314,
+   "fame": 60,
+   "q": "die Hauptstadt der Azteken, die auf einer Insel in einem See lag"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "La Venta (Olmeken)",
+   "dewiki": "La Venta (Mexiko)",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 18.103,
+   "lon": -94.041,
+   "fame": 30,
+   "q": "die alte Stadt der Olmeken mit riesigen Steinköpfen und einer großen Pyramide aus Lehm"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Nunavut (Inuit)",
+   "dewiki": "Nunavut",
+   "iso": "CA",
+   "country": "Kanada",
+   "lat": 69.0,
+   "lon": -86.0,
+   "fame": 110,
+   "q": "das arktische Gebiet, dessen Name in der Sprache der Inuit „unser Land“ heißt",
+   "r": 1050
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Black Hills (Lakota)",
+   "dewiki": "Lakota",
+   "iso": "US",
+   "country": "USA",
+   "lat": 44.0,
+   "lon": -103.8,
+   "fame": 60,
+   "q": "das heilige Bergland der Lakota, die in Tipis lebten und zu Pferd Bisons jagten",
+   "r": 70
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Navajo Nation (Diné)",
+   "dewiki": "Navajo Nation Reservation",
+   "iso": "US",
+   "country": "USA",
+   "lat": 36.2,
+   "lon": -109.6,
+   "fame": 60,
+   "q": "das Land der Navajo, deren Sprache im Zweiten Weltkrieg als Geheimcode diente",
+   "r": 130
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Onondaga (Irokesen)",
+   "dewiki": "Irokesen",
+   "iso": "US",
+   "country": "USA",
+   "lat": 42.9,
+   "lon": -76.1,
+   "fame": 60,
+   "q": "die Heimat der Irokesen, die in Langhäusern wohnten und einen Bund aus fünf Völkern gründeten",
+   "r": 150
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Great Smoky Mountains (Cherokee)",
+   "dewiki": "Cherokee",
+   "iso": "US",
+   "country": "USA",
+   "lat": 35.48,
+   "lon": -83.32,
+   "fame": 60,
+   "q": "das bewaldete Bergland der Cherokee, für deren Sprache Sequoyah eine eigene Schrift erfand",
+   "r": 80
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Haida Gwaii (Haida)",
+   "dewiki": "Haida Gwaii",
+   "iso": "CA",
+   "country": "Kanada",
+   "lat": 53.2,
+   "lon": -132.2,
+   "fame": 60,
+   "q": "die Inselgruppe der Haida, die hohe Totempfähle aus Zedernholz schnitzen",
+   "r": 110
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Chiricahua Mountains (Apachen)",
+   "dewiki": "Apachen",
+   "iso": "US",
+   "country": "USA",
+   "lat": 31.9,
+   "lon": -109.3,
+   "fame": 60,
+   "q": "das Wüstengebirge der Apachen um Cochise und Geronimo",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Serra Parima (Yanomami)",
+   "dewiki": "Yanomami",
+   "iso": "BR",
+   "country": "Brasilien u. a.",
+   "lat": 2.6,
+   "lon": -63.9,
+   "fame": 30,
+   "q": "das Regenwaldgebiet der Yanomami, die in großen runden Gemeinschaftshäusern wohnen",
+   "r": 230
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Araukanien (Mapuche)",
+   "dewiki": "Mapuche",
+   "iso": "CL",
+   "country": "Chile",
+   "lat": -38.7,
+   "lon": -72.4,
+   "fame": 60,
+   "q": "die Heimat der Mapuche, die sich über 300 Jahre lang gegen die Spanier und ihre Nachfolger behaupteten",
+   "r": 120
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Paraguay (Guaraní)",
+   "dewiki": "Guaraní (Volk)",
+   "iso": "PY",
+   "country": "Paraguay",
+   "lat": -23.9,
+   "lon": -57.4,
+   "fame": 60,
+   "q": "das Land, in dem heute die meisten Menschen die Sprache der Guaraní sprechen"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "San-Blas-Inseln (Guna)",
+   "dewiki": "San-Blas-Inseln",
+   "iso": "PA",
+   "country": "Panama",
+   "lat": 9.55,
+   "lon": -78.9,
+   "fame": 60,
+   "q": "der Palmen-Archipel der Guna, deren Frauen bunte Stoffbilder namens Molas nähen",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Caguana (Taíno)",
+   "dewiki": "Taíno",
+   "iso": "PR",
+   "country": "Puerto Rico (USA)",
+   "lat": 18.295,
+   "lon": -66.781,
+   "fame": 30,
+   "q": "die alte Kultstätte der Taíno, denen Kolumbus 1492 als Ersten in Amerika begegnete"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Laguna de Guatavita (Muisca)",
+   "dewiki": "Laguna de Guatavita",
+   "iso": "CO",
+   "country": "Kolumbien",
+   "lat": 4.9776,
+   "lon": -73.775,
+   "fame": 60,
+   "q": "der runde Bergsee der Muisca, mit dem die Legende von El Dorado begann"
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Navarino-Insel (Yagán)",
+   "dewiki": "Yámana",
+   "iso": "CL",
+   "country": "Chile",
+   "lat": -55.05,
+   "lon": -67.7,
+   "fame": 30,
+   "q": "die kalte Inselwelt der Yagán, des südlichsten Volkes der Erde",
+   "r": 60
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Xingu-Park (Völker am Xingu)",
+   "dewiki": "Parque Indígena do Xingu",
+   "iso": "BR",
+   "country": "Brasilien",
+   "lat": -11.8,
+   "lon": -53.4,
+   "fame": 60,
+   "q": "das Schutzgebiet an einem Regenwaldfluss, in dem sich 16 Völker das Land teilen",
+   "r": 90
+  },
+  {
+   "cats": [
+    "ureinwohner"
+   ],
+   "name": "Kupferschlucht (Rarámuri)",
+   "dewiki": "Tarahumara",
+   "iso": "MX",
+   "country": "Mexiko",
+   "lat": 27.516,
+   "lon": -107.766,
+   "fame": 60,
+   "q": "das riesige Schluchtengebiet der Rarámuri, die für ihr Laufen über sehr lange Strecken berühmt sind",
+   "r": 60
   }
  ],
  "lines": {
@@ -3348,6 +4609,9 @@
   "Serengeti-Nationalpark": {
    "q": "der Ort der berühmtesten Landwanderung von Säugetieren: Millionen Gnus, Zebras und Gazellen ziehen im Kreis",
    "r": 100
+  },
+  "Nationalpark Rapa Nui": {
+   "r": 12
   }
  },
  "photos": {
@@ -3539,7 +4803,97 @@
   "Bahnhof Shibuya (Hachikō)": "Hachiko (49994232413).jpg",
   "Katmai-Nationalpark": "07302017 BrooksFalls NearMiss3 RTaylorNPS (35580261744).jpg",
   "Chobe-Nationalpark": "Elephants in Chobe.JPG",
-  "Ningaloo Reef": "Jonathan Green whale shark.jpg"
+  "Ningaloo Reef": "Jonathan Green whale shark.jpg",
+  "Ban Non Wat (Haushuhn)": "Red Junglefowl.jpg",
+  "Zypern (Hauskatze)": "Cat August 2010-4.jpg",
+  "Bonn-Oberkassel (Haushund)": "20160327 pies nierasowy 3691.jpg",
+  "Wolga-Don-Steppe (Hauspferd)": "Garranos fight.jpg",
+  "Horn von Afrika (Hausesel)": "Donkey Equus asinus Tanzania 1114 cropped Nevit.jpg",
+  "Mittlerer Euphrat (Hausrind)": "Cow (Fleckvieh breed) Oeschinensee Slaunger 2009-07-07.jpg",
+  "Mehrgarh (Zebu)": "A well-fed bull in Kuno WS AJTJ P1070807.jpg",
+  "Aşıklı Höyük (Hausschaf)": "20200502 Owca na pastwisku pod Lasem Wolskim w Krakowie 1517 1657.jpg",
+  "Ganj Dareh (Hausziege)": "20170211 Kozy w Kurozwękach 4128.jpg",
+  "Çayönü (Hausschwein)": "Pig farm Vampula 1.jpg",
+  "Hochland von Junín (Alpaka)": "Corazon Full.jpg",
+  "Zentrale Anden (Meerschweinchen)": "Three guinea pigs (Cavia porcellus) at Keswick Public Library.jpg",
+  "Hochland von Mexiko (Truthahn)": "20260428 tom wild turkey matthaei botanical gardens PD08952.jpg",
+  "Aleppo (Goldhamster)": "Golden hamster front 1.jpg",
+  "Unterer Jangtse (Goldfisch)": "DragonEye (bottom).jpg",
+  "Outback (Wellensittich)": "Budgerigar-strzelecki-qld.jpg",
+  "Kanarische Inseln (Kanarienvogel)": "Deutsche-haube satinet gelb schimmel.jpg",
+  "Henan (Seidenraupe)": "Silkworms3000px.jpg",
+  "Südostarabien (Dromedar)": "Camelus dromedarius in Nuweiba.jpg",
+  "Iberische Halbinsel (Kaninchen)": "Oryctolagus cuniculus, Beja, PT.jpg",
+  "Südliche Anden von Peru (Kartoffel)": "Patates.jpg",
+  "Tehuacán-Tal (Tomate)": "NRCSHI07018 - Hawaii (716072)(NRCS Photo Gallery).jpg",
+  "Balsas-Tal (Mais)": "GEM corn.jpg",
+  "Santa Ana-La Florida (Kakao)": "Cacao-pod-k4636-14.jpg",
+  "Kaffa (Kaffee)": "Coffee arabica cherry.jpg",
+  "Yunnan (Tee)": "Csinensis.jpg",
+  "Shangshan (Reis)": "20201102.Hengnan.Hybrid rice Sanyou-1.6.jpg",
+  "Karacadağ (Einkorn-Weizen)": "Triticum monococcum MHNT.BOT.2015.2.37.jpg",
+  "Almaty (Apfel)": "Malus sieversii.jpg",
+  "Kuk (Banane)": "Bananas.jpg",
+  "Südliches Bolivien (Erdnuss)": "Peanuts (Arachis hypogaea) - in shell, shell cracked open, shelled, peeled.jpg",
+  "Paraná-Becken (Ananas)": "Flowering Pineapple Sept 4 2011.jpg",
+  "Papantla (Vanille)": "Vanilla planifolia (6998639597).jpg",
+  "Kordofan (Wassermelone)": "Watermelon seedless.jpg",
+  "Mississippi-Tal (Sonnenblume)": "Helianthus annuus (cultivar) 02.jpg",
+  "Yichang (Kiwi)": "Hardy-Kiwi-Comparison-3.jpg",
+  "Plougastel (Erdbeere)": "Garden strawberry (Fragaria × ananassa) single2.jpg",
+  "Afghanistan (Karotte)": "Carrots of many colors cropped.png",
+  "Malabarküste (Pfeffer)": "4 color mix of peppercorns.jpg",
+  "Banda-Inseln (Muskatnuss)": "Fresh nutmeg in Zanzibar (Tanzania).JPG",
+  "Gympie (Macadamia)": "Macadamia nuts, with one cracked and exposing the nut.jpg",
+  "Gadachrili Gora (Weinrebe)": "Edle Weinrebe, 'Vitis vinifera' subsp. 'vinifera.jpg",
+  "Sri Lanka (Zimt)": "Baton de cannelle.jpg",
+  "Barbados (Grapefruit)": "Grapefruits - whole-halved-segments.jpg",
+  "Hallstatt (Kelten)": "Hallstatt - Zentrum .JPG",
+  "Haithabu (Wikinger)": "Haithabu-msu-2020-9-8561.jpg",
+  "Sápmi (Samen)": "Reindeer herding.jpg",
+  "Kalkriese (Germanen)": "Kalkriese Turmblick.JPG",
+  "Baskenland (Basken)": "Ioaldunak 001.jpg",
+  "Tarquinia (Etrusker)": "Danseurs et musiciens, tombe des léopards.jpg",
+  "Knossos (Minoer)": "Knossos - 03.jpg",
+  "Teneriffa (Guanchen)": "Replica de momia guanche en la gruta del Parque del Drago, Icod de los Vinos, Tenerife, España, 2012-12-13, DD 01.jpg",
+  "Massailand (Massai)": "Maasai-Adumu.jpg",
+  "KwaZulu-Natal (Zulu)": "Zulu Culture, KwaZulu-Natal, South Africa (20325329170).jpg",
+  "Kaokoveld (Himba)": "Namibie Himba 0717a.jpg",
+  "Zentralsahara (Tuareg)": "Touaregs at the Festival au Desert near Timbuktu, Mali 2012.jpg",
+  "Hoher Atlas (Berber)": "Arhbalou High Atlas Al Haouz Morocco Oct25 A7CR 08381.jpg",
+  "Ituri-Regenwald (Mbuti)": "Epulu Okapi Reserve.jpg",
+  "Felsen von Bandiagara (Dogon)": "Tellem Dwelling Bandiagara Escarpment Mali.jpg",
+  "Hokkaidō (Ainu)": "Japan Hokkaido Ainu traditional house ”cise”2 2023.jpg",
+  "Jamal-Halbinsel (Nenzen)": "Nenets people near Dudinka (Ru200008050079).jpg",
+  "Khumbu (Sherpa)": "Namche Bazaar from above, Nepal.jpg",
+  "North Sentinel Island (Sentinelesen)": "North-Sentinel-Island-Sentinel-2A.png",
+  "Borneo (Dayak)": "Tari Hudoq.jpg",
+  "Tana Toraja (Toraja)": "Traditional Toraja House.JPG",
+  "Banaue (Ifugao)": "Banaue Philippines Batad-Rice-Terraces-02.jpg",
+  "Arnhemland (Yolngu)": "Timmy pointing out fish in Port Bradshaw.jpg",
+  "Rotorua (Māori)": "Rotorua PoW.jpg",
+  "Raiatea (Polynesier)": "Marae, Raiatea 2.jpg",
+  "Hochland um Tari (Huli)": "Huli wigman.jpg",
+  "Cusco (Inka)": "Sacsayhuamán, Cusco, Perú, 2015-07-31, DD 27.JPG",
+  "Tenochtitlan (Azteken)": "Model of Tenochtitlan Ceremonial Center Great Temple (9755406755).jpg",
+  "La Venta (Olmeken)": "Olmeca head in Villahermosa.jpg",
+  "Nunavut (Inuit)": "Maktaaq 2 2002-08-10.jpg",
+  "Black Hills (Lakota)": "Black Elk Peak hike 03.jpg",
+  "Navajo Nation (Diné)": "16 21 2006 monument valley.jpg",
+  "Onondaga (Irokesen)": "Ganondagan-house.jpg",
+  "Great Smoky Mountains (Cherokee)": "Henry Inman - Sequoyah - Google Art Project.jpg",
+  "Haida Gwaii (Haida)": "S'G̱ang Gwaay Llanagaay 6332.jpg",
+  "Chiricahua Mountains (Apachen)": "Chiricahua balanced rock.jpg",
+  "Serra Parima (Yanomami)": "Postoyano Feb 2001 1 (2).jpg",
+  "Araukanien (Mapuche)": "Mujeres mapuches en la entrega terreno a Comunidad Mapuche Lorenzo Quintrileo de Tirúa.jpg",
+  "San-Blas-Inseln (Guna)": "Famille Guna San Blas.jpg",
+  "Caguana (Taíno)": "CemiMountain.jpg",
+  "Laguna de Guatavita (Muisca)": "Muisca raft - detail - Museo del Oro, Bogotá.jpg",
+  "Xingu-Park (Völker am Xingu)": "Parque Indígena do Xingu.jpg",
+  "Kupferschlucht (Rarámuri)": "Barranca del cobre 2.jpg",
+  "Steppe am Schwarzen Meer (Skythen)": "Pektoral111.JPG",
+  "Paraguay (Guaraní)": "Mate tradicional con pava.jpg",
+  "Navarino-Insel (Yagán)": "HMS Beagle by Conrad Martens.jpg"
  },
  "allow_in": {
   "historisch": [
@@ -3924,7 +5278,110 @@
   "Zakynthos": "Die Bucht im Süden der Insel ist seit 1999 Meeres-Nationalpark, denn hier brüten Unechte Karettschildkröten. Nachts sind die Brutstrände gesperrt, damit Licht und Lärm die Tiere nicht verwirren.",
   "Van": "Ein Auge ist dann blau, das andere bernsteingelb. Anders als die meisten Katzen sollen sie gern schwimmen. Eine Universität in der Stadt züchtet sie, damit sie nicht verschwinden.",
   "Bubastis": "Die Göttin hieß Bastet. Zu ihrem Fest sollen bis zu 700.000 Menschen gekommen sein, schrieb der Grieche Herodot. Auf dem Friedhof der Stadt wurden viele Katzenmumien bestattet.",
-  "Falkenklinik Abu Dhabi": "Seit 1999 werden hier Falken untersucht und operiert, rund 11.000 im Jahr. Gebrochene Federn ersetzen die Ärzte durch passende Ersatzfedern. Viele Falken haben sogar einen eigenen Reisepass."
+  "Falkenklinik Abu Dhabi": "Seit 1999 werden hier Falken untersucht und operiert, rund 11.000 im Jahr. Gebrochene Federn ersetzen die Ärzte durch passende Ersatzfedern. Viele Falken haben sogar einen eigenen Reisepass.",
+  "Ban Non Wat (Haushuhn)": "In einem Dorf aus der Bronzezeit lagen über 3000 Jahre alte Hühnerknochen. Ihr wilder Vorfahre, das Bankivahuhn, lebt noch heute in den Wäldern Südostasiens. Wahrscheinlich lockten Reisfelder die Vögel zu den Menschen.",
+  "Zypern (Hauskatze)": "Alle Hauskatzen stammen von der Falbkatze ab, einer Wildkatze aus Afrika und dem Nahen Osten. Auf der Insel gab es keine; Menschen müssen das Tier im Boot mitgebracht haben. Wo Katzen zuerst zu Haustieren wurden, ist noch umstritten.",
+  "Bonn-Oberkassel (Haushund)": "Der junge Hund war schwer krank gewesen, jemand muss ihn gepflegt haben. Alle Hunde stammen vom Wolf ab, sie sind die ältesten Haustiere überhaupt. Wo aus Wölfen die ersten Hunde wurden, weiß niemand genau.",
+  "Wolga-Don-Steppe (Hauspferd)": "Das zeigte 2021 das Erbgut von 273 Pferden aus alter Zeit. Vor gut 4000 Jahren breiteten sich die Pferde von hier in wenigen Jahrhunderten über Europa und Asien aus. Sie waren wohl ruhiger und hatten einen kräftigeren Rücken als andere.",
+  "Horn von Afrika (Hausesel)": "Alle Hausesel stammen vom Afrikanischen Esel ab. Als Lasttiere trugen sie Waren durch die Wüste, lange bevor es dort Kamele gab. In freier Wildbahn ist ihr Vorfahre heute fast ausgestorben.",
+  "Mittlerer Euphrat (Hausrind)": "Die meisten Kühe der Welt gehen wohl auf eine kleine Herde zurück: Forscher errechneten nur rund 80 wilde Mütter. Der Auerochse war viel größer als eine Kuh und starb 1627 aus.",
+  "Mehrgarh (Zebu)": "Zebus vertragen Hitze viel besser als unsere Kühe. Sie stammen von einer anderen Unterart des Auerochsen ab und wurden vor rund 8000 Jahren unabhängig gezähmt. Heute leben sie in vielen warmen Ländern.",
+  "Aşıklı Höyük (Hausschaf)": "Verraten haben das die Knochen und alte Mistschichten zwischen den Häusern. Der Vorfahre des Hausschafs ist ein Wildschaf, das Mufflon. Es hat kurzes Haar; die dicke Wolle kam erst durch die Zucht.",
+  "Ganj Dareh (Hausziege)": "In den Lehmziegeln des Dorfes sind sogar Hufabdrücke von Ziegen erhalten. Der wilde Vorfahre ist die Bezoarziege. Sie klettert noch heute mit langen, gebogenen Hörnern durch die Berge.",
+  "Çayönü (Hausschwein)": "Über viele Jahrhunderte wurden die Zähne und Knochen der Tiere immer kleiner – ein Zeichen für Haustiere. In China zähmten Menschen Wildschweine noch einmal, ganz unabhängig davon.",
+  "Hochland von Junín (Alpaka)": "Hier oben, auf über 4000 Metern, wächst kaum etwas außer Gras. Alpakas stammen wohl vom wilden Vikunja ab. Ihre Wolle ist weicher und wärmer als die der meisten Schafe.",
+  "Zentrale Anden (Meerschweinchen)": "Dort werden sie seit Jahrtausenden gehalten – allerdings zum Essen. Im 16. Jahrhundert brachten Seeleute die ersten nach Europa. Mit Schweinen sind sie nicht verwandt, sie quieken nur so ähnlich.",
+  "Hochland von Mexiko (Truthahn)": "Nach Europa kam der Vogel erst im 16. Jahrhundert durch die Spanier. Auf Englisch heißt er „turkey“, also Türkei – dabei hat er mit dem Land gar nichts zu tun. Wilde Truthähne können sogar fliegen.",
+  "Aleppo (Goldhamster)": "Ein Forscher ließ auf einem Feld ein Weibchen mit elf Jungen ausgraben. Nur wenige überlebten, doch von ihnen stammen fast alle zahmen Goldhamster der Welt ab. In der Natur ist die Art gefährdet.",
+  "Unterer Jangtse (Goldfisch)": "Ab und zu schlüpfte ein rötlicher Fisch. Solche Tiere setzte man in Teiche und züchtete sie weiter. Später hielten reiche Leute sie auch in kostbaren Schalen aus Keramik.",
+  "Outback (Wellensittich)": "In der Natur sind alle Wellensittiche grün und gelb, die blauen und weißen gibt es nur durch Zucht. Seit 1840 werden sie in Europa gehalten. Die Schwärme folgen dem Regen.",
+  "Kanarische Inseln (Kanarienvogel)": "Wilde Kanarengirlitze sind graugrün; das leuchtende Gelb kam erst durch die Zucht. Früher nahmen Bergleute die Vögel mit in die Grube: Fielen sie um, war giftiges Gas in der Luft.",
+  "Henan (Seidenraupe)": "Der Faden stammt aus der Hülle, in der sich die Raupe verpuppt; er ist oft mehrere Hundert Meter lang. Durch die Zucht kann der Falter nicht mehr fliegen. Das Geheimnis der Seide wurde lange streng gehütet.",
+  "Südostarabien (Dromedar)": "Wilde Dromedare gibt es seit der Antike nicht mehr. Nur in Australien leben heute wieder welche frei – Nachkommen entlaufener Lasttiere. Im Höcker steckt übrigens Fett, kein Wasser.",
+  "Iberische Halbinsel (Kaninchen)": "Von den Wildkaninchen dieser Gegend stammen alle Hauskaninchen ab. Phönizische Seefahrer verwechselten sie wohl mit Klippschliefern aus ihrer Heimat und nannten die Küste danach. Hasen sind eine andere Tierart.",
+  "Südliche Anden von Peru (Kartoffel)": "Schon vor rund 8000 Jahren bauten Menschen hier Kartoffeln an. Bis heute gibt es in den Anden Tausende Sorten, auch blaue und rote. In Europa hielten viele die Pflanze anfangs für giftig – das Kraut ist es wirklich.",
+  "Tehuacán-Tal (Tomate)": "Das Wort Tomate kommt aus der Sprache der Azteken: „tomatl“. Die wilden Vorfahren wachsen in Südamerika und sind kaum größer als eine Erbse. In Europa galt die Tomate lange nur als Zierpflanze.",
+  "Balsas-Tal (Mais)": "Das Gras heißt Teosinte und hat winzige Kolben mit steinharten Körnern. Unter einem Felsdach im Tal fanden Forscher rund 8700 Jahre alte Maisspuren. Ohne Menschen könnte sich Mais heute nicht mehr vermehren.",
+  "Santa Ana-La Florida (Kakao)": "Sie klebten in Tongefäßen und an Steinwerkzeugen. Kakaofrüchte wachsen direkt am Stamm des Baumes. Süß wurde das Getränk erst in Europa: Maya und Azteken tranken Kakao herb, oft mit Chili.",
+  "Kaffa (Kaffee)": "Eine Legende erzählt von einem Hirten, dessen Ziegen nach roten Beeren die ganze Nacht herumsprangen. Die Kaffeebohnen sind die Samen dieser Früchte. Heiß aufgebrüht wurde Kaffee zuerst wohl im Jemen getrunken.",
+  "Yunnan (Tee)": "Grüner und schwarzer Tee stammen von derselben Pflanze, nur die Verarbeitung ist anders. Manche Bäume hier sind viele Hundert Jahre alt. Der Sage nach wehten einem Kaiser zufällig Teeblätter in sein heißes Wasser.",
+  "Shangshan (Reis)": "In den ältesten Tongefäßen von hier stecken Reste von Reispflanzen. Heute ist Reis für mehr als die Hälfte aller Menschen das wichtigste Essen. In Afrika wurde eine zweite Reisart unabhängig gezüchtet.",
+  "Karacadağ (Einkorn-Weizen)": "Das zeigt das Erbgut der Wildpflanzen dort. Einkorn heißt so, weil meist nur ein Korn in jedem Ährchen sitzt. Auch die Gletschermumie Ötzi hatte vor ihrem Tod Einkorn gegessen.",
+  "Almaty (Apfel)": "Der alte Name der Stadt wird oft mit „Vater der Äpfel“ übersetzt. Händler und Pferde trugen die Kerne auf der Seidenstraße nach Westen. Manche Wildäpfel hier sind schon so groß und süß wie gekaufte.",
+  "Kuk (Banane)": "Wilde Bananen sind voller harter Kerne. Unsere Bananen haben keine und können sich nur durch Ableger vermehren. Die Pflanze ist übrigens kein Baum, sondern eine riesige Staude.",
+  "Südliches Bolivien (Erdnuss)": "Sie entstand aus zwei Wildarten, die sich zufällig kreuzten. Nach der Blüte bohrt sich der Stiel in den Boden, die Nuss reift unter der Erde. Streng genommen ist sie keine Nuss, sondern mit Bohnen und Erbsen verwandt.",
+  "Paraná-Becken (Ananas)": "Kolumbus lernte die Frucht 1493 auf einer Karibikinsel kennen. Der Name kommt aus einer Sprache der Ureinwohner und bedeutet „köstliche Frucht“. Im alten Europa war sie so teuer, dass man sie nur zum Angeben auf den Tisch stellte.",
+  "Papantla (Vanille)": "Vanille ist die Frucht einer Orchidee. Außerhalb ihrer Heimat fehlte lange das passende Insekt zum Bestäuben. Erst 1841 fand der zwölfjährige Sklave Edmond Albius heraus, wie es mit der Hand geht.",
+  "Kordofan (Wassermelone)": "Ihr Fruchtfleisch ist weiß und nicht bitter, aber auch kaum süß. Süß und rot wurde die Melone erst durch die Zucht. Schon auf über 4000 Jahre alten ägyptischen Grabbildern sind Melonen zu sehen.",
+  "Mississippi-Tal (Sonnenblume)": "Sie machten aus den Kernen Mehl und Öl. Nur junge Sonnenblumen drehen sich mit der Sonne; blühen sie, schauen sie meist nach Osten. Was wie eine Blüte aussieht, sind viele Hundert kleine.",
+  "Yichang (Kiwi)": "1904 brachte die Lehrerin Isabel Fraser sie von einer Reise mit. Damals hieß die Frucht noch „Chinesische Stachelbeere“. Erst 1959 bekam sie den Namen des Vogels, damit sie sich besser verkaufte.",
+  "Plougastel (Erdbeere)": "Hier wuchsen zwei Erdbeerarten aus Amerika nebeneinander und kreuzten sich zufällig. Die eine hatte ein Offizier 1714 aus Chile mitgebracht. Streng genommen ist die Erdbeere keine Beere: Die gelben Körnchen außen sind Nüsschen.",
+  "Afghanistan (Karotte)": "Die orangefarbene Karotte wurde erst viel später gezüchtet, wohl in den Niederlanden. Ihre Farbe kommt vom Carotin, das nach ihr benannt ist. Daraus macht der Körper Vitamin A, das die Augen brauchen.",
+  "Malabarküste (Pfeffer)": "Pfeffer war im Mittelalter so kostbar, dass man reiche Händler „Pfeffersäcke“ nannte. Auch wegen der Gewürze suchte Vasco da Gama den Seeweg hierher. Schwarzer, weißer und grüner Pfeffer wachsen an derselben Pflanze.",
+  "Banda-Inseln (Muskatnuss)": "Um das teure Gewürz führten Europäer blutige Kriege. 1667 behielten die Niederländer die kleine Insel Run, die Engländer dafür Manhattan, das heutige Zentrum von New York.",
+  "Gympie (Macadamia)": "Forscher fanden 2019 heraus: Die Samen für die Plantagen auf Hawaii kamen wohl von einem einzigen oder wenigen Bäumen hier. Die Schale ist eine der härtesten aller Nüsse. Die Ureinwohner aßen sie schon lange vorher.",
+  "Gadachrili Gora (Weinrebe)": "Forscher fanden Spuren davon in großen Tonkrügen. Noch heute vergräbt man hier solche Krüge zum Gären im Boden. Aus derselben Pflanze stammen auch Rosinen und Traubensaft.",
+  "Sri Lanka (Zimt)": "Zimt ist die getrocknete Innenrinde junger Triebe, die sich beim Trocknen einrollt. Arabische Händler verrieten nicht, woher sie ihn hatten: Sie erzählten von Riesenvögeln, die ihre Nester aus Zimtstangen bauen.",
+  "Barbados (Grapefruit)": "Pampelmuse und Orange kreuzten sich hier zufällig. Früher nannte man sie „verbotene Frucht“. Der heutige Name kommt vom englischen Wort für Traube, weil die Früchte in dichten Büscheln wachsen.",
+  "Hallstatt (Kelten)": "Hier wurden weit über tausend Gräber aus der Eisenzeit gefunden. Reich wurde der Ort durch Salz: Bergleute holten es schon vor rund 3000 Jahren aus dem Berg. Asterix und die Gallier waren übrigens auch Kelten.",
+  "Haithabu (Wikinger)": "Händler zogen Waren hier auf kurzem Weg von einem Meer zum anderen. 1066 wurde die Stadt endgültig zerstört. Hörner trugen die Wikinger an ihren Helmen übrigens nie, das ist eine Erfindung aus späterer Zeit.",
+  "Sápmi (Samen)": "Ihr Land verteilt sich auf vier Staaten. Die Samen haben eigene Sprachen, eine eigene Flagge und eigene Parlamente. Berühmt ist ihr Gesang, der Joik: Damit besingen sie Menschen, Tiere oder Orte.",
+  "Kalkriese (Germanen)": "Ihr Anführer Arminius hatte früher selbst im römischen Heer gedient. Forscher fanden hier Tausende Teile von Waffen und Rüstungen, auch eine eiserne Gesichtsmaske. Ein Volk mit Namen „Germanen“ gab es nicht, es waren viele Stämme.",
+  "Baskenland (Basken)": "Ihre Sprache ist wohl älter als alle anderen in Westeuropa. Bei Volksfesten messen sich die Basken im Steineheben und Holzhacken. Beliebt ist auch Pelota, bei der ein Ball gegen eine Wand geschlagen wird.",
+  "Tarquinia (Etrusker)": "Die Bilder zeigen Feste, Tänzer, Musiker und Delfine. Die Etrusker waren vor den Römern mächtig, sogar einige Könige Roms kamen aus ihrem Volk. Lesen kann man ihre Schrift, aber vieles versteht man bis heute nicht.",
+  "Knossos (Minoer)": "Die Minoer schufen vor rund 4000 Jahren eine der ersten Hochkulturen Europas. Auf Wandbildern springen junge Leute über Stiere. Ihre Schrift, Linear A, hat noch niemand entziffert.",
+  "Teneriffa (Guanchen)": "Ihre Vorfahren kamen vor rund 2000 Jahren aus Nordafrika. Metall kannten sie nicht, sie lebten von Ziegen und Gerste. 1496 eroberten Soldaten vom Festland diese Insel als letzte des Archipels.",
+  "Massailand (Massai)": "Die Massai sind Hirten, Rinder sind ihr größter Schatz. Viele tragen leuchtend rote Tücher. Löwen, Giraffen und Zebras leben auf ihrem Land gleich nebenan.",
+  "KwaZulu-Natal (Zulu)": "1879 besiegten sie bei Isandlwana sogar eine britische Armee mit Gewehren, vor allem mit Speeren und Schilden. „Zulu“ bedeutet Himmel. Mit bunten Perlenmustern schickten sich Verliebte Botschaften.",
+  "Kaokoveld (Himba)": "Die Paste aus Butterfett und Ocker schützt vor Sonne und Insekten. Die Himba ziehen mit Rindern und Ziegen umher. An der Frisur erkennt man, ob jemand noch ein Kind oder schon verheiratet ist.",
+  "Zentralsahara (Tuareg)": "Die Farbe der blauen Tücher färbt auf die Haut ab, darum nennt man sie „blaue Menschen“. Ihre Karawanen brachten Salz und Gold durch die Wüste. Frauen tragen meist keinen Gesichtsschleier.",
+  "Hoher Atlas (Berber)": "Sie selbst nennen sich Imazighen, oft übersetzt als „freie Menschen“. Sie lebten hier lange vor der Ankunft der Araber. Ihre eigene Schrift heißt Tifinagh und steht heute sogar auf Schildern und in Schulbüchern.",
+  "Ituri-Regenwald (Mbuti)": "Männer, Frauen und Kinder helfen dabei mit. Den Wald nennen die Mbuti Vater und Mutter, weil er ihnen alles gibt. Ihre Hütten bauen sie aus Ästen und großen Blättern. Im selben Wald lebt das scheue Okapi.",
+  "Felsen von Bandiagara (Dogon)": "Die Getreidespeicher tragen spitze Hüte aus Stroh. Bei großen Festen tanzen die Männer mit geschnitzten Masken, manche sind mehrere Meter hoch. In Höhlen hoch über den Dörfern liegen alte Gräber.",
+  "Hokkaidō (Ainu)": "Die Ainu lebten von Jagd, Fischfang und Sammeln. Ihre Sprache ist mit keiner anderen sicher verwandt, und fast niemand spricht sie noch. Erst 2008 erkannte das Parlament sie als Ureinwohner an.",
+  "Jamal-Halbinsel (Nenzen)": "Manche Familien wandern im Jahr mehrere Hundert Kilometer. Sie leben in Zelten aus Stangen und Rentierfellen, die sie auf Schlitten mitnehmen. Der Name der Halbinsel bedeutet „Ende des Landes“.",
+  "Khumbu (Sherpa)": "Sherpa ist der Name eines Volkes, nicht eines Berufs. Ihre Vorfahren kamen vor rund 500 Jahren aus Tibet. Der Sherpa Tenzing Norgay stand 1953 mit Edmund Hillary als Erster auf dem Mount Everest.",
+  "North Sentinel Island (Sentinelesen)": "Wer sich nähert, wird mit Pfeilen vertrieben. Wie viele Menschen dort leben, weiß niemand, vielleicht 50 bis 200. Die Insel zu betreten ist verboten, auch weil schon eine Erkältung für sie tödlich sein könnte.",
+  "Borneo (Dayak)": "Dayak ist ein Sammelname für über 200 Volksgruppen. Die Häuser stehen auf Pfählen und können über 100 Meter lang sein. Früher waren manche Gruppen als Kopfjäger gefürchtet.",
+  "Tana Toraja (Toraja)": "Beerdigungen sind hier die größten Feste und dauern oft mehrere Tage. Die Toten ruhen in Felswänden, bewacht von geschnitzten Holzfiguren. Manchmal wartet eine Familie Jahre, bis sie das Fest bezahlen kann.",
+  "Banaue (Ifugao)": "Die Stufen bauten sie fast nur mit den Händen, mit Mauern aus Stein und Lehm. Kleine Kanäle leiten Wasser aus dem Bergwald von Feld zu Feld. Wie alt die Terrassen sind, ist umstritten: 400 oder 2000 Jahre.",
+  "Arnhemland (Yolngu)": "Bei ihnen heißt das Instrument Yidaki. Termiten höhlen dafür einen Eukalyptusstamm aus. Die Vorfahren der Ureinwohner kamen vor mindestens 50.000 Jahren auf den Kontinent.",
+  "Rotorua (Māori)": "Im Dorf Whakarewarewa kochen sie bis heute mit dem heißen Dampf aus der Erde. Ihre Vorfahren kamen im 13. Jahrhundert mit großen Kanus über den Pazifik. Den Haka zeigt auch die Rugby-Nationalmannschaft.",
+  "Raiatea (Polynesier)": "Von hier aus sollen Kanus bis nach Hawaii und Neuseeland gefahren sein. Einen Kompass hatten die Seefahrer nicht: Sie lasen Sterne, Wellen, Wolken und den Flug der Vögel. Das Heiligtum heißt Taputapuatea.",
+  "Hochland um Tari (Huli)": "Junge Männer lassen das Haar dafür monatelang wachsen und pflegen es. Geschmückt wird die Perücke mit Federn von Paradiesvögeln, das Gesicht leuchtet gelb. Im ganzen Land werden rund 800 Sprachen gesprochen.",
+  "Cusco (Inka)": "Von hier liefen Straßen von zusammen rund 40.000 Kilometern durch das Reich. Räder und Schrift benutzten die Inka nicht: Boten rannten, und Zahlen hielten sie mit Knotenschnüren fest.",
+  "Tenochtitlan (Azteken)": "Der Sage nach bauten sie dort, wo ein Adler auf einem Kaktus saß. Die Stadt war größer als die meisten in Europa. 1521 zerstörten die Spanier sie; heute steht darüber eine Millionenstadt, und der See ist fast verschwunden.",
+  "La Venta (Olmeken)": "Die Köpfe sind über 2000 Jahre alt und wiegen viele Tonnen. Wahrscheinlich zeigen sie Herrscher. Der Stein musste aus Bergen weit entfernt hergebracht werden – ohne Räder und Zugtiere.",
+  "Nunavut (Inuit)": "Seit 1999 verwalten die Inuit es weitgehend selbst. Die Wörter Iglu, Kajak und Anorak kommen aus ihrer Sprache. Iglus aus Schnee waren meist nur Unterkünfte auf der Jagd, heute wohnt man in festen Häusern.",
+  "Black Hills (Lakota)": "1868 sicherte ein Vertrag ihnen das Land zu. Als man dort Gold fand, wurde er gebrochen. Ihre Anführer Sitting Bull und Crazy Horse besiegten 1876 General Custer am Little Bighorn. Bis heute fordern die Lakota die Berge zurück.",
+  "Navajo Nation (Diné)": "Den Code hat nie jemand geknackt. Die Navajo nennen sich selbst Diné, das heißt „die Menschen“. Bekannt sind ihre gewebten Decken und der Schmuck aus Silber und Türkis.",
+  "Onondaga (Irokesen)": "Sie selbst nennen sich Haudenosaunee, „Leute des Langhauses“. Die Klanmütter wählten die Häuptlinge aus und konnten sie auch absetzen. Mit Schlägern und Ball spielten sie den Vorläufer von Lacrosse.",
+  "Great Smoky Mountains (Cherokee)": "Er selbst konnte vorher weder lesen noch schreiben. 1838 vertrieben Soldaten die meisten Cherokee weit nach Westen. Auf diesem „Pfad der Tränen“ starben Tausende. Einige versteckten sich in den Bergen, ihre Nachkommen leben noch hier.",
+  "Haida Gwaii (Haida)": "Die geschnitzten Tiere wie Rabe, Adler und Bär erzählen von der Geschichte einer Familie. Mit Kanus aus einem einzigen Baumstamm fuhren die Haida weit übers Meer. Der Name der Inseln bedeutet „Inseln des Volkes“.",
+  "Chiricahua Mountains (Apachen)": "Geronimo entkam den Soldaten immer wieder. Als er 1886 aufgab, waren rund 5000 Mann hinter seiner kleinen Gruppe her. Winnetou, der Apache aus den Büchern von Karl May, ist dagegen frei erfunden.",
+  "Serra Parima (Yanomami)": "In einem solchen Haus leben oft viele Familien, in der Mitte ist ein offener Platz. Die Yanomami kennen Hunderte Pflanzen als Essen, Medizin oder Baustoff. Illegale Goldsucher bedrohen ihren Wald.",
+  "Araukanien (Mapuche)": "Schon die Inka konnten sie nicht unterwerfen. Von den Spaniern übernahmen sie das Pferd und wurden gefürchtete Reiter. Erst um 1883 verloren sie ihr freies Land. „Mapuche“ heißt „Menschen der Erde“.",
+  "San-Blas-Inseln (Guna)": "Die Molas zieren Vorder- und Rückseite ihrer Blusen. 1925 wehrten sich die Guna mit einem Aufstand, seither regieren sie sich weitgehend selbst. Weil das Meer steigt, zogen 2024 Hunderte von ihnen aufs Festland um.",
+  "Caguana (Taíno)": "Auf den Steinplätzen spielten sie mit einem Ball aus Naturkautschuk. Viele unserer Wörter kommen aus ihrer Sprache: Hängematte, Hurrikan, Kanu und Barbecue.",
+  "Laguna de Guatavita (Muisca)": "Ein neuer Herrscher soll sich mit Goldstaub bedeckt haben und auf einem Floß hinausgefahren sein. Dann warf man Gold und Smaragde ins Wasser. Spanier versuchten sogar, den See leer zu schöpfen – große Schätze fanden sie nicht.",
+  "Xingu-Park (Völker am Xingu)": "Es wurde 1961 gegründet und ist etwa so groß wie Sizilien. Die Völker sprechen ganz verschiedene Sprachen und besuchen einander zu Festen mit Ringkämpfen. Satellitenbilder zeigen: Drinnen steht Wald, ringsum sind Felder.",
+  "Kupferschlucht (Rarámuri)": "Manche laufen über 100 Kilometer am Stück, oft in Sandalen mit Sohlen aus alten Autoreifen. Bei ihren Wettläufen treiben sie eine Holzkugel vor sich her. Zusammen sind die Schluchten viel größer als der Grand Canyon.",
+  "Kalahari": "Die San gehören zu den ältesten Völkern der Welt. Als Jäger lesen sie Tierspuren wie ein Buch. Wasser bewahrten sie in leeren Straußeneiern auf.",
+  "Karakorum": "Von hier regierten die Nachfolger von Dschingis Khan ein riesiges Reich. Im Palast stand ein silberner Baum, aus dem Wein und Stutenmilch flossen. Die meisten Mongolen lebten aber in Jurten, runden Zelten aus Filz.",
+  "Ur": "Die Sumerer gründeten vor über 5000 Jahren einige der ersten Städte der Welt. Weil sie mit der Zahl 60 rechneten, hat unsere Stunde heute 60 Minuten.",
+  "Hattuša": "Die Hethiter waren so mächtig, dass sie gegen Ägypten kämpften. Danach schlossen beide einen der ältesten erhaltenen Friedensverträge der Welt. Um 1200 v. Chr. ging das Reich unter und wurde fast völlig vergessen.",
+  "Byblos": "Über diesen Hafen kam Papyrus zu den Griechen. Die Phönizier waren Seefahrer und Händler. Aus ihrem Alphabet mit 22 Buchstaben entwickelten sich die griechische und unsere lateinische Schrift.",
+  "Uluru": "Seit 2019 darf niemand mehr hinaufklettern, so hatten es sich die Anangu lange gewünscht. Ihnen gehört das Land seit 1985 wieder. In ihren Geschichten formten Ahnenwesen den Felsen.",
+  "Nationalpark Rapa Nui": "Die Figuren heißen Moai und stellen wohl wichtige Ahnen dar. Die ersten Siedler kamen mit Kanus aus Polynesien. Bis zur nächsten bewohnten Insel sind es rund 2000 Kilometer.",
+  "Chichén Itzá": "Die Schlange aus Schatten ist im März und im September zu sehen. Die Maya beobachteten die Sterne sehr genau, hatten eine eigene Schrift und rechneten mit der Null. Mehrere Millionen Maya leben noch heute in der Region.",
+  "Mesa-Verde-Nationalpark": "Das größte Haus hat rund 150 Räume. Auf ihre Felder kletterten die Bewohner über Leitern und in den Fels gehauene Griffe. Um das Jahr 1300 zogen sie nach Süden, wohl auch wegen langer Dürre.",
+  "Cahokia Mounds": "Um 1100 lebten hier wohl über 10.000 Menschen, vielleicht so viele wie damals in London. Den größten Hügel trugen sie Korb für Korb zusammen, er ist 30 Meter hoch. Warum die Stadt verlassen wurde, ist ein Rätsel.",
+  "Nazca-Linien": "Das Volk der Nazca räumte dafür dunkle Steine weg, darunter kam heller Boden zum Vorschein. Es gibt einen Affen, einen Kolibri und eine Spinne. Wozu die Bilder dienten, weiß niemand sicher.",
+  "L’Anse aux Meadows": "Gefällte Bäume verraten, dass Wikinger im Jahr 1021 hier waren – fast 500 Jahre vor Kolumbus. Lange blieben sie nicht. In ihren Sagas nannten sie die Gegend Vinland.",
+  "Everglades-Nationalpark": "Drei Kriege führte die Armee gegen die Seminolen. Einige Hundert von ihnen wurden nie besiegt und nennen sich bis heute „die Unbesiegten“. Ihre Häuser, die Chickees, haben keine Wände, nur ein Dach aus Palmblättern.",
+  "Steppe am Schwarzen Meer (Skythen)": "Ihre Toten begruben sie unter hohen Hügeln, oft samt Pferden. Auch viele Frauen bekamen Waffen mit ins Grab. Vielleicht entstand so bei den Griechen die Sage von den Amazonen.",
+  "Paraguay (Guaraní)": "Auch wer keine Guaraní-Vorfahren hat, spricht sie hier im Alltag, neben Spanisch. Von den Guaraní stammt auch der Mate-Tee, den man mit einem Metallröhrchen trinkt.",
+  "Navarino-Insel (Yagán)": "Trotz der Kälte trugen sie kaum Kleidung, sie rieben sich mit Tierfett ein. Sogar in ihren Kanus brannte ein Feuer. Die letzte Muttersprachlerin, Cristina Calderón, starb 2022 mit 93 Jahren."
  },
  "also": {
   "Longyearbyen": "superstaedte",
@@ -4045,6 +5502,86 @@
    [
     "der sich 100 Kilometer",
     "der etwa 100 Kilometer"
+   ]
+  ],
+  "Papantla (Vanille)": [
+   [
+    "Die Gewürzvanille – Aussprache:; schweizerisch und süddeutsch – (Vanilla planifolia) oder",
+    "Die Gewürzvanille (Vanilla planifolia) oder"
+   ],
+   [
+    "vainilla . ",
+    "vainilla. "
+   ]
+  ],
+  "Ban Non Wat (Haushuhn)": [
+   [
+    "Hahn oder Gockel, etwas älter auch Poularde und den kastrierten Hahn Kapaun",
+    "Hahn oder Gockel, den kastrierten Hahn Kapaun"
+   ]
+  ],
+  "Shangshan (Reis)": [
+   [
+    " (siehe unten)",
+    ""
+   ]
+  ],
+  "Sri Lanka (Zimt)": [
+   [
+    "Ceylon-Zimt .",
+    "Ceylon-Zimt."
+   ]
+  ],
+  "Santa Ana-La Florida (Kakao)": [
+   [
+    "cacao gab .",
+    "cacao gab."
+   ]
+  ],
+  "Outback (Wellensittich)": [
+   [
+    "(Psittacidae)",
+    "(Psittaculidae)"
+   ]
+  ],
+  "Kordofan (Wassermelone)": [
+   [
+    " Die Wildform wird auch Tsamma-Melone genannt.",
+    ""
+   ]
+  ],
+  "Zentralsahara (Tuareg)": [
+   [
+    "(Singular: Targi (männlich), Targia (weiblich); zu dieser Eigenbezeichnung siehe Abschnitt Etymologie)",
+    "(Singular: Targi, weiblich Targia)"
+   ]
+  ],
+  "Onondaga (Irokesen)": [
+   [
+    "genannt, sind nordamerikanische Indianer, die einer gemeinsamen Sprachfamilie angehören",
+    "genannt, sind ein Bund indigener Völker im Nordosten Nordamerikas"
+   ]
+  ],
+  "Navajo Nation (Diné)": [
+   [
+    "größte Indianerreservat",
+    "größte Reservat"
+   ],
+   [
+    "den Diné-Indianern",
+    "den Diné"
+   ]
+  ],
+  "Great Smoky Mountains (Cherokee)": [
+   [
+    "zu den fünf zivilisierten Nationen",
+    "zu den sogenannten „Fünf Zivilisierten Nationen“"
+   ]
+  ],
+  "Paraguay (Guaraní)": [
+   [
+    "Völkern Südamerikas zählen",
+    "Völkern Südamerikas zählt"
    ]
   ]
  },
@@ -4674,6 +6211,206 @@
     45.38,
     -64.3
    ]
+  ],
+  "Iberische Halbinsel (Kaninchen)": [
+   [
+    43.8,
+    -7.8
+   ],
+   [
+    43.45,
+    -1.75
+   ],
+   [
+    42.45,
+    3.3
+   ],
+   [
+    41.2,
+    2.2
+   ],
+   [
+    38.75,
+    0.3
+   ],
+   [
+    37.55,
+    -0.65
+   ],
+   [
+    36.65,
+    -2.1
+   ],
+   [
+    36.0,
+    -5.6
+   ],
+   [
+    37.0,
+    -9.0
+   ],
+   [
+    38.75,
+    -9.55
+   ],
+   [
+    43.1,
+    -9.35
+   ]
+  ],
+  "Sri Lanka (Zimt)": [
+   [
+    9.85,
+    80.1
+   ],
+   [
+    9.3,
+    80.85
+   ],
+   [
+    8.55,
+    81.3
+   ],
+   [
+    7.4,
+    81.9
+   ],
+   [
+    6.5,
+    81.75
+   ],
+   [
+    5.9,
+    80.6
+   ],
+   [
+    6.1,
+    80.05
+   ],
+   [
+    7.3,
+    79.75
+   ],
+   [
+    8.3,
+    79.7
+   ],
+   [
+    9.1,
+    79.85
+   ],
+   [
+    9.65,
+    79.7
+   ]
+  ],
+  "Zypern (Hauskatze)": [
+   [
+    35.72,
+    34.62
+   ],
+   [
+    35.35,
+    34.2
+   ],
+   [
+    34.93,
+    34.12
+   ],
+   [
+    34.65,
+    33.05
+   ],
+   [
+    34.53,
+    32.95
+   ],
+   [
+    34.7,
+    32.35
+   ],
+   [
+    35.1,
+    32.24
+   ],
+   [
+    35.2,
+    32.85
+   ],
+   [
+    35.43,
+    32.92
+   ],
+   [
+    35.4,
+    33.65
+   ]
+  ],
+  "Paraguay (Guaraní)": [
+   [
+    -19.3,
+    -59.1
+   ],
+   [
+    -20.2,
+    -58.1
+   ],
+   [
+    -22.1,
+    -57.9
+   ],
+   [
+    -22.3,
+    -55.8
+   ],
+   [
+    -24.0,
+    -55.4
+   ],
+   [
+    -24.1,
+    -54.3
+   ],
+   [
+    -25.6,
+    -54.6
+   ],
+   [
+    -27.3,
+    -55.9
+   ],
+   [
+    -27.3,
+    -58.6
+   ],
+   [
+    -25.3,
+    -57.7
+   ],
+   [
+    -24.6,
+    -59.0
+   ],
+   [
+    -24.0,
+    -60.0
+   ],
+   [
+    -23.2,
+    -61.5
+   ],
+   [
+    -22.2,
+    -62.65
+   ],
+   [
+    -20.6,
+    -62.25
+   ],
+   [
+    -19.6,
+    -61.7
+   ]
   ]
  },
  "info_text": {
@@ -4687,7 +6424,10 @@
   "Hacienda Nápoles": "Die Hacienda Nápoles liegt bei Puerto Triunfo in Kolumbien, zwischen Medellín und Bogotá. Der Drogenboss Pablo Escobar ließ das Landgut mit einem Privatzoo ausbauen. Heute ist es ein Freizeitpark mit Tieren. Die Nachkommen der entlaufenen Flusspferde leben am Río Magdalena und seinen Nebenflüssen.",
   "Congress Avenue Bridge": "Die Ann W. Richards Congress Avenue Bridge überquert den Lady Bird Lake in Austin, der Hauptstadt von Texas. Unter ihrer Fahrbahn lebt eine Kolonie Mexikanischer Bulldoggfledermäuse. Im Frühjahr kommen vor allem trächtige Weibchen, im Sommer ziehen sie hier ihre Jungen auf.",
   "Schlangenhöhlen von Narcisse": "Die Schlangenhöhlen von Narcisse liegen in der kanadischen Provinz Manitoba, rund 130 Kilometer nördlich von Winnipeg. In Spalten im Kalkstein überwintern dort Strumpfbandnattern, geschützt vor dem strengen Frost. Es gilt als die größte Ansammlung dieser Schlangen auf der Welt.",
-  "Falkenklinik Abu Dhabi": "Das Abu Dhabi Falcon Hospital ist eine Tierklinik für Falken bei Abu Dhabi in den Vereinigten Arabischen Emiraten. Es wurde 1999 eröffnet. Die Falkenjagd hat in der Region eine lange Tradition. Besucher können bei einer Führung zusehen, wie die Vögel behandelt werden."
+  "Falkenklinik Abu Dhabi": "Das Abu Dhabi Falcon Hospital ist eine Tierklinik für Falken bei Abu Dhabi in den Vereinigten Arabischen Emiraten. Es wurde 1999 eröffnet. Die Falkenjagd hat in der Region eine lange Tradition. Besucher können bei einer Führung zusehen, wie die Vögel behandelt werden.",
+  "Ituri-Regenwald (Mbuti)": "Die Mbuti sind ein Volk von Jägern und Sammlern im Ituri-Regenwald im Nordosten der Demokratischen Republik Kongo. Schätzungen nennen 30.000 bis 40.000 Menschen. Sie leben in kleinen Gruppen von etwa 15 bis 60 Personen.",
+  "Hochland um Tari (Huli)": "Die Huli sind ein Volk im Hochland von Papua-Neuguinea. Sie leben in der Provinz Hela, im Gebiet um den Ort Tari, auf rund 1600 Metern Höhe. Mit etwa 250.000 Menschen gehören sie zu den größten Völkern des Landes.",
+  "Arnhemland (Yolngu)": "Die Yolngu sind ein Volk der Aborigines im Norden Australiens. Sie bewohnen das nordöstliche Arnhemland mit der Gove-Halbinsel im Northern Territory."
  },
  "inventions": {
   "Gyeongbokgung": "der Palast, in dem im 15. Jahrhundert unter König Sejong die Schrift Hangul entwickelt wurde"
@@ -4697,7 +6437,11 @@
   "Mainz": "50% 7%",
   "Augsburg": "50% 5%",
   "Menlo Park (New Jersey)": "50% 0%",
-  "Villa Griffone": "50% 30%"
+  "Villa Griffone": "50% 30%",
+  "Kaokoveld (Himba)": "50% 15%",
+  "Hochland um Tari (Huli)": "50% 30%",
+  "Great Smoky Mountains (Cherokee)": "50% 25%",
+  "San-Blas-Inseln (Guna)": "50% 60%"
  },
  "photo_artist": {
   "Institut Lumière": "Xavier Caré",
@@ -4707,7 +6451,10 @@
   "Annonay": "Romanet & Cie., Paris",
   "Congress Avenue Bridge": "Peter Potrowl",
   "Großer St. Bernhard": "Sloberdog",
-  "Big Major Cay": "Angieal24"
+  "Big Major Cay": "Angieal24",
+  "Hoher Atlas (Berber)": "Timothy A. Gonsalves",
+  "Kupferschlucht (Rarámuri)": "JensUhlenbrock",
+  "Tarquinia (Etrusker)": "Unbekannt"
  },
  "wiki_other": {
   "Kawarau-Brücke": [
@@ -4749,6 +6496,18 @@
   "Falkenklinik Abu Dhabi": [
    "en",
    "Abu Dhabi Falcon Hospital"
+  ],
+  "Ituri-Regenwald (Mbuti)": [
+   "en",
+   "Mbuti people"
+  ],
+  "Hochland um Tari (Huli)": [
+   "en",
+   "Huli people"
+  ],
+  "Arnhemland (Yolngu)": [
+   "de",
+   "Yolngu"
   ]
  },
  "ask": {
@@ -4857,5 +6616,22 @@
   "Kaziranga-Nationalpark": "der Nationalpark, in dem weit über die Hälfte aller Panzernashörner lebt",
   "Chobe-Nationalpark": "der Nationalpark, der für seine riesigen Elefantenherden berühmt ist, die sogar durch einen Grenzfluss schwimmen",
   "Ningaloo Reef": "das küstennahe Riff, an dem jedes Jahr Walhaie auftauchen, die größten Fische der Welt"
+ },
+ "riddles": {
+  "ureinwohner": {
+   "Kalahari": "die Trockensavanne der San, in deren Sprachen es viele Klicklaute gibt",
+   "Karakorum": "die alte Steppenhauptstadt des Reiches, das Dschingis Khan gründete",
+   "Ur": "die Stadt der Sumerer mit dem großen Stufentempel für den Mondgott",
+   "Hattuša": "die Hauptstadt der Hethiter, deren Tor von steinernen Löwen bewacht wird",
+   "Byblos": "die uralte phönizische Hafenstadt, von deren Namen das Wort Bibel kommt",
+   "Uluru": "der rote Felsen, der den Anangu heilig ist",
+   "Nationalpark Rapa Nui": "die einsame Insel, deren Bewohner fast 900 riesige Steinfiguren schufen",
+   "Chichén Itzá": "die Stadt der Maya, an deren Pyramide zweimal im Jahr eine Schlange aus Schatten erscheint",
+   "Mesa-Verde-Nationalpark": "der Ort, an dem die Vorfahren der Pueblo-Völker ganze Dörfer unter Felsüberhänge bauten",
+   "Cahokia Mounds": "die größte Stadt der Mississippi-Kultur mit riesigen Hügeln aus Erde",
+   "Nazca-Linien": "die Wüste, in die ein altes Volk riesige Tierbilder zeichnete, die man nur von oben ganz sieht",
+   "L’Anse aux Meadows": "die einzige sicher nachgewiesene Siedlung der Wikinger in Nordamerika außerhalb Grönlands",
+   "Everglades-Nationalpark": "das Sumpfgebiet, in dem sich die Seminolen vor den Soldaten versteckten"
+  }
  }
 }

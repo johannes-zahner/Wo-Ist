@@ -315,7 +315,7 @@ button.q{cursor:pointer;padding:0 22px 0 0}
 .rv-t small{font-size:13px;color:var(--muted);font-weight:700}
 .acts:has(#btnRvDone){flex-direction:row}
 .q.rq{flex:0 0 250px;max-width:250px}
-.q.rq .qn{font-size:24px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.q.rq .qn{font-size:20px;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow-wrap:anywhere}
 .q.rq .qp,.q.rq .qk{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* Kategorie-Kacheln */
@@ -545,7 +545,7 @@ a.btn[hidden]{display:none}
 }
 
 @media (max-width:400px){.turn:not(.wait) .hint{display:none}}
-@media (max-width:359px){#btnGuess,.res~.acts .btn{padding:0 8px;font-size:15px}.res~.acts .btn{padding:0 14px}}
+@media (max-width:359px){.goal-seg button,.mode .seg button{padding:0 5px;font-size:15px}.final li{gap:6px}.final .rn{font-size:15px;min-width:4.8em}.final .rkm{font-size:13px;min-width:0}#btnGuess,.res~.acts .btn{padding:0 8px;font-size:15px}.res~.acts .btn{padding:0 14px}}
 /* hochkant auf kleinen Handys: Ergebnisliste scrollt, damit die Karte sichtbar bleibt */
 @media (max-width:600px) and (max-height:740px) and (orientation:portrait){
   .res{max-height:112px;overflow-y:auto}
@@ -599,6 +599,22 @@ a.btn[hidden]{display:none}
   .rkm{font-size:15px}
   .acts,.acts:has(#btnRvDone),.res~.acts,.rounds~.acts{flex-flow:row;gap:6px}
   .acts .btn,.acts .btn.big{flex:1 1 0;min-width:0;min-height:44px;padding:0 8px;font-size:15px;line-height:1.1;white-space:normal}
+  /* Rückschau einer Runde: Überschrift weg, Land und „Mehr erfahren“ nebeneinander, damit die Rundenliste ganz zu sehen ist */
+  /* „Mehr erfahren“: Foto links, Text rechts – so ist der Fakt gleich zu sehen */
+  .dialog.learn{display:grid;grid-template-columns:34% 1fr;width:100%}
+  .learn .lp{position:sticky;top:0;align-self:start}
+  .learn .lp .ic-photo{max-height:none;height:calc(100vh - 24px);height:calc(100dvh - 24px);aspect-ratio:auto;border-radius:22px 0 0 22px}
+  #learn .dialog-actions{flex-wrap:nowrap;padding:6px 0 8px}
+  #learn .btn{flex:1 1 auto;min-width:0;min-height:42px;padding:0 10px;font-size:14px;line-height:1.1;white-space:normal}
+  .learn .lb{padding-top:10px}
+  .learn .lw{margin-bottom:8px}
+  .learn .lp:empty{display:none}
+  .learn .lp:empty+.lb{grid-column:1/-1}
+  .q.rq:has(.qlearn) .qk{display:none}
+  .q.rq:has(.qlearn) .qtx{display:flex;flex-flow:row wrap;align-items:center;gap:0 8px}
+  .q.rq:has(.qlearn) .qn{flex:1 1 100%;font-size:17px}
+  .q.rq:has(.qlearn) .qp{flex:1 1 0;min-width:0}
+  .q.rq~.rounds .rv-b{min-height:46px;padding-block:2px}
   .q.revealed .qtx{flex-flow:row wrap;align-items:center;gap:2px 8px}
   .q.revealed .qn{flex:1 1 100%;font-size:19px}
   .q.revealed .qlearn{margin:0;align-self:center}

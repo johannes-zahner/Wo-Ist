@@ -25,6 +25,8 @@ CATEGORIES = [
     {'id': 'superstaedte', 'name': 'Superlativ-Städte', 'icon': '🏙️', 'riddle': True},
     {'id': 'lebewesen', 'name': 'Tiere und Pflanzen', 'icon': '🐧', 'riddle': True},
     {'id': 'tiere', 'name': 'Wo Tiere das Sagen haben', 'icon': '🐾', 'riddle': True},
+    {'id': 'ursprung', 'name': 'Ursprung', 'icon': '🐣', 'riddle': True},
+    {'id': 'ureinwohner', 'name': 'Ureinwohner', 'icon': '🗿', 'riddle': True},
     {'id': 'filmorte', 'name': 'Filmschauplätze', 'icon': '🎬', 'riddle': True},
     {'id': 'erfindungen', 'name': 'Erfindungen', 'icon': '💡', 'riddle': True},
 ]
@@ -313,6 +315,15 @@ def main():
     missing = set(ani) - {e['name'] for e in picked.values()}
     if missing:
         print('Tierorte nicht gefunden:', missing)
+    for cat, places in man.get('riddles', {}).items():  # bekannte Orte, die auch in dieser Rätsel-Kategorie mitspielen
+        for e in picked.values():
+            if e['name'] in places:
+                e['cats'] = e['cats'] + [cat]
+                if places[e['name']]:
+                    e.setdefault('q', places[e['name']])
+        missing = set(places) - {e['name'] for e in picked.values()}
+        if missing:
+            print(cat, 'nicht gefunden:', missing)
     for e in picked.values():
         e.update(man.get('patch', {}).get(e['name'], {}))
         if e['name'] in man.get('photos', {}):  # Titelbild war eine Landkarte o. Ä.
